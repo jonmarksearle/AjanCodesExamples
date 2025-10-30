@@ -13,7 +13,7 @@ def cumulative_count(
     column_name: str, file: DictReader, field_sep: str | None = None
 ) -> Counter[str]:
     print(f"--- Analysing frequencies of {column_name} --- ")
-    counter = Counter()
+    counter: Counter[str] = Counter()
     for line in file:
         if field_sep:
             splitted_line = line[column_name].split(field_sep)

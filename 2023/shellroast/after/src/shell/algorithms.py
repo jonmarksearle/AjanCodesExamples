@@ -27,8 +27,12 @@ from hashlib import (
     sha384,
     sha512,
 )
+from typing import Any, Callable, Dict
 
-ENCODING_ALGORITHMS = {
+EncodingFn = Callable[[bytes], bytes]
+DecodingFn = Callable[[bytes], bytes]
+
+ENCODING_ALGORITHMS: Dict[str, EncodingFn] = {
     "a85": a85encode,
     "base16": b16encode,
     "base32": b32encode,
@@ -38,7 +42,7 @@ ENCODING_ALGORITHMS = {
     "hexlify": hexlify,
 }
 
-DECODING_ALGORITHMS = {
+DECODING_ALGORITHMS: Dict[str, DecodingFn] = {
     "a85": a85decode,
     "base16": b16decode,
     "base32": b32decode,
@@ -49,7 +53,7 @@ DECODING_ALGORITHMS = {
 }
 
 
-HASHING_ALGORITHMS = {
+HASHING_ALGORITHMS: Dict[str, Any] = {
     "blake2b": blake2b,
     "blake2s": blake2s,
     "md5": md5,

@@ -1,4 +1,14 @@
+from typing import Callable, Protocol, cast
+
 from .algorithms import DECODING_ALGORITHMS, ENCODING_ALGORITHMS, HASHING_ALGORITHMS
+
+
+class SupportsHexDigest(Protocol):
+    def hexdigest(self) -> str:  # pragma: no cover - simple protocol
+        """Return a hexadecimal digest string."""
+
+
+HashBuilder = Callable[[bytes], SupportsHexDigest]
 
 
 def encoding_algos() -> list[str]:
@@ -42,5 +52,5 @@ def decode(text: str | bytes, algo: str) -> str:
 def hash_val(text: str | bytes, algo: str) -> str:
     if isinstance(text, str):
         text = text.encode()
-    hashing_fn = HASHING_ALGORITHMS[algo.lower().strip()]
+    hashing_fn = cast(HashBuilder, HASHING_ALGORITHMS[algo.lower().strip()])
     return hashing_fn(text).hexdigest()

@@ -1,7 +1,7 @@
 import os
 from typing import Any
 
-import requests
+import requests  # type: ignore[import]
 
 MB_URL = "https://moneybird.com/api/v2"
 MB_REQUEST_TIMEOUT = 20

@@ -23,7 +23,7 @@ def get_successful_payment_intents(hours_ago: int) -> list[stripe.PaymentIntent]
     timestamp = (datetime.now() - timedelta(hours=hours_ago)).timestamp()
 
     # retrieve payment intents
-    payment_intents = stripe.PaymentIntent.list(created={"gte": timestamp})
+    payment_intents = stripe.PaymentIntent.list(created={"gte": timestamp})  # type: ignore[arg-type]
 
     # return payment intents as a Python list
     return [pi for pi in payment_intents]

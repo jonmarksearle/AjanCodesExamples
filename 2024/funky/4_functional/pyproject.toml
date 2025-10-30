@@ -14,4 +14,4 @@ dependencies = ['openai >=1.7.2, <2.0.0', 'python-dotenv >=1.0.0, <2.0.0', 'pyda
 requires-python = ">=3.12, <4.0"
 
 [dependency-groups]
-dev = ['pytest >=7.4.4, <8.0.0']
+dev = ['pytest >=7.4.4, <8.0.0', 'deptry >=0.14.2, <0.15.0']

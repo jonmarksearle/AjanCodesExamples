@@ -14,6 +14,7 @@ This runbook captures in-flight progress, operational procedures, and edge cases
 | 2024/clean_code/after | 2025-10-30 | — | ✅ | ✅ | ✅ | ✅ | Slugged project name, added python-dotenv + dev tooling, smoke tests for invoice orchestration. |
 | 2024/clean_code/before | 2025-10-30 | — | ✅ | ✅ | ✅ | ✅ | Renamed package, added dev tool deps, stubbed invoices import, and added payment-intent smoke test. |
 | 2024/func_design | 2025-10-30 | — | ✅ | ✅ | ✅ | ✅ | Converted to hatch/uv, pinned 3.12, added dev tooling and generics/options smoke coverage. |
+| 2024/func | 2025-10-30 | — | ✅ | ✅ | ✅ | ✅ | Slugged project name, scripted entrypoint, importlib-based smoke tests, 3.12 toolchain. |
 
 Update this table after each migration, including failures (use ❌ and note remediation).
 

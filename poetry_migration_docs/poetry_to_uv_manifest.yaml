@@ -51,7 +51,9 @@ repos:
   - path: AjanCodesExamples/2024/func
     tier: tier1
     wave: 1
-    status: pending
+    status: migrated
+    last_updated: 2025-10-30
+    notes: "Slugged project name, added script entry, dev tooling, smoke tests via importlib." 
   - path: AjanCodesExamples/2024/funky/1_oo
     tier: tier1
     wave: 1

@@ -5,8 +5,9 @@ import stripe
 from invoices import InvoiceData
 
 
-def compute_timestamp(hours_ago: int) -> float:
-    return (datetime.now() - timedelta(hours=hours_ago)).timestamp()
+def compute_timestamp(hours_ago: int) -> int:
+    """Return a Unix timestamp representing hours_ago in the past."""
+    return int((datetime.now() - timedelta(hours=hours_ago)).timestamp())
 
 
 def init_stripe_api() -> None:

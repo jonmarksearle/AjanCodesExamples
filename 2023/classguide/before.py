@@ -56,7 +56,7 @@ class Person:
         msg["Subject"] = "Your email has been updated."
         msg["To"] = self.email
 
-        with SMTP_SSL(SMTP_SERVER, PORT) as server:
+        with SMTP_SSL(SMTP_SERVER, PORT):
             # server.login(EMAIL, PASSWORD)
             # server.send_message(msg, EMAIL)
             pass

@@ -1,13 +1,13 @@
-[tool.poetry]
+
+[tool.hatch.build.targets.wheel]
+include = ["*.py", "**/*.py"]
+[build-system]
+requires = ['hatchling']
+build-backend = "hatchling.build"
+
+[project]
 name = "classguide"
 version = "0.0.1"
-authors = ["ArjanCodes <hi@arjancodes.com>"]
-readme = "README.md"
-
-[tool.poetry.dependencies]
-python = "^3.11"
-
-
-[build-system]
-requires = ["poetry-core"]
-build-backend = "poetry.core.masonry.api"
+authors = [{name = "ArjanCodes", email = "hi@arjancodes.com"}]
+dependencies = []
+requires-python = ">=3.11, <4.0"

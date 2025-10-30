@@ -56,10 +56,11 @@ def db_read_item(item_id: int, session: Session) -> Item:
     return Item(**db_item.__dict__)
 
 
-def db_update_item(item_id: int, session: Session) -> Item:
+def db_update_item(item_id: int, item: ItemUpdate, session: Session) -> Item:
     db_item = db_find_item(item_id, session)
 
-    for key, value in db_item.__dict__.items():
+    update_payload = item.model_dump(exclude_unset=True)
+    for key, value in update_payload.items():
         setattr(db_item, key, value)
 
     session.commit()

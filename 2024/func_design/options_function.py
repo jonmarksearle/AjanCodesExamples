@@ -1,4 +1,4 @@
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from operator import itemgetter
 from typing import TypedDict
 
@@ -33,7 +33,7 @@ def is_eligible(data: Customer, options: Options) -> bool:
 @dataclass
 class OptionsV2:
     age_limit: int = 0
-    valid_land_codes: list[str] = ["+91"]
+    valid_land_codes: list[str] = field(default_factory=lambda: ["+91"])
 
 
 def is_eligible_v2(data: Customer, options: OptionsV2) -> bool:

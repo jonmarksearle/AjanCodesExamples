@@ -68,7 +68,7 @@ def main() -> None:
     print(merge_sort([Decimal("3.14"), Decimal("2.71"), Decimal("1.61")]))
 
     # Strings (gives a type error, but still runs since the type is not enforced)
-    print(merge_sort(["3", "1", "4", "1", "5", "9", "2", "6", "5", "3", "5"]))
+    print(merge_sort(["3", "1", "4", "1", "5", "9", "2", "6", "5", "3", "5"]))  # type: ignore[arg-type, type-var]
 
     # Real numbers
     print(reverse_real_queue(deque([3.14, 2.71, 1.61])))

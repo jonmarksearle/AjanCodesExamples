@@ -42,7 +42,7 @@ def main() -> None:
         )
     )
 
-    generic_return = add_number_to_each_element_generic_return(5, [1, 2, 3, 4, 5])
+    _ = add_number_to_each_element_generic_return(5, [1, 2, 3, 4, 5])
     # because the return type is Iterable[int], we can't use list methods,
     # so this is limiting
     # print(generic_return[0])

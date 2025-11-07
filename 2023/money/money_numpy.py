@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 from dataclasses import dataclass
 from decimal import Decimal
 from typing import Self
@@ -14,16 +16,18 @@ class Money:
     def mint(cls, amount: Decimal | float, currency_symbol: str = "$") -> Self:
         return cls(np.int64(amount * 100), currency_symbol)
 
-    def __str__(self):
+    def __str__(self) -> str:
         return f"{self.currency_symbol}{self.amount_cents / 100:.2f}"
 
     def __add__(self, other: Self) -> Self:
-        if isinstance(other, Money):
-            return Money(self.amount_cents + other.amount_cents, self.currency_symbol)
+        if not isinstance(other, Money):
+            return NotImplemented
+        return type(self)(self.amount_cents + other.amount_cents, self.currency_symbol)
 
     def __sub__(self, other: Self) -> Self:
-        if isinstance(other, Money):
-            return Money(self.amount_cents - other.amount_cents, self.currency_symbol)
+        if not isinstance(other, Money):
+            return NotImplemented
+        return type(self)(self.amount_cents - other.amount_cents, self.currency_symbol)
 
 
 def main() -> None:

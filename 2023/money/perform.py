@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 import decimal
 import timeit
 
@@ -13,21 +15,21 @@ DECIMAL_NUM = decimal.Decimal("12345.6789")
 
 
 # Test functions
-def test_int():
+def test_int() -> int:
     return INT_NUM * INT_NUM + INT_NUM - INT_NUM // INT_NUM
 
 
-def test_large_int():
+def test_large_int() -> int:
     return (
         LARGE_INT_NUM * LARGE_INT_NUM + LARGE_INT_NUM - LARGE_INT_NUM // LARGE_INT_NUM
     )
 
 
-def test_float():
+def test_float() -> float:
     return FLOAT_NUM * FLOAT_NUM + FLOAT_NUM - FLOAT_NUM // FLOAT_NUM
 
 
-def test_large_float():
+def test_large_float() -> float:
     return (
         LARGE_FLOAT_NUM * LARGE_FLOAT_NUM
         + LARGE_FLOAT_NUM
@@ -35,11 +37,11 @@ def test_large_float():
     )
 
 
-def test_decimal():
+def test_decimal() -> decimal.Decimal:
     return DECIMAL_NUM * DECIMAL_NUM + DECIMAL_NUM - DECIMAL_NUM // DECIMAL_NUM
 
 
-def test_numpy():
+def test_numpy() -> np.int64:
     return NP_INT_NUM * NP_INT_NUM + NP_INT_NUM - NP_INT_NUM // NP_INT_NUM
 
 

@@ -1,29 +1,36 @@
-[tool.poetry]
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+include = ["*.py", "**/*.py"]
+
+[tool.mypy]
+strict_optional = true
+strict = true
+warn_return_any = true
+exclude = ["before/.*"]
+
+[tool.ruff]
+
+[project]
 name = "automation-api"
 version = "0.0.1"
 description = ""
-authors = ["Arjan <hi@arjancodes.com>"]
-
-[tool.poetry.dependencies]
-python = "^3.11"
-fastapi = "^0.103.1"
-sqlalchemy = "^2.0.21"
-uvicorn = "^0.23.2"
-pytest = "^7.4.2"
-slowapi = "^0.1.8"
-
-
-[tool.poetry.group.dev.dependencies]
-pylint = "^2.17.0"
-black = "^23.1.0"
-
-[build-system]
-requires = ["poetry-core"]
-build-backend = "poetry.core.masonry.api"
-
-[tool.pylint."MESSAGES CONTROL"]
-disable = [
-    "missing-class-docstring",
-    "missing-function-docstring",
-    "missing-module-docstring",
+requires-python = ">=3.11.0, <4.0"
+dependencies = [
+    "fastapi >=0.103.1.0, <1.0",
+    "slowapi >=0.1.8.0, <1.0",
+    "sqlalchemy >=2.0.21.0, <3.0",
+    "uvicorn >=0.23.2.0, <1.0",
+    "pulumi >=3.120.0, <4.0",
+    "pulumi-docker >=4.5.0, <5.0",
+    "pulumi-gcp >=7.0.0, <8.0",
+    "requests >=2.31.0, <3.0",
 ]
+
+[[project.authors]]
+name = "Arjan"
+
+[dependency-groups]
+dev = ["black >=23.1.0, <24.0", "deptry >=0.14.2, <0.15.0", "mypy >=1.6.1, <2.0.0", "pylint >=2.17.0, <3.0", "pytest >=8.0.0, <9.0", "ruff >=0.1.3, <0.2.0", "types-requests >=2.0.0, <3.0"]

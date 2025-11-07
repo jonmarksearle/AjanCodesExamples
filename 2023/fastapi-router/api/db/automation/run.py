@@ -4,6 +4,7 @@ from pathlib import Path
 import json
 import requests
 
+from collections.abc import Iterable
 from pulumi import automation as auto
 from ..core import DBAutomation
 
@@ -11,7 +12,7 @@ from ..core import DBAutomation
 STACK_NAME = "dev_auto"
 
 
-def prepare_virtual_environment(work_dir: str):
+def prepare_virtual_environment(work_dir: str) -> None:
     print("preparing virtual environment...")
     subprocess.run(
         ["python3", "-m", "venv", "venv"], check=True, cwd=work_dir, capture_output=True
@@ -38,7 +39,7 @@ def prepare_virtual_environment(work_dir: str):
     print("virtual environment is ready!")
 
 
-def run_automations(automations: list[DBAutomation]):
+def run_automations(automations: Iterable[DBAutomation]) -> None:
     for automation in automations:
         print(f"Running automation {automation.id}")
         print(f"Code: {automation.code}")

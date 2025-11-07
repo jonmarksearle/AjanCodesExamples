@@ -1,6 +1,7 @@
+from collections.abc import Generator
 from typing import Optional
 from sqlalchemy import create_engine, ForeignKey
-from sqlalchemy.orm import sessionmaker, DeclarativeBase, Mapped, mapped_column
+from sqlalchemy.orm import sessionmaker, DeclarativeBase, Mapped, mapped_column, Session
 
 DATABASE_URL = "sqlite:///test.db"
 
@@ -35,7 +36,7 @@ Base.metadata.create_all(bind=engine)
 
 
 # Dependency to get the database session
-def get_db():
+def get_db() -> Generator[Session, None, None]:
     database = session_local()
     try:
         yield database

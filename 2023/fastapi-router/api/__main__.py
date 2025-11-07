@@ -50,7 +50,7 @@ def create_cloud_run_service(
 
 
 def create_noauth_iam_policy(service: gcp.cloudrun.Service) -> None:
-    noauth_iam_policy = gcp.organizations.get_iam_policy(
+    policy_result = gcp.organizations.get_iam_policy(
         bindings=[
             gcp.organizations.GetIAMPolicyBindingArgs(
                 role="roles/run.invoker",
@@ -58,12 +58,12 @@ def create_noauth_iam_policy(service: gcp.cloudrun.Service) -> None:
             )
         ]
     )
-    noauth_iam_policy = gcp.cloudrun.IamPolicy(
+    gcp.cloudrun.IamPolicy(
         "noauthIamPolicy",
         location=service.location,
         project=service.project,
         service=service.name,
-        policy_data=noauth_iam_policy.policy_data,
+        policy_data=policy_result.policy_data,
     )
 
 

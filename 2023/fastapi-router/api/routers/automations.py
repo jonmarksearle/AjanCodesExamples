@@ -1,3 +1,5 @@
+from typing import Annotated
+
 from fastapi import APIRouter, HTTPException
 from fastapi.params import Depends
 from sqlalchemy.orm import Session
@@ -20,14 +22,16 @@ router = APIRouter(
 
 @router.post("")
 def create_automation(
-    automation: AutomationCreate, db: Session = Depends(get_db)
+    automation: AutomationCreate, db: Annotated[Session, Depends(get_db)]
 ) -> Automation:
     db_automation = create_db_automation(automation, db)
     return Automation(**db_automation.__dict__)
 
 
 @router.get("/{automation_id}")
-def read_automation(automation_id: int, db: Session = Depends(get_db)) -> Automation:
+def read_automation(
+    automation_id: int, db: Annotated[Session, Depends(get_db)]
+) -> Automation:
     try:
         db_automation = read_db_automation(automation_id, db)
     except NotFoundError as e:
@@ -39,7 +43,7 @@ def read_automation(automation_id: int, db: Session = Depends(get_db)) -> Automa
 def update_automation(
     automation_id: int,
     automation: AutomationUpdate,
-    db: Session = Depends(get_db),
+    db: Annotated[Session, Depends(get_db)],
 ) -> Automation:
     try:
         db_automation = update_db_automation(automation_id, automation, db)
@@ -49,7 +53,7 @@ def update_automation(
 
 
 @router.delete("/{automation_id}")
-def delete_item(automation_id: int, db: Session = Depends(get_db)) -> Automation:
+def delete_item(automation_id: int, db: Annotated[Session, Depends(get_db)]) -> Automation:
     try:
         db_automation = delete_db_automation(automation_id, db)
     except NotFoundError as e:

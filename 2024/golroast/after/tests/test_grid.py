@@ -3,7 +3,7 @@ from grid import Grid
 
 
 @pytest.fixture
-def grid():
+def grid() -> Grid:
     return Grid(3, 3)  # Create a 3x3 grid for testing
 
 

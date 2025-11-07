@@ -1,13 +1,17 @@
+from __future__ import annotations
+
+from collections.abc import Sequence
 from typing import Callable
+
 from grid import Grid
 
 type Rule = Callable[[int, int], int | None]
 
 
 class Game:
-    def __init__(self, grid: Grid, rules: list[Rule] | None = None):
+    def __init__(self, grid: Grid, rules: Sequence[Rule] | None = None) -> None:
         self.grid = grid
-        self.rules = rules if rules else []
+        self.rules = list(rules) if rules is not None else []
 
     def set_grid_cell(self, row: int, col: int, value: int) -> None:
         self.grid.set_cell(row, col, value)
@@ -16,7 +20,7 @@ class Game:
     def raw_grid(self) -> list[list[int]]:
         return self.grid.raw
 
-    def update(self):
+    def update(self) -> None:
         new_grid = Grid(self.grid.rows, self.grid.cols)
         for row, col, cell in self.grid:
             alive_neighbors = self.grid.alive_neighbors(row, col)
@@ -33,5 +37,5 @@ class Game:
 
         return cell
 
-    def __str__(self):
+    def __str__(self) -> str:
         return str(self.grid)

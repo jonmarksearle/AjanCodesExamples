@@ -1,3 +1,8 @@
+from __future__ import annotations
+
+from collections.abc import Iterator
+
+
 class Grid:
     def __init__(
         self, rows: int, cols: int, init_state: list[list[int]] | None = None
@@ -28,11 +33,11 @@ class Grid:
     def raw(self) -> list[list[int]]:
         return self.grid.copy()
 
-    def __str__(self):
+    def __str__(self) -> str:
         rows = ["  ".join(map(str, row)) for row in self.grid]
         return "\n".join(rows)
 
-    def __iter__(self):
+    def __iter__(self) -> Iterator[tuple[int, int, int]]:
         for row in range(self.rows):
             for col in range(self.cols):
                 yield row, col, self.grid[row][col]

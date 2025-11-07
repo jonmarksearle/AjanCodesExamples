@@ -1,15 +1,19 @@
+from __future__ import annotations
+
 from typing import Protocol
+
 import matplotlib.pyplot as plt
 
 
 class Game(Protocol):
-    def update(self): ...
+    def update(self) -> None: ...
 
     @property
     def raw_grid(self) -> list[list[int]]: ...
 
 
-def visualize_plot(game: Game, generations: int, sleep_time: float):
+
+def visualize_plot(game: Game, generations: int, sleep_time: float) -> None:
     _, ax = plt.subplots()
     game_display = ax.imshow(game.raw_grid, cmap="gray_r")
 

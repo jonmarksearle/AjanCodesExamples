@@ -1,15 +1,14 @@
-from typing import Any, Optional
+from __future__ import annotations
+
+from collections.abc import Generator
+from typing import Annotated, Any, Optional
 
 import uvicorn
 from db import Base, DBUser
-from fastapi import FastAPI, HTTPException
-from fastapi.params import Depends
+from fastapi import Depends, FastAPI, HTTPException
 from pydantic import BaseModel
 from sqlalchemy import create_engine
-from sqlalchemy.orm import (
-    Session,
-    sessionmaker,
-)
+from sqlalchemy.orm import Session, sessionmaker
 
 DATABASE_URL = "sqlite:///test.db"
 
@@ -40,8 +39,7 @@ class UserUpdate(BaseModel):
     custom_data: Optional[dict[str, Any]] = None
 
 
-# Dependency to get the database session
-def get_db():
+def get_db() -> Generator[Session, None, None]:
     database = SessionLocal()
     try:
         yield database
@@ -49,8 +47,11 @@ def get_db():
         database.close()
 
 
+DbSession = Annotated[Session, Depends(get_db)]
+
+
 @app.get("/users/{user_id}", response_model=User)
-def read_user(user_id: int, db: Session = Depends(get_db)) -> User:
+def read_user(user_id: int, db: DbSession) -> User:
     db_user = db.query(DBUser).filter(DBUser.id == user_id).first()
     if db_user is None:
         raise HTTPException(status_code=404, detail="User not found")
@@ -58,7 +59,7 @@ def read_user(user_id: int, db: Session = Depends(get_db)) -> User:
 
 
 @app.post("/users", response_model=User)
-def create_user(user: UserCreate, db: Session = Depends(get_db)) -> User:
+def create_user(user: UserCreate, db: DbSession) -> User:
     db_user = DBUser(**user.model_dump())
     db.add(db_user)
     db.commit()
@@ -67,7 +68,7 @@ def create_user(user: UserCreate, db: Session = Depends(get_db)) -> User:
 
 
 @app.put("/users/{user_id}", response_model=User)
-def update_user(user_id: int, user: UserUpdate, db: Session = Depends(get_db)) -> User:
+def update_user(user_id: int, user: UserUpdate, db: DbSession) -> User:
     db_user = db.query(DBUser).filter(DBUser.id == user_id).first()
     if db_user is None:
         raise HTTPException(status_code=404, detail="User not found")
@@ -78,7 +79,7 @@ def update_user(user_id: int, user: UserUpdate, db: Session = Depends(get_db)) -
 
 
 @app.delete("/users/{user_id}", response_model=User)
-def delete_user(user_id: int, db: Session = Depends(get_db)) -> User:
+def delete_user(user_id: int, db: DbSession) -> User:
     db_user = db.query(DBUser).filter(DBUser.id == user_id).first()
     if db_user is None:
         raise HTTPException(status_code=404, detail="User not found")
@@ -87,7 +88,7 @@ def delete_user(user_id: int, db: Session = Depends(get_db)) -> User:
     return User(**db_user.dict())
 
 
-def main():
+def main() -> None:
     uvicorn.run("main:app", host="0.0.0.0", port=8000, reload=True)
 
 

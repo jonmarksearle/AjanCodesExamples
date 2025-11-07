@@ -1,4 +1,7 @@
+from __future__ import annotations
+
 import json
+
 from typing import Any, Optional
 
 from sqlalchemy import String
@@ -14,13 +17,14 @@ class Base(DeclarativeBase):
     custom_data: Mapped[Optional[str]]
 
     @validates("custom_data")
-    def validate_custom_data(self, _: str, custom_data: Any) -> str:
+    def validate_custom_data(
+        self, _: str, custom_data: str | dict[str, Any] | None
+    ) -> str:
         if not custom_data:
             return "{}"
-        elif isinstance(custom_data, dict):
+        if isinstance(custom_data, dict):
             return json.dumps(custom_data)
-        else:
-            return custom_data
+        return custom_data
 
     def update_item(self, key: str, value: Any) -> None:
         if value is None:
@@ -36,7 +40,8 @@ class Base(DeclarativeBase):
 
     def update_custom_data(self, custom_data: dict[str, Any]) -> None:
         # create JSON of current custom_data
-        custom_data_json = json.loads(self.custom_data or "{}")
+        stored_json = self.custom_data or "{}"
+        custom_data_json: dict[str, Any] = json.loads(stored_json)
         # unset keys with value None and update the rest
         for k, v in custom_data.items():
             if v is None:
@@ -52,7 +57,7 @@ class Base(DeclarativeBase):
             if key.startswith("_"):
                 continue
             elif key == "custom_data":
-                export_dict[key] = json.loads(value)
+                export_dict[key] = json.loads(value or "{}")
             else:
                 export_dict[key] = value
         return export_dict

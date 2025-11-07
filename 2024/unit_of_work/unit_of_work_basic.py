@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 from dataclasses import dataclass, field
 
 
@@ -8,9 +10,9 @@ class User:
 
 @dataclass
 class UnitOfWork:
-    new_users: list = field(default_factory=list)
-    dirty_users: list = field(default_factory=list)
-    removed_users: list = field(default_factory=list)
+    new_users: list[User] = field(default_factory=list)
+    dirty_users: list[User] = field(default_factory=list)
+    removed_users: list[User] = field(default_factory=list)
 
     def register_new(self, user: User) -> None:
         self.new_users.append(user)
@@ -27,21 +29,21 @@ class UnitOfWork:
         self.update_dirty()
         self.delete_removed()
 
-    def insert_new(self):
+    def insert_new(self) -> None:
         for obj in self.new_users:
             # Insert new object into the database
             print(f"Inserting {obj}")
             # For demonstration, pretend we insert into a database here
         self.new_users.clear()
 
-    def update_dirty(self):
+    def update_dirty(self) -> None:
         for obj in self.dirty_users:
             # Update existing object in the database
             print(f"Updating {obj}")
             # For demonstration, pretend we update in a database here
         self.dirty_users.clear()
 
-    def delete_removed(self):
+    def delete_removed(self) -> None:
         for obj in self.removed_users:
             # Remove object from the database
             print(f"Deleting {obj}")

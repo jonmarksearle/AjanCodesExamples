@@ -1,20 +1,26 @@
+from __future__ import annotations
+
 import contextlib
+from collections.abc import Iterator
 from typing import Optional
 
-from sqlalchemy import ForeignKey, String, create_engine
+from sqlalchemy import ForeignKey, String, create_engine, select
 from sqlalchemy.orm import (
+    DeclarativeBase,
     Mapped,
-    declarative_base,
+    Session,
     mapped_column,
     relationship,
-    scoped_session,
     sessionmaker,
 )
 
 DATABASE_URL = "sqlite:///:memory:"
 engine = create_engine(DATABASE_URL)
-Session = scoped_session(sessionmaker(bind=engine))
-Base = declarative_base()
+SessionFactory = sessionmaker(bind=engine)
+
+
+class Base(DeclarativeBase):
+    pass
 
 
 class User(Base):
@@ -114,23 +120,22 @@ def get_user(session: Session, user_id: int) -> User:
 
 
 def get_users(session: Session) -> list[User]:
-    users: list[User] = session.query(User).all()
-    return users
+    return list(session.scalars(select(User)))
 
 
 Base.metadata.create_all(engine)
 
 
 @contextlib.contextmanager
-def unit():
-    session = Session()
+def unit() -> Iterator[Session]:
+    session = SessionFactory()
     try:
         yield session
         session.commit()
-    except Exception as e:
+    except Exception:
         print("Rolling back")
         session.rollback()
-        raise e
+        raise
     finally:
         session.close()
 

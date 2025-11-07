@@ -5,7 +5,7 @@ import aiofiles
 
 
 class AsyncServer:
-    def __init__(self, host: str = "127.0.0.1", port: int = 3000):
+    def __init__(self, host: str = "127.0.0.1", port: int = 3000) -> None:
         self.host = host
         self.port = port
 
@@ -29,15 +29,15 @@ class AsyncServer:
 
 
 class AsyncRequestHandler:
-    def __init__(self, reader: asyncio.StreamReader, writer: asyncio.StreamWriter):
+    def __init__(self, reader: asyncio.StreamReader, writer: asyncio.StreamWriter) -> None:
         self.reader = reader
         self.writer = writer
 
     async def process_request(self) -> None:
-        request = await self.reader.read(1024)
-        request = request.decode("utf-8")
-        logging.info(f"Request: {request}")
-        await self.handle_request(request)
+        request_bytes = await self.reader.read(1024)
+        request_text = request_bytes.decode("utf-8")
+        logging.info(f"Request: {request_text}")
+        await self.handle_request(request_text)
 
     async def handle_request(self, request: str) -> None:
         path = self.get_path(request)

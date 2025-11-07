@@ -4,7 +4,7 @@ import time
 
 
 class Server:
-    def __init__(self, host: str = "127.0.0.1", port: int = 3000):
+    def __init__(self, host: str = "127.0.0.1", port: int = 3000) -> None:
         self.host = host
         self.port = port
         self.server_socket = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
@@ -28,20 +28,20 @@ class Server:
 
 
 class RequestHandler:
-    def __init__(self, conn: socket.socket):
+    def __init__(self, conn: socket.socket) -> None:
         self.conn = conn
 
-    def process_request(self):
+    def process_request(self) -> None:
         request = self.conn.recv(1024).decode("utf-8")
         logging.info(f"Request: {request}")
         self.handle_request(request)
 
-    def handle_request(self, request: str):
+    def handle_request(self, request: str) -> None:
         path = self.get_path(request)
         response = self.generate_response(path)
         self.conn.sendall(response.encode())
 
-    def get_path(self, request: str):
+    def get_path(self, request: str) -> str:
         try:
             path = request.split(" ")[1]
             if path == "/":
@@ -50,7 +50,7 @@ class RequestHandler:
         except IndexError:
             return "index.html"
 
-    def generate_response(self, path: str):
+    def generate_response(self, path: str) -> str:
         time.sleep(2)
         try:
             with open(path, "r") as file:

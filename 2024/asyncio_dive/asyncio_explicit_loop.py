@@ -1,13 +1,13 @@
 import asyncio
 
 
-async def do_io():
+async def do_io() -> None:
     print("io start")
     await asyncio.sleep(2)
     print("io end")
 
 
-async def do_other_things():
+async def do_other_things() -> None:
     print("doing other things")
 
 

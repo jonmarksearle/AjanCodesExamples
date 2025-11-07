@@ -9,7 +9,7 @@ logging.basicConfig(level=logging.INFO)
 
 
 class Router:
-    def __init__(self):
+    def __init__(self) -> None:
         self.routes: dict[str, Callable[..., Awaitable[Any]]] = {}
 
     def route(
@@ -46,7 +46,7 @@ class Router:
 class AsyncAPIServer:
     def __init__(
         self, host: str = "127.0.0.1", port: int = 3000, router: Optional[Router] = None
-    ):
+    ) -> None:
         self.host = host
         self.port = port
         self.router = router if router is not None else Router()
@@ -71,21 +71,21 @@ class AsyncAPIServer:
 
     def route(
         self, path: str, method: str = "GET"
-    ) -> Callable[..., Callable[..., Awaitable[Any]]]:
+    ) -> Callable[[Callable[..., Awaitable[Any]]], Callable[..., Awaitable[Any]]]:
         return self.router.route(path, method)
 
 
 class AsyncAPIRequestHandler:
     def __init__(
         self, reader: asyncio.StreamReader, writer: asyncio.StreamWriter, router: Router
-    ):
+    ) -> None:
         self.reader = reader
         self.writer = writer
         self.router = router
 
     async def process_request(self) -> None:
-        request_line = await self.reader.readline()
-        request_line = request_line.decode("utf-8").strip()
+        request_line_bytes = await self.reader.readline()
+        request_line = request_line_bytes.decode("utf-8").strip()
         logging.info(f"Request: {request_line}")
         method, path, _ = request_line.split(" ")
 
@@ -108,7 +108,7 @@ class AsyncAPIRequestHandler:
         self.writer.close()
 
     async def read_headers(self) -> Optional[int]:
-        content_length = None
+        content_length: Optional[int] = None
         while True:
             line = await self.reader.readline()
             if line == b"\r\n":  # End of headers

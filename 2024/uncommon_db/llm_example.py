@@ -2,7 +2,7 @@ import base64
 import json
 import os
 import uuid
-from typing import Any
+from typing import Any, cast
 
 from chat import chatter
 from dotenv import load_dotenv
@@ -41,14 +41,18 @@ def retrieve_data(id: str) -> JSONObject:
     response = chat(retrieve_prompt)
 
     # Base64 decode the response
-    return json.loads(base64.b64decode(response).decode())
+    decoded = json.loads(base64.b64decode(response).decode())
+    if not isinstance(decoded, dict):
+        raise HTTPException(status_code=500, detail="Invalid response from chat model")
+    return cast(JSONObject, decoded)
 
 
 @app.post("/", response_model=str)
-async def store_endpoint(request: Request):
+async def store_endpoint(request: Request) -> str:
     data = await request.json()
-    return store_data(data)
-    return id
+    if not isinstance(data, dict):
+        raise HTTPException(status_code=400, detail="Request payload must be a JSON object")
+    return store_data(cast(JSONObject, data))
 
 
 @app.get("/{id}", response_model=JSONObject)

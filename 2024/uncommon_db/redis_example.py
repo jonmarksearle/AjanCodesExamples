@@ -1,13 +1,25 @@
 import subprocess
 import threading
 import time
+from typing import Any, cast
 
 import redis
+from redis.client import PubSub
 
 type RedisProcess = subprocess.Popen[bytes]
 
 # Flag to control the listener thread
 stop_listening = threading.Event()
+
+
+def _decode(value: bytes | str | None) -> str:
+    if isinstance(value, bytes):
+        return value.decode("utf-8")
+    if isinstance(value, str):
+        return value
+    if value is None:
+        raise ValueError("Redis returned no data")
+    return str(value)
 
 
 # Start Redis server locally (this will run as a subprocess)
@@ -29,7 +41,8 @@ def real_time_data(r: redis.Redis) -> None:
     r.set("page_views", 0)
     r.incr("page_views")
     r.incr("page_views")
-    page_views = r.get("page_views").decode("utf-8")
+    page_views_raw = cast(bytes | str | None, r.get("page_views"))
+    page_views = _decode(page_views_raw)
     print(f"Page views: {page_views}")
 
 
@@ -38,7 +51,8 @@ def task_queue(r: redis.Redis) -> None:
     r.rpush("task_queue", "task2")
     r.rpush("task_queue", "task3")
 
-    task = r.lpop("task_queue").decode("utf-8")
+    task_raw = cast(bytes | str | None, r.lpop("task_queue"))
+    task = _decode(task_raw)
     print(f"Processing task: {task}")
 
 
@@ -48,26 +62,32 @@ def redis_set(r: redis.Redis) -> None:
     r.sadd("unique_users", "user1")  # Duplicate, will not be added
 
     unique_users = r.smembers("unique_users")
-    print(f"Unique users: {[user.decode('utf-8') for user in unique_users]}")
+    if not isinstance(unique_users, set):
+        raise RuntimeError("Redis returned an asynchronous result; expected set")
+    decoded_users = [_decode(user) for user in unique_users]
+    print(f"Unique users: {decoded_users}")
 
 
 def expiring_data(r: redis.Redis) -> None:
     r.set("session_token", "abc123", ex=3600)  # Expires in 1 hour
-    session_token = r.get("session_token").decode("utf-8")
+    session_token_raw = cast(bytes | str | None, r.get("session_token"))
+    session_token = _decode(session_token_raw)
     print(f"Session token: {session_token} (will expire in 1 hour)")
 
 
 def pub_sub_messaging(r: redis.Redis) -> None:
-    def message_handler(message):
-        print(f"Received message: {message['data'].decode('utf-8')}")
+    stop_listening.clear()
 
-    def listen_for_messages():
-        p = r.pubsub()
-        p.subscribe("my-channel")
-        # Listen for messages with a timeout to periodically check for stop signal
+    def message_handler(message: dict[str, Any]) -> None:
+        data = _decode(cast(bytes | str | None, message.get("data")))
+        print(f"Received message: {data}")
+
+    def listen_for_messages() -> None:
+        pubsub = cast(PubSub, r.pubsub())  # type: ignore[no-untyped-call]
+        pubsub.subscribe("my-channel")  # type: ignore[no-untyped-call]
         while not stop_listening.is_set():
-            message = p.get_message(timeout=1.0)  # Timeout set to 1 second
-            if message and message["type"] == "message":
+            message = cast(dict[str, Any] | None, pubsub.get_message(timeout=1.0))
+            if message and message.get("type") == "message":
                 message_handler(message)
 
     # Start a thread to listen for messages
@@ -83,9 +103,8 @@ def pub_sub_messaging(r: redis.Redis) -> None:
     # Allow some time for the message to be processed
     time.sleep(0.5)
 
-    # Signal the listener thread to stop
     stop_listening.set()
-    listener_thread.join()  # Wait for the listener thread to finish
+    listener_thread.join()
 
 
 def main() -> None:

@@ -1,6 +1,7 @@
 from typing import Callable
 
 from openai import OpenAI
+from openai.types.chat import ChatCompletionMessageParam
 
 # Models
 GPT3_TURBO = "gpt-3.5-turbo"
@@ -13,7 +14,7 @@ type ChatFn = Callable[[str], str]
 def chatter(api_key: str, model: str = GPT4_MINI) -> ChatFn:
     ai_client = OpenAI(api_key=api_key)
 
-    messages = [
+    messages: list[ChatCompletionMessageParam] = [
         {
             "role": "system",
             "content": "You are a key-value store. Whevener I mention a UUID, respond with the data associated with that UUID.",

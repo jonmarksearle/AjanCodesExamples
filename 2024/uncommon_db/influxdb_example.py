@@ -1,15 +1,17 @@
 from datetime import datetime
+from typing import Any, cast
 
 import numpy as np
-from influxdb_client import InfluxDBClient, Point, Task, WritePrecision
 from influxdb_client.client.write_api import SYNCHRONOUS
+
+influxdb_client = cast(Any, __import__("influxdb_client"))
 
 # Set up the InfluxDB client (replace with your token, org, and bucket details)
 token = "your_token"
 org = "your_org"
 bucket = "example_bucket"
 
-client = InfluxDBClient(url="http://localhost:8086", token=token)
+client = influxdb_client.InfluxDBClient(url="http://localhost:8086", token=token)
 
 # Example 1: Writing Time-Series Data to InfluxDB 2
 write_api = client.write_api(write_options=SYNCHRONOUS)
@@ -17,10 +19,10 @@ write_api = client.write_api(write_options=SYNCHRONOUS)
 # Simulate some data points
 for i in range(100):
     point = (
-        Point("cpu_load")
+        influxdb_client.Point("cpu_load")
         .tag("host", "server01")
         .field("value", np.random.uniform(0.5, 1.5))
-        .time(datetime.now(), WritePrecision.NS)
+        .time(datetime.now(), influxdb_client.WritePrecision.NS)
     )
     write_api.write(bucket=bucket, org=org, record=point)
 
@@ -46,7 +48,7 @@ for table in tables:
 
 # Example 3: Task Automation - Continuous Data Processing
 # Create a task that automatically calculates and stores a rolling average every minute
-task = Task(
+task = influxdb_client.Task(
     name="cpu_load_moving_avg",
     flux=f"""
     option task = {{

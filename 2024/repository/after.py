@@ -1,37 +1,18 @@
+from __future__ import annotations
+
 import contextlib
 import sqlite3
-from abc import ABC, abstractmethod
+from collections.abc import Iterator
 from dataclasses import dataclass
-from typing import Optional
+
+from repository import Repository
 
 
 @dataclass
 class Post:
     title: str
     content: str
-    id: Optional[int] = None
-
-
-class Repository[T](ABC):
-    @abstractmethod
-    def get(self, id: int) -> T:
-        raise NotImplementedError
-
-    @abstractmethod
-    def get_all(self) -> list[T]:
-        raise NotImplementedError
-
-    @abstractmethod
-    def add(self, **kwargs: object) -> None:
-        raise NotImplementedError
-
-    @abstractmethod
-    def update(self, id: int, **kwargs: object) -> None:
-        raise NotImplementedError
-
-    @abstractmethod
-    def delete(self, id: int) -> None:
-        raise NotImplementedError
+    id: int | None = None
 
 
 class PostRepository(Repository[Post]):
@@ -40,7 +21,7 @@ class PostRepository(Repository[Post]):
         self.create_table()
 
     @contextlib.contextmanager
-    def connect(self):
+    def connect(self) -> Iterator[sqlite3.Cursor]:
         with sqlite3.connect(self.db_path) as conn:
             yield conn.cursor()
 

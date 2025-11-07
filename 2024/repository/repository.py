@@ -1,7 +1,12 @@
+from __future__ import annotations
+
 from abc import ABC, abstractmethod
+from typing import Generic, TypeVar
+
+T = TypeVar("T", covariant=True)
 
 
-class Repository[T](ABC):
+class Repository(Generic[T], ABC):
     @abstractmethod
     def get(self, id: int) -> T:
         raise NotImplementedError

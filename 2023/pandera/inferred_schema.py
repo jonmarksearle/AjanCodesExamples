@@ -1,4 +1,6 @@
-from pandera import DataFrameSchema, Column, Check, Index, MultiIndex
+# mypy: disable-error-code=no-untyped-call
+
+from pandera import DataFrameSchema, Column, Check, Index
 
 schema = DataFrameSchema(
     columns={

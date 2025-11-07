@@ -1,3 +1,5 @@
+# mypy: disable-error-code=no-untyped-call
+
 from pandera import Check, Column, DataFrameSchema
 
 schema = DataFrameSchema(

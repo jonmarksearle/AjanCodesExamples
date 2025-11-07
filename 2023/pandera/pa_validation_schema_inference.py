@@ -1,5 +1,4 @@
 from pathlib import Path
-
 import pandas as pd
 import pandera as pa
 
@@ -18,7 +17,8 @@ def main() -> None:
     products_inferred_schema = pa.infer_schema(products)
 
     with open("inferred_schema.py", "w") as file:
-        file.write(products_inferred_schema.to_script())
+        schema_script = str(products_inferred_schema.to_script())
+        file.write(schema_script)
 
     try:
         schema.validate(products, lazy=True)

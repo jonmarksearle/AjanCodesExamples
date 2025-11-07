@@ -1,8 +1,10 @@
+from __future__ import annotations
+
 import hashlib
 import time
 from dataclasses import dataclass
 from functools import wraps
-from typing import Any, Callable
+from typing import Any, Awaitable, Callable
 
 from fastapi import FastAPI, HTTPException, Request
 
@@ -16,14 +18,17 @@ class RateLimit:
     period: int
 
 
-api_key_limits = {
+Endpoint = Callable[[Request], Awaitable[Any]]
+
+
+api_key_limits: dict[str, RateLimit] = {
     "api_key_1": RateLimit(max_calls=5, period=60),
     "api_key_2": RateLimit(max_calls=10, period=60),
 }
 
 
-def rate_limit():
-    def decorator(func: Callable[[Request], Any]) -> Callable[[Request], Any]:
+def rate_limit() -> Callable[[Endpoint], Endpoint]:
+    def decorator(func: Endpoint) -> Endpoint:
         usage: dict[str, list[float]] = {}
 
         @wraps(func)
@@ -73,7 +78,7 @@ def rate_limit():
 
 @app.get("/")
 @rate_limit()
-async def read_root(request: Request):
+async def read_root(request: Request) -> dict[str, str]:
     return {"message": "Hello, World!"}
 
 

@@ -1,9 +1,12 @@
+from __future__ import annotations
+
 import sqlite3
 from dataclasses import dataclass
-from typing import List, Type, Optional, Self
+from typing import Optional, Self, Type
 
 import inject
 import pydantic
+from inject import Binder
 from pydantic import BaseModel
 
 
@@ -13,8 +16,12 @@ class Blog(BaseModel):
     post_id: Optional[int] = pydantic.Field(default=None, ge=1)
 
 
+def _resolve_cursor(cursor: sqlite3.Cursor | None) -> sqlite3.Cursor:
+    return cursor if cursor is not None else inject.instance(sqlite3.Cursor)
+
+
 @dataclass
-class Repository[ModelType: BaseModel]:
+class Repository[ModelType: Blog]:
     create_table_sql: str
     create_new_sql: str
     get_sql: str
@@ -23,42 +30,42 @@ class Repository[ModelType: BaseModel]:
     all_sql: str
     model: Type[ModelType]
 
-    @inject.params(cursor=sqlite3.Cursor)
-    def create_table(self, cursor: sqlite3.Cursor) -> Self:
-        cursor.execute(self.create_table_sql)
-        cursor.connection.commit()
+    def create_table(self, cursor: sqlite3.Cursor | None = None) -> Self:
+        cur = _resolve_cursor(cursor)
+        cur.execute(self.create_table_sql)
+        cur.connection.commit()
         return self
 
-    @inject.params(cursor=sqlite3.Cursor)
-    def create_new(self, model: ModelType, cursor: sqlite3.Cursor) -> ModelType:
-        cursor.execute(self.create_new_sql, model.model_dump())
-        cursor.connection.commit()
-        model.post_id = cursor.lastrowid
+    def create_new(self, model: ModelType, cursor: sqlite3.Cursor | None = None) -> ModelType:
+        cur = _resolve_cursor(cursor)
+        cur.execute(self.create_new_sql, model.model_dump())
+        cur.connection.commit()
+        model.post_id = cur.lastrowid
         return model
 
-    @inject.params(cursor=sqlite3.Cursor)
-    def get(self, post_id: int, cursor: sqlite3.Cursor) -> ModelType:
-        cursor.execute(self.get_sql, {"post_id": post_id})
-        row = cursor.fetchone()
+    def get(self, post_id: int, cursor: sqlite3.Cursor | None = None) -> ModelType | None:
+        cur = _resolve_cursor(cursor)
+        cur.execute(self.get_sql, {"post_id": post_id})
+        row = cur.fetchone()
         if row is None:
             return None
         return self.model.model_validate(dict(row))
 
-    @inject.params(cursor=sqlite3.Cursor)
-    def update(self, model: ModelType, cursor: sqlite3.Cursor) -> ModelType:
-        cursor.execute(self.update_sql, model.model_dump())
-        cursor.connection.commit()
+    def update(self, model: ModelType, cursor: sqlite3.Cursor | None = None) -> ModelType:
+        cur = _resolve_cursor(cursor)
+        cur.execute(self.update_sql, model.model_dump())
+        cur.connection.commit()
         return model
 
-    @inject.params(cursor=sqlite3.Cursor)
-    def delete(self, post_id: int, cursor: sqlite3.Cursor) -> None:
-        cursor.execute(self.delete_sql, {"post_id": post_id})
-        cursor.connection.commit()
+    def delete(self, post_id: int, cursor: sqlite3.Cursor | None = None) -> None:
+        cur = _resolve_cursor(cursor)
+        cur.execute(self.delete_sql, {"post_id": post_id})
+        cur.connection.commit()
 
-    @inject.params(cursor=sqlite3.Cursor)
-    def all(self, cursor: sqlite3.Cursor) -> List[ModelType]:
-        cursor.execute(self.all_sql)
-        rows = cursor.fetchall()
+    def all(self, cursor: sqlite3.Cursor | None = None) -> list[ModelType]:
+        cur = _resolve_cursor(cursor)
+        cur.execute(self.all_sql)
+        rows = cur.fetchall()
         return list(map(self.model.model_validate, map(dict, rows)))
 
 
@@ -79,42 +86,43 @@ class BlogRepository(Repository[Blog]):
     model: Type[Blog] = Blog
 
 
-@inject.params(repo=BlogRepository)
-def create_table(repo: BlogRepository):
-    repo.create_table()
+def get_repo() -> BlogRepository:
+    return inject.instance(BlogRepository)
 
 
-@inject.params(repo=BlogRepository)
-def create_blog(title: str, content: str, repo: BlogRepository) -> Blog:
-    return repo.create_new(Blog(title=title, content=content))
+def create_table(repo: BlogRepository | None = None) -> None:
+    (repo or get_repo()).create_table()
 
 
-@inject.params(repo=BlogRepository)
-def get_blog(post_id: int, repo: BlogRepository) -> Blog:
-    return repo.get(post_id)
+def create_blog(title: str, content: str, repo: BlogRepository | None = None) -> Blog:
+    return (repo or get_repo()).create_new(Blog(title=title, content=content))
 
 
-@inject.params(repo=BlogRepository)
-def update_blog(post_id: int, title: str, content: str, repo: BlogRepository) -> Blog:
-    return repo.update(Blog(post_id=post_id, title=title, content=content))
+def get_blog(post_id: int, repo: BlogRepository | None = None) -> Blog | None:
+    return (repo or get_repo()).get(post_id)
 
 
-@inject.params(repo=BlogRepository)
-def delete_blog(post_id: int, repo: BlogRepository) -> None:
-    return repo.delete(post_id)
+def update_blog(
+    post_id: int, title: str, content: str, repo: BlogRepository | None = None
+) -> Blog:
+    return (repo or get_repo()).update(Blog(post_id=post_id, title=title, content=content))
 
 
-@inject.params(repo=BlogRepository)
-def all_blogs(repo: BlogRepository) -> List[Blog]:
-    return repo.all()
+def delete_blog(post_id: int, repo: BlogRepository | None = None) -> None:
+    (repo or get_repo()).delete(post_id)
+
+
+def all_blogs(repo: BlogRepository | None = None) -> list[Blog]:
+    return (repo or get_repo()).all()
 
 
 def init(db: sqlite3.Connection) -> None:
-    inject.configure(
-        lambda binder: binder.bind_to_constructor(sqlite3.Connection, db)
-        .bind_to_provider(sqlite3.Cursor, db.cursor)
-        .bind(BlogRepository, BlogRepository())
-    )
+    def configure(binder: Binder) -> None:
+        binder.bind(sqlite3.Connection, db)
+        binder.bind_to_provider(sqlite3.Cursor, db.cursor)
+        binder.bind(BlogRepository, BlogRepository())
+
+    inject.configure(configure)
 
 
 def main() -> None:
@@ -129,15 +137,15 @@ def main() -> None:
 
     create_blog("Hello", "World")
     post = get_blog(1)
-    assert post.title == "Hello", post.title
-    assert post.content == "World", post.content
-    assert post.post_id == 1, post.post_id
+    assert post is not None and post.title == "Hello"
+    assert post is not None and post.content == "World"
+    assert post is not None and post.post_id == 1
 
     update_blog(1, "Goodbye", "World")
     post = get_blog(1)
-    assert post.title == "Goodbye", post.title
-    assert post.content == "World", post.content
-    assert post.post_id == 1, post.post_id
+    assert post is not None and post.title == "Goodbye"
+    assert post is not None and post.content == "World"
+    assert post is not None and post.post_id == 1
 
     delete_blog(1)
     post = get_blog(1)

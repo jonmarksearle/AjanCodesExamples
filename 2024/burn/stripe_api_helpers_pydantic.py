@@ -22,22 +22,22 @@ def init_stripe_api() -> None:
 
 
 def compute_gross_profit(invoice: InvoiceData) -> float:
-    return invoice.amount - invoice.application_fee
+    return float(invoice.amount) - float(invoice.application_fee)
 
 
 def get_application_fee(payment_intent: stripe.PaymentIntent) -> int:
     charge_id = payment_intent["latest_charge"]
-    charge = stripe.Charge.retrieve(charge_id)
+    charge: stripe.Charge = stripe.Charge.retrieve(charge_id)
     if not charge:
         raise ValueError(f"Charge with id {charge_id} not found.")
 
-    balance_transaction = stripe.BalanceTransaction.retrieve(
+    balance_transaction: stripe.BalanceTransaction = stripe.BalanceTransaction.retrieve(
         charge["balance_transaction"]
     )
     if not balance_transaction:
         raise ValueError("Balance transaction not found.")
 
-    return balance_transaction["fee"]
+    return int(balance_transaction["fee"])
 
 
 def construct_invoice_data_from_stripe(

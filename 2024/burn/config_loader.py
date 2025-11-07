@@ -10,4 +10,5 @@ def load_config(config_file_path: str) -> dict[str, Any]:
         return DEFAULT_CONFIG
     with open(config_file_path, "r") as f:
         config_data = f.read()
-        return json.loads(config_data)
+        config_dict: dict[str, Any] = json.loads(config_data)
+        return config_dict

@@ -1,7 +1,12 @@
+from __future__ import annotations
+
+from typing import Any
+
 import sqlalchemy as sa
+from sqlalchemy.engine import Connection, Row
 
 engine = sa.create_engine("sqlite:///:memory:")
-connection = engine.connect()
+connection: Connection = engine.connect()
 
 metadata = sa.MetaData()
 
@@ -19,7 +24,7 @@ def insert_user(username: str, email: str) -> None:
     connection.execute(query)
 
 
-def select_user(username: str) -> sa.engine.Result:
+def select_user(username: str) -> Row[Any] | None:
     query = user_table.select().where(user_table.c.username == username)
     result = connection.execute(query)
     return result.fetchone()

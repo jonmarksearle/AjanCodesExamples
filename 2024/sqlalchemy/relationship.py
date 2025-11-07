@@ -1,17 +1,24 @@
+from __future__ import annotations
+
 import hashlib
-import typing
+from typing import List
+
 import sqlalchemy as sa
+from sqlalchemy import select
 from sqlalchemy.orm import (
-    declarative_base,
+    DeclarativeBase,
+    Mapped,
     mapped_column,
     relationship,
     sessionmaker,
-    Mapped,
 )
 
 db = sa.create_engine("sqlite:///:memory:")
 Session = sessionmaker(bind=db)
-Base = declarative_base()
+
+
+class Base(DeclarativeBase):
+    pass
 
 
 class User(Base):
@@ -20,7 +27,7 @@ class User(Base):
     auth: Mapped["UserAuth"] = relationship(
         "UserAuth", uselist=False, back_populates="user"
     )
-    posts: Mapped[typing.List["UserPost"]] = relationship(
+    posts: Mapped[List["UserPost"]] = relationship(
         "UserPost", back_populates="user"
     )
 
@@ -36,12 +43,12 @@ class User(Base):
 class UserAuth(Base):
     __tablename__ = "user_auth"
 
-    id: int = sa.Column(
-        sa.Integer, sa.ForeignKey("users.id"), primary_key=True, index=True, unique=True
+    id: Mapped[int] = mapped_column(
+        sa.ForeignKey("users.id"), primary_key=True, index=True, unique=True
     )
-    username: str = sa.Column(sa.String)
-    email: str = sa.Column(sa.String, unique=True)
-    password_hash: str = sa.Column(sa.String)
+    username: Mapped[str] = mapped_column(sa.String)
+    email: Mapped[str] = mapped_column(sa.String, unique=True)
+    password_hash: Mapped[str] = mapped_column(sa.String)
     user: Mapped["User"] = relationship("User", back_populates="auth")
 
     def __init__(self, username: str, email: str):
@@ -60,11 +67,11 @@ class UserAuth(Base):
 
 class UserPost(Base):
     __tablename__ = "user_posts"
-    id: int = sa.Column(sa.Integer, primary_key=True)
-    user_id: int = sa.Column(
-        sa.Integer, sa.ForeignKey("users.id"), nullable=False, index=True
+    id: Mapped[int] = mapped_column(primary_key=True)
+    user_id: Mapped[int] = mapped_column(
+        sa.ForeignKey("users.id"), nullable=False, index=True
     )
-    content: str = sa.Column(sa.String)
+    content: Mapped[str] = mapped_column(sa.String)
     user: Mapped["User"] = relationship("User", back_populates="posts")
 
     def __repr__(self) -> str:
@@ -81,7 +88,8 @@ def main() -> None:
         session.add(post)
 
     with Session.begin() as session:
-        user = session.query(User).first()
+        user = session.execute(select(User)).scalar_one()
+
         print(user)
         print(user.auth)
         print(user.posts)
@@ -89,7 +97,9 @@ def main() -> None:
         print(f"Password check: {user.auth.check_password('password')}")
         print(f"Password check: {user.auth.check_password('wrongpassword')}")
 
-        posts = session.query(UserPost).filter(UserPost.user == user).all()
+        posts = session.execute(
+            select(UserPost).where(UserPost.user_id == user.id)
+        ).scalars().all()
         print(posts)
 
 

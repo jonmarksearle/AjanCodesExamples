@@ -1,14 +1,23 @@
-[tool.poetry]
-name = "Bad object-oriented practices"
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+include = ["*.py", "**/*.py"]
+
+[tool.mypy]
+strict = true
+warn_return_any = true
+
+[tool.ruff]
+
+[project]
+name = "bad-object-oriented-practices"
 version = "0.1.0"
 description = ""
-license = "MIT"
-package-mode = false
+authors = []
+requires-python = ">=3.11.0, <4.0"
+dependencies = []
 
-[tool.poetry.dependencies]
-python = "^3.11"
-
-[build-system]
-requires = ["poetry-core"]
-build-backend = "poetry.core.masonry.api"
-
+[dependency-groups]
+dev = ["deptry >=0.14.2, <0.15.0", "mypy >=1.6.1, <2.0.0", "pytest >=8.0.0, <9.0", "ruff >=0.1.3, <0.2.0"]

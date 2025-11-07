@@ -1,15 +1,11 @@
+from typing import cast
+
 import streamlit as st
 from matplotlib.figure import Figure
 from py_wanderer import ALGORITHMS, HEURISTICS
 from py_wanderer.plotter import plot_maze_with_paths
 
-from utils import (
-    generate_maze,
-    solve_maze,
-    MazeConfig,
-    SolvingStrategy,
-    SolvingStrategies,
-)
+from utils import generate_maze, solve_maze, MazeConfig, SolvingStrategies
 
 
 def configure_page() -> None:
@@ -82,7 +78,7 @@ def create_plot(maze_config: MazeConfig) -> Figure:
         maze_config.room_size_range,
     )
     paths = solve_maze(maze, maze_config.solving_strategies)
-    fig = plot_maze_with_paths(maze, paths)
+    fig = cast(Figure, plot_maze_with_paths(maze, paths))
     return fig
 
 

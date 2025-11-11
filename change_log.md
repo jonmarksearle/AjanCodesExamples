@@ -1276,3 +1276,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:40:11+11:00
 Action: Gates and fixes for ./2023/poetry
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:40:12+11:00
+Action: Gates and fixes for ./2023/poetry/app
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

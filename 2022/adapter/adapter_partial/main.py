@@ -14,7 +14,7 @@ def main() -> None:
     with open("config.xml", encoding="utf8") as file:
         config_xml = file.read()
     soup = BeautifulSoup(config_xml, "xml")
-    bs_adapter_fn = partial(get_from_bs, soup)
+    partial(get_from_bs, soup)
     experiment = Experiment(config.get)
     # experiment = Experiment(bs_adapter_fn)
     experiment.run()

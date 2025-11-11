@@ -72,3 +72,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:34:18+11:00
 Action: Gates and fixes for ./2022/async/before
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:34:19+11:00
+Action: Gates and fixes for ./2022/async/before/iot
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

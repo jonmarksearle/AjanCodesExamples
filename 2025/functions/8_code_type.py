@@ -24,7 +24,7 @@ constants = (None, 42)
 varnames = ("x",)
 
 # Create a CodeType for 3.10
-code = types.CodeType(
+code = types.CodeType(  # type: ignore[arg-type]
     1,  # co_argcount
     0,  # co_posonlyargcount
     0,  # co_kwonlyargcount

@@ -15,10 +15,8 @@ def main() -> None:
     ]
 
     adult_names: list[str] = [
-
-    for user in users:
-        if user["age"] >= 18:
-            adult_names.append(user["name"].upper())
+        user["name"].upper() for user in users if user["age"] >= 18
+    ]
 
     print(adult_names)
 

@@ -10,3 +10,11 @@ python_version = "3.13"
 
 [tool.pytest.ini_options]
 addopts = "-q"
+
+[tool.mypy]
+explicit_package_bases = true
+disable_error_code = ["import-untyped"]
+
+[tool.mypy]
+explicit_package_bases = true
+disable_error_code = ["import-untyped"]

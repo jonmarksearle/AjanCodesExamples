@@ -8,3 +8,7 @@ dependencies = [
     "uvicorn",
     
 ]
+
+[tool.mypy]
+explicit_package_bases = true
+disable_error_code = ["import-untyped"]

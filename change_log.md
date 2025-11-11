@@ -464,3 +464,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:35:19+11:00
 Action: Gates and fixes for ./2022/protocols_abc/protocol/iot
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:35:20+11:00
+Action: Gates and fixes for ./2022/pulumi/basic_project
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

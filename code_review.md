@@ -400912,3 +400912,8 @@ No Python files found.
 
 Standards consulted: /home/jon/Work/CODE_STANDARDS.md
 No Python files found.
+
+## Project: poetry_migration_docs
+
+Standards consulted: /home/jon/Work/CODE_STANDARDS.md
+No Python files found.

@@ -772,3 +772,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:37:52+11:00
 Action: Gates and fixes for ./2023/apitesting
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:37:53+11:00
+Action: Gates and fixes for ./2023/apitesting/.venv/bin
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

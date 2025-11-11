@@ -624,3 +624,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:36:03+11:00
 Action: Gates and fixes for ./2022/quick_tips_shorts/29_hungarian
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:36:05+11:00
+Action: Gates and fixes for ./2022/quick_tips_shorts/30_small_exception_blocks
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

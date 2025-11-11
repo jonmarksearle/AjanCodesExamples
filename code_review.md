@@ -400902,3 +400902,8 @@ Standards consulted: /home/jon/Work/CODE_STANDARDS.md
 
 ### workspaces/packages/summarizer/src/summarizer/summarize.py
 - Parse error: [Errno 2] No such file or directory: 'workspaces/packages/summarizer/src/summarizer/summarize.py'
+
+## Project: .git
+
+Standards consulted: /home/jon/Work/CODE_STANDARDS.md
+No Python files found.

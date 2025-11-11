@@ -1204,3 +1204,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:39:49+11:00
 Action: Gates and fixes for ./2023/httpx
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:39:50+11:00
+Action: Gates and fixes for ./2023/jupyter
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

@@ -376,3 +376,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:35:01+11:00
 Action: Gates and fixes for ./2022/google_python/2_imports
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:35:02+11:00
+Action: Gates and fixes for ./2022/google_python/2_imports/my_package
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

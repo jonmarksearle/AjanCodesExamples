@@ -20,8 +20,8 @@ def send_email(
     subject: str,
     body: str,
 ) -> None:
-    msg = create_email_message(to_email, subject, body)
-    with SMTP_SSL(smtp_server, port) as server:
+    create_email_message(to_email, subject, body)
+    with SMTP_SSL(smtp_server, port):
         # server.login(email, password)
         # server.send_message(msg, email)
         print("Email sent successfully!")

@@ -16,7 +16,7 @@ class EmailService:
         msg["Subject"] = subject
         msg["To"] = to_email
 
-        with smtplib.SMTP_SSL(self.smtp_server, self.port) as server:
+        with smtplib.SMTP_SSL(self.smtp_server, self.port):
             # server.login(self.email, self.password)
             # server.send_message(msg, self.email)
             pass

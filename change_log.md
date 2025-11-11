@@ -444,3 +444,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:35:15+11:00
 Action: Gates and fixes for ./2022/plugin_system/before
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:35:16+11:00
+Action: Gates and fixes for ./2022/plugin_system/before/game
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

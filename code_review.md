@@ -13972,3 +13972,2637 @@ Standards consulted: /home/jon/Work/CODE_STANDARDS.md
   - Minimal fix: Add a concise one-line docstring describing behaviour.
 - Violation: Missing one-line docstring for 'main' (line 34)
   - Minimal fix: Add a concise one-line docstring describing behaviour.
+
+## Project: 2024
+
+Standards consulted: /home/jon/Work/CODE_STANDARDS.md
+
+### 2024/apidesign/db.py
+- Violation: Missing one-line docstring for 'validate_custom_data' (line 20)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'update_item' (line 29)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'update_custom_data' too long (12 > 10) (lines 41-52)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'update_custom_data' (line 41)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'dict' (line 54)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/apidesign/main.py
+- Violation: Missing one-line docstring for 'get_db' (line 42)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'create_user' (line 62)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'update_user' (line 71)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'delete_user' (line 82)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/asyncio_dive/async_api.py
+- Violation: Missing one-line docstring for 'route' (line 16)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'decorator' detected (line 19)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Function 'handle' too long (18 > 10) (lines 27-44)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'handle' (line 27)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for '__init__' (line 48)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'start' (line 55)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'accept_connections' (line 65)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for '__init__' (line 80)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'process_request' too long (23 > 10) (lines 87-109)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'process_request' (line 87)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'read_headers' (line 111)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'add_book' (line 143)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'add_movie' (line 154)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'main' too long (14 > 10) (lines 186-199)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 186)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/asyncio_dive/async_api_client.py
+- Violation: Missing one-line docstring for 'add_book' (line 16)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'add_movie' (line 31)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'main' too long (13 > 10) (lines 46-58)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 46)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/asyncio_dive/async_server.py
+- Violation: Missing one-line docstring for 'start' (line 13)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'accept_connections' (line 23)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'handle_request' (line 45)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'get_path' (line 52)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'generate_response' (line 61)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/asyncio_dive/sync_server.py
+- Violation: Missing one-line docstring for 'start' (line 13)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'accept_connections' (line 22)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'get_path' (line 45)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'generate_response' (line 54)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/asyncio_dive/test_server.py
+- Violation: Missing one-line docstring for 'main' (line 15)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/badoo/3_inheritance_after.py
+- Violation: Missing one-line docstring for 'main' (line 20)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/badoo/3_inheritance_before.py
+- Violation: Missing one-line docstring for 'main' (line 24)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/badoo/6_get_set_after.py
+- Violation: Missing one-line docstring for 'main' (line 11)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/badoo/6_get_set_before.py
+- Violation: Missing one-line docstring for 'main' (line 22)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/badoo/7_mixins_after.py
+- Violation: Missing one-line docstring for 'main' (line 42)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/badoo/7_mixins_after_2.py
+- Violation: Missing one-line docstring for 'main' (line 45)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/badoo/7_mixins_before.py
+- Violation: Missing one-line docstring for 'main' (line 34)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/build_deploy_host_backend/skypulse/alembic/env.py
+- Violation: Function 'run_migrations_offline' too long (22 > 10) (lines 36-57)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Multi-line docstring in 'run_migrations_offline' (line 36)
+  - Minimal fix: Condense to a one-liner unless complex public API.
+- Violation: Function 'run_async_migrations' too long (16 > 10) (lines 67-82)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Multi-line docstring in 'run_async_migrations' (line 67)
+  - Minimal fix: Condense to a one-liner unless complex public API.
+### 2024/build_deploy_host_backend/skypulse/alembic/versions/1d6ef8d6c1cf_add_city_and_weather_tables.py
+- Violation: Function 'upgrade' too long (28 > 10) (lines 24-51)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'upgrade' (line 24)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'downgrade' (line 54)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/build_deploy_host_backend/skypulse/app/api/routes/cities.py
+- Violation: Missing one-line docstring for 'create_city' (line 18)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'get_cities' (line 27)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'update_city' (line 46)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/build_deploy_host_backend/skypulse/app/api/routes/weathers.py
+- Violation: Missing one-line docstring for 'get_weather' (line 19)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'create_weather' (line 29)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'get_weathers' (line 40)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'update_weather' (line 51)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'delete_weather' (line 61)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/build_deploy_host_backend/skypulse/app/crud/cities.py
+- Violation: Missing one-line docstring for 'create_city' (line 25)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'update_city' (line 33)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/build_deploy_host_backend/skypulse/app/crud/weathers.py
+- Violation: Missing one-line docstring for 'get_weather' (line 12)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'create_weather' (line 27)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'update_weather' (line 36)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/build_deploy_host_backend/skypulse/app/database/session.py
+- Violation: Missing one-line docstring for 'close' (line 27)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'connect' too long (11 > 10) (lines 35-45)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'connect' (line 35)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'session' too long (14 > 10) (lines 48-61)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'session' (line 48)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/build_deploy_host_backend/skypulse/app/database/tables.py
+- Violation: Missing one-line docstring for 'create_tables' (line 8)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/build_deploy_host_backend/skypulse/app/exceptions/exceptions.py
+- Violation: Missing type hints on return type in '__init__' (line 7)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/build_deploy_host_backend/skypulse/app/main.py
+- Violation: Multi-line docstring in 'lifespan' (line 25)
+  - Minimal fix: Condense to a one-liner unless complex public API.
+- Violation: Function 'create_exception_handler' too long (13 > 10) (lines 41-53)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'create_exception_handler' (line 41)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'exception_handler' detected (line 42)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Missing one-line docstring for 'exception_handler' (line 42)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/burn/clean_vat.py
+- Violation: Function 'clean_vat_id' too long (13 > 10) (lines 4-16)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'clean_vat_id' (line 4)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/burn/config_loader.py
+- Violation: Missing one-line docstring for 'load_config' (line 9)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/burn/stripe_api_helpers.py
+- Violation: Function 'get_application_fee' too long (13 > 10) (lines 20-32)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'get_application_fee' (line 20)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'construct_invoice_data_from_stripe' too long (23 > 10) (lines 35-57)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'construct_invoice_data_from_stripe' (line 35)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'construct_invoice_data_from_stripe_with_errors' too long (31 > 10) (lines 60-90)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'construct_invoice_data_from_stripe_with_errors' (line 60)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/burn/stripe_api_helpers_pydantic.py
+- Violation: Function 'get_application_fee' too long (13 > 10) (lines 29-41)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'get_application_fee' (line 29)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'construct_invoice_data_from_stripe' too long (23 > 10) (lines 44-66)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'construct_invoice_data_from_stripe' (line 44)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/clean_code/after/invoices.py
+- Violation: Function 'create_and_send_invoice' too long (14 > 10) (lines 43-56)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'create_and_send_invoice' (line 43)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'book_invoice' too long (29 > 10) (lines 59-87)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'book_invoice' (line 59)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'book_invoice' (line 59)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'create_mb_invoice' too long (27 > 10) (lines 90-116)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'create_mb_invoice' (line 90)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'create_mb_invoice' (line 90)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'send_mb_invoice' (line 119)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'send_mb_invoice' (line 119)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'book_invoice_payment' too long (17 > 10) (lines 127-143)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'book_invoice_payment' (line 127)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'create_financial_statement' too long (21 > 10) (lines 146-166)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'create_financial_statement' (line 146)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'book_payment' (line 169)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'book_payment' (line 169)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/clean_code/after/main.py
+- Violation: Missing one-line docstring for 'create_invoice' (line 18)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'main' too long (16 > 10) (lines 29-44)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 29)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/clean_code/after/moneybird.py
+- Violation: Function 'post_moneybird_request' too long (18 > 10) (lines 18-35)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'post_moneybird_request' (line 18)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/clean_code/after/stripe_api_helpers.py
+- Violation: Missing one-line docstring for 'get_successful_payment_intents' (line 19)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'get_application_fee' too long (11 > 10) (lines 30-40)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'get_application_fee' (line 30)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'construct_invoice_data_from_stripe' too long (19 > 10) (lines 43-61)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'construct_invoice_data_from_stripe' (line 43)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/clean_code/after/tests/test_smoke.py
+- Violation: Function 'test_create_invoice_happy_path' too long (24 > 10) (lines 8-31)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on params: monkeypatch in 'test_create_invoice_happy_path' (line 8)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'test_create_invoice_happy_path' (line 8)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'fake_create_and_send' detected (line 21)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Function 'test_get_successful_payment_intents_filters' too long (19 > 10) (lines 34-52)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on params: monkeypatch in 'test_get_successful_payment_intents_filters' (line 34)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'test_get_successful_payment_intents_filters' (line 34)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'fake_list' detected (line 37)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Missing type hints on return type in 'fake_list' (line 37)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'fake_list' (line 37)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/clean_code/before/invoices.py
+- Violation: Function 'create_mb_invoice' too long (23 > 10) (lines 45-67)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'create_mb_invoice' (line 45)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'create_mb_invoice' (line 45)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'send_mb_invoice' (line 70)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'send_mb_invoice' (line 70)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'create_financial_statement' too long (18 > 10) (lines 78-95)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'create_financial_statement' (line 78)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'create_financial_statement' (line 78)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'create_and_send_invoice' too long (46 > 10) (lines 98-143)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'create_and_send_invoice' (line 98)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'create_and_send_invoice' (line 98)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'book_invoice_payment' too long (17 > 10) (lines 146-162)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'book_invoice_payment' (line 146)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'book_payment' (line 165)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'book_payment' (line 165)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/clean_code/before/main.py
+- Violation: Function 'main' too long (19 > 10) (lines 12-30)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 12)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/clean_code/before/moneybird.py
+- Violation: Function 'post_moneybird_request' too long (18 > 10) (lines 18-35)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'post_moneybird_request' (line 18)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/clean_code/before/processing.py
+- Violation: Missing one-line docstring for 'can_process_pi' (line 14)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'get_successful_payment_intents' (line 22)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'construct_invoice_data_from_stripe' too long (27 > 10) (lines 33-59)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'construct_invoice_data_from_stripe' (line 33)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/clean_code/before/tests/test_smoke.py
+- Violation: Import not at top of file (line 24)
+  - Minimal fix: Move imports above executable statements (keep module imports together).
+### 2024/dataroast/after/src/commands/command.py
+- Violation: Function 'from_string' too long (19 > 10) (lines 14-32)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'from_string' (line 14)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/dataroast/after/src/commands/drop_file.py
+- Violation: Missing one-line docstring for 'drop_file' (line 8)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/dataroast/after/src/commands/import_df.py
+- Violation: Missing one-line docstring for 'import_df' (line 9)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/dataroast/after/src/commands/merge.py
+- Violation: Function 'merge' too long (33 > 10) (lines 11-43)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'merge' (line 11)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/dataroast/after/src/commands/show_data.py
+- Violation: Missing one-line docstring for 'show_data' (line 8)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/dataroast/after/src/commands/show_files.py
+- Violation: Missing one-line docstring for 'show_files' (line 7)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/dataroast/after/src/events.py
+- Violation: Missing one-line docstring for 'register_event' (line 11)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'raise_event' too long (11 > 10) (lines 20-30)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'raise_event' (line 20)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/dataroast/after/src/shell.py
+- Violation: Missing type hints on return type in 'run' (line 10)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'run' (line 10)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/dataroast/after/tests/commands/test_show_files.py
+- Violation: Function 'test_show_files' too long (17 > 10) (lines 8-24)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on params: capsys, return type in 'test_show_files' (line 8)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'test_show_files' (line 8)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/dataroast/after/tests/test_events.py
+- Violation: Missing one-line docstring for 'test_multiple_listeners_registered' (line 11)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/dataroast/before/src/commands/command_base.py
+- Violation: Missing type hints on return type in 'execute' (line 15)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/dataroast/before/src/commands/drop_file.py
+- Violation: Missing type hints on return type in 'validate_data_exists' (line 15)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'execute' (line 22)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/dataroast/before/src/commands/exit.py
+- Violation: Missing type hints on return type in 'execute' (line 14)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/dataroast/before/src/commands/factory.py
+- Violation: Missing one-line docstring for 'generate_cmd_and_args' (line 28)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/dataroast/before/src/commands/import_df.py
+- Violation: Missing type hints on params: cls, value, return type in 'validate_path' (line 17)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'execute' (line 24)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/dataroast/before/src/commands/merge.py
+- Violation: Missing type hints on params: cls, value, return type in 'validate_cols' (line 25)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'validate_cols' (line 25)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'validate_file_exists' (line 33)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'validate_file_exists' (line 33)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'validate_cols_exist' (line 41)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'validate_cols_exist' (line 41)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'set_cols' (line 50)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'set_cols' (line 50)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'execute' too long (25 > 10) (lines 59-83)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'execute' (line 59)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'execute' (line 59)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/dataroast/before/src/commands/show_cols.py
+- Violation: Missing type hints on return type in 'validate_data_exists' (line 15)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'execute' (line 22)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/dataroast/before/src/commands/show_data.py
+- Violation: Missing type hints on return type in 'validate_data_exists' (line 17)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'validate_num' (line 23)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'execute' (line 30)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/dataroast/before/src/commands/show_files.py
+- Violation: Missing type hints on return type in 'execute' (line 13)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'execute' (line 13)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/dataroast/before/src/commands/validations.py
+- Violation: Missing one-line docstring for 'cols_exists_in_dataframe' (line 18)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/dataroast/before/src/controller/controller.py
+- Violation: Missing type hints on params: model in '__init__' (line 9)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/dataroast/before/src/controller/events.py
+- Violation: Missing type hints on return type in 'clear_events' (line 8)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'register_event' (line 12)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'register_event' (line 12)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on params: event_args, return type in 'raise_event' (line 21)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'raise_event' (line 21)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/dataroast/before/src/controller/shell_controller.py
+- Violation: Missing type hints on params: model in '__init__' (line 9)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for '__init__' (line 9)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/dataroast/before/src/model/model.py
+- Violation: Missing type hints on return type in 'create' (line 11)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'update' (line 17)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'delete' (line 20)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/dataroast/before/src/view/shell_view.py
+- Violation: Missing one-line docstring for '_parse_commands' (line 7)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'run' (line 20)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'run' (line 20)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on params: message, return type in 'display_message' (line 31)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/dataroast/before/src/view/view.py
+- Violation: Missing type hints on return type in 'run' (line 6)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'display_message' (line 8)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/debug_fastapi/src/payment_processor.py
+- Violation: Missing one-line docstring for 'process_payment' (line 4)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'calculate_discounted_price' (line 12)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/debug_fastapi/src/repository.py
+- Violation: Function 'get_resource' too long (13 > 10) (lines 14-26)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'get_resource' (line 14)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'get_resources' (line 29)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'create_resource' too long (17 > 10) (lines 39-55)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'create_resource' (line 39)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'update_resource' too long (12 > 10) (lines 58-69)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'update_resource' (line 58)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/debug_fastapi/src/routers/customers.py
+- Violation: Missing one-line docstring for 'get_customers' (line 12)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'get_customer' (line 22)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'create_customer' (line 32)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/debug_fastapi/src/routers/payments.py
+- Violation: Missing one-line docstring for 'make_payment' (line 12)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/dependency_injection/fastapi_example.py
+- Violation: Missing one-line docstring for 'get_db' (line 54)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'create_blog' (line 66)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'update_blog' (line 83)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'delete_blog' (line 95)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'main' too long (25 > 10) (lines 104-128)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 104)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/dependency_injection/inject_example.py
+- Violation: Missing one-line docstring for 'create_new' (line 39)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'get' (line 48)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'update' (line 58)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'update_blog' (line 111)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'init' (line 127)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'configure' detected (line 128)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Function 'main' too long (30 > 10) (lines 136-165)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 136)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/duplication/after/bragir/__main__.py
+- Violation: Function 'cli' too long (27 > 10) (lines 25-51)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'cli' (line 25)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Multi-line docstring in 'cli' (line 25)
+  - Minimal fix: Condense to a one-liner unless complex public API.
+### 2024/duplication/after/bragir/audio/chunking.py
+- Violation: Function 'chunk_audio' too long (29 > 10) (lines 11-39)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'chunk_audio' (line 11)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/duplication/after/bragir/audio/grouping.py
+- Violation: Missing one-line docstring for 'combine' (line 7)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'group_audio_segments' too long (35 > 10) (lines 17-51)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'group_audio_segments' (line 17)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/duplication/after/bragir/client.py
+- Violation: Function 'initiate_client' too long (13 > 10) (lines 8-20)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'initiate_client' (line 8)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'check_validity' (line 23)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/duplication/after/bragir/commands.py
+- Violation: Function 'transcribe' too long (15 > 10) (lines 28-42)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Multi-line docstring in 'transcribe' (line 28)
+  - Minimal fix: Condense to a one-liner unless complex public API.
+- Violation: Function 'translate' too long (24 > 10) (lines 59-82)
+  - Minimal fix: Split into focused helpers; use early returns.
+### 2024/duplication/after/bragir/config.py
+- Violation: Missing type hints on return type in 'create_config_file' (line 60)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'create_config_file' (line 60)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'read_config' too long (22 > 10) (lines 69-90)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'read_config' (line 69)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/duplication/after/bragir/directory.py
+- Violation: Function 'get_files' too long (16 > 10) (lines 12-27)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'get_files' (line 12)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/duplication/after/bragir/file.py
+- Violation: Missing type hints on return type in 'read_file' (line 25)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'create_file' (line 31)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Function 'chunk_content_into_srt_parts' too long (24 > 10) (lines 43-66)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'chunk_content_into_srt_parts' (line 43)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'get_breakpoints' too long (26 > 10) (lines 69-94)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'get_breakpoints' (line 69)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'chunk_content' (line 97)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'construct_target_files_for_path' too long (21 > 10) (lines 105-125)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'construct_target_files_for_path' (line 105)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'process_files' (line 128)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'process_file' too long (15 > 10) (lines 136-150)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'process_file' (line 136)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'remove_files' too long (14 > 10) (lines 153-166)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'remove_files' (line 153)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'remove_files' (line 153)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/duplication/after/bragir/files/operations.py
+- Violation: Missing type hints on return type in 'read_file' (line 6)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'create_file' (line 12)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/duplication/after/bragir/languages.py
+- Violation: Missing type hints on return type in 'parse_languages' (line 26)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'parse_languages' (line 26)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/duplication/after/bragir/path.py
+- Violation: Missing one-line docstring for 'get_target_path' (line 5)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/duplication/after/bragir/srt/writer.py
+- Violation: Function 'write_srt_to_file' too long (16 > 10) (lines 10-25)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'write_srt_to_file' (line 10)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/duplication/after/bragir/time.py
+- Violation: Missing one-line docstring for 'to_timestamp' (line 10)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'to_timedelta' (line 21)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'update_timestamps' too long (16 > 10) (lines 31-46)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'update_timestamps' (line 31)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/duplication/after/bragir/timer.py
+- Violation: Missing one-line docstring for 'timing_decorator' (line 7)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'wrapper' detected (line 8)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Missing one-line docstring for 'wrapper' (line 8)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/duplication/after/bragir/tracing/stratergies.py
+- Violation: Missing type hints on return type in 'setup_logging' (line 10)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'setup_logging' (line 15)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'setup_logging' (line 22)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/duplication/after/bragir/transcription/__init__.py
+- Violation: Missing one-line docstring for 'transcribe_audio' (line 15)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'transcribe_file' too long (17 > 10) (lines 23-39)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'transcribe_file' (line 23)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/duplication/after/bragir/translation/__init__.py
+- Violation: Function 'split_by_breakpoints' too long (19 > 10) (lines 10-28)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'split_by_breakpoints' (line 10)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'translate_content' too long (13 > 10) (lines 31-43)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'translate_content' (line 31)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'translate_srt' too long (26 > 10) (lines 47-72)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'translate_srt' (line 47)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/duplication/basic_duplication_after.py
+- Violation: Function 'main' too long (13 > 10) (lines 36-48)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 36)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/duplication/basic_duplication_after_v2.py
+- Violation: Function 'main' too long (13 > 10) (lines 36-48)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 36)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/duplication/basic_duplication_after_v3.py
+- Violation: Function 'calculate_any_volume' too long (11 > 10) (lines 11-21)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'calculate_any_volume' (line 11)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'main' too long (13 > 10) (lines 24-36)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 24)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/duplication/basic_duplication_before.py
+- Violation: Function 'main' too long (13 > 10) (lines 35-47)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 35)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/duplication/before/bragir/__main__.py
+- Violation: Function 'cli' too long (27 > 10) (lines 25-51)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'cli' (line 25)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Multi-line docstring in 'cli' (line 25)
+  - Minimal fix: Condense to a one-liner unless complex public API.
+### 2024/duplication/before/bragir/audio/chunking.py
+- Violation: Function 'chunk_audio' too long (29 > 10) (lines 11-39)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'chunk_audio' (line 11)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/duplication/before/bragir/audio/grouping.py
+- Violation: Missing one-line docstring for 'combine' (line 7)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'group_audio_segments' too long (35 > 10) (lines 17-51)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'group_audio_segments' (line 17)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/duplication/before/bragir/client.py
+- Violation: Function 'initiate_client' too long (13 > 10) (lines 8-20)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'initiate_client' (line 8)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'check_validity' (line 23)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/duplication/before/bragir/commands.py
+- Violation: Function 'transcribe' too long (47 > 10) (lines 36-82)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Multi-line docstring in 'transcribe' (line 36)
+  - Minimal fix: Condense to a one-liner unless complex public API.
+- Violation: Function 'translate' too long (70 > 10) (lines 100-169)
+  - Minimal fix: Split into focused helpers; use early returns.
+### 2024/duplication/before/bragir/config.py
+- Violation: Missing type hints on return type in 'create_config_file' (line 60)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'create_config_file' (line 60)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'read_config' too long (22 > 10) (lines 69-90)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'read_config' (line 69)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/duplication/before/bragir/directory.py
+- Violation: Function 'get_files_in_directory' too long (11 > 10) (lines 8-18)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'get_files_in_directory' (line 8)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/duplication/before/bragir/file.py
+- Violation: Missing type hints on return type in 'read_file' (line 25)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'create_file' (line 31)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Function 'chunk_content_into_srt_parts' too long (24 > 10) (lines 43-66)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'chunk_content_into_srt_parts' (line 43)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'get_breakpoints' too long (26 > 10) (lines 69-94)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'get_breakpoints' (line 69)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'chunk_content' (line 97)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'construct_target_files_for_path' too long (21 > 10) (lines 105-125)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'construct_target_files_for_path' (line 105)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'process_files' (line 128)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'process_file' too long (15 > 10) (lines 136-150)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'process_file' (line 136)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'remove_files' too long (14 > 10) (lines 153-166)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'remove_files' (line 153)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'remove_files' (line 153)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/duplication/before/bragir/files/operations.py
+- Violation: Missing type hints on return type in 'read_file' (line 6)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'create_file' (line 12)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/duplication/before/bragir/languages.py
+- Violation: Missing type hints on return type in 'parse_languages' (line 26)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'parse_languages' (line 26)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/duplication/before/bragir/path.py
+- Violation: Missing one-line docstring for 'get_target_path' (line 5)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/duplication/before/bragir/time.py
+- Violation: Missing one-line docstring for 'to_timestamp' (line 10)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'to_timedelta' (line 21)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'update_timestamps' too long (16 > 10) (lines 31-46)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'update_timestamps' (line 31)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/duplication/before/bragir/timer.py
+- Violation: Missing one-line docstring for 'timing_decorator' (line 7)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'wrapper' detected (line 8)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Missing one-line docstring for 'wrapper' (line 8)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/duplication/before/bragir/tracing/stratergies.py
+- Violation: Missing type hints on return type in 'setup_logging' (line 10)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'setup_logging' (line 15)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'setup_logging' (line 22)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/duplication/before/bragir/transcription/__init__.py
+- Violation: Missing one-line docstring for 'transcribe_audio' (line 15)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'transcribe_file' too long (17 > 10) (lines 23-39)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'transcribe_file' (line 23)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/duplication/before/bragir/translation/__init__.py
+- Violation: Function 'split_by_breakpoints' too long (19 > 10) (lines 10-28)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'split_by_breakpoints' (line 10)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'translate_content' too long (13 > 10) (lines 31-43)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'translate_content' (line 31)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'translate_srt' too long (26 > 10) (lines 47-72)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'translate_srt' (line 47)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/duplication/obvious_duplication_after.py
+- Violation: Missing one-line docstring for 'main' (line 10)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/duplication/obvious_duplication_before.py
+- Violation: Function 'main' too long (12 > 10) (lines 4-15)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 4)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/func/0_before.py
+- Violation: Function 'bubble_sort' too long (12 > 10) (lines 4-15)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'bubble_sort' (line 4)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'do_operations' (line 18)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/func/1_recursion.py
+- Violation: Function 'bubble_sort' too long (12 > 10) (lines 4-15)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'bubble_sort' (line 4)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'quick_sort' (line 18)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'do_operations' (line 28)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/func/1a_performance.py
+- Violation: Function 'bubble_sort' too long (12 > 10) (lines 6-17)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'bubble_sort' (line 6)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'quick_sort' (line 20)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'partition' (line 30)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'quick_sort_iterative' too long (12 > 10) (lines 41-52)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'quick_sort_iterative' (line 41)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'main' too long (14 > 10) (lines 55-68)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 55)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/func/2_pattern_matching.py
+- Violation: Function 'bubble_sort' too long (12 > 10) (lines 4-15)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'bubble_sort' (line 4)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'quick_sort' too long (11 > 10) (lines 18-28)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'quick_sort' (line 18)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'do_operations' (line 31)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/func/3_immutability.py
+- Violation: Function 'bubble_sort' too long (13 > 10) (lines 4-16)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'bubble_sort' (line 4)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'quick_sort' too long (11 > 10) (lines 19-29)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'quick_sort' (line 19)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/func/4_pure.py
+- Violation: Function 'bubble_sort' too long (12 > 10) (lines 4-15)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'bubble_sort' (line 4)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'quick_sort' too long (11 > 10) (lines 18-28)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'quick_sort' (line 18)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'main' (line 36)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/func/5_higher_order.py
+- Violation: Function 'bubble_sort' too long (12 > 10) (lines 6-17)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'bubble_sort' (line 6)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'quick_sort' too long (11 > 10) (lines 20-30)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'quick_sort' (line 20)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'main' (line 50)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/func/6_composition.py
+- Violation: Nested function 'apply' detected (line 18)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Function 'bubble_sort' too long (12 > 10) (lines 24-35)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'bubble_sort' (line 24)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'quick_sort' too long (11 > 10) (lines 38-48)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'quick_sort' (line 38)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'main' (line 51)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/func/7_lazy_eval.py
+- Violation: Nested function 'apply' detected (line 20)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Function 'main' too long (13 > 10) (lines 26-38)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 26)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/func/tests/test_smoke.py
+- Violation: Missing type hints on return type in 'load_module' (line 12)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'load_module' (line 12)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'test_bubble_sort_preserves_input_immutability' (line 37)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'test_lazy_composition_yields_incrementally' (line 55)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/func_design/function_arguments.py
+- Violation: Missing one-line docstring for 'log_message' (line 32)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/func_design/function_naming.py
+- Violation: Missing type hints on return type in 'public_function' (line 9)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in '_private_function' (line 16)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/func_design/generic_function.py
+- Violation: Missing one-line docstring for 'merge_sort' (line 12)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'merge' too long (18 > 10) (lines 23-40)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'merge' (line 23)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'main' too long (23 > 10) (lines 61-83)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 61)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/func_design/higher_level_types.py
+- Violation: Function 'main' too long (19 > 10) (lines 26-44)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 26)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/func_design/options_function.py
+- Violation: Function 'is_eligible' too long (13 > 10) (lines 19-31)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'is_eligible' (line 19)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'is_eligible_v2' (line 40)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/func_design/tests/test_smoke.py
+- Violation: Missing type hints on params: capsys in 'test_log_message_formats_timestamp' (line 38)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'test_log_message_formats_timestamp' (line 38)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'test_api_request_merges_default_headers' too long (27 > 10) (lines 49-75)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on params: monkeypatch in 'test_api_request_merges_default_headers' (line 49)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'test_api_request_merges_default_headers' (line 49)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'fake_request' detected (line 52)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Missing type hints on return type in 'fake_request' (line 52)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'fake_request' (line 52)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/funky/1_oo/chat.py
+- Violation: Function 'chatter' too long (16 > 10) (lines 13-28)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'chatter' (line 13)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'send_chat_request' detected (line 16)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Function 'send_chat_request' too long (11 > 10) (lines 16-26)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'send_chat_request' (line 16)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/funky/1_oo/json_helper.py
+- Violation: Function 'parse_json' too long (14 > 10) (lines 6-19)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'parse_json' (line 6)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/funky/1_oo/main.py
+- Violation: Function 'main' too long (16 > 10) (lines 9-24)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 9)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/funky/1_oo/puzzle.py
+- Violation: Missing type hints on return type in 'generate' (line 20)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'generate' (line 20)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function '_filter_words' too long (12 > 10) (lines 41-52)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for '_filter_words' (line 41)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'print' too long (31 > 10) (lines 58-88)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'print' (line 58)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/funky/2_functional/chat.py
+- Violation: Function 'chatter' too long (16 > 10) (lines 13-28)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'chatter' (line 13)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'send_chat_request' detected (line 16)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Function 'send_chat_request' too long (11 > 10) (lines 16-26)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'send_chat_request' (line 16)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/funky/2_functional/json_helper.py
+- Violation: Function 'parse_json' too long (14 > 10) (lines 6-19)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'parse_json' (line 6)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/funky/2_functional/main.py
+- Violation: Function 'main' too long (13 > 10) (lines 9-21)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 9)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/funky/2_functional/puzzle.py
+- Violation: Function 'filter_words' too long (12 > 10) (lines 21-32)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'filter_words' (line 21)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'generate_puzzle' too long (15 > 10) (lines 35-49)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'generate_puzzle' (line 35)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'print_puzzle' too long (30 > 10) (lines 52-81)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'print_puzzle' (line 52)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/funky/3_functional/chat.py
+- Violation: Function 'chatter' too long (16 > 10) (lines 13-28)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'chatter' (line 13)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'send_chat_request' detected (line 16)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Function 'send_chat_request' too long (11 > 10) (lines 16-26)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'send_chat_request' (line 16)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/funky/3_functional/json_helper.py
+- Violation: Function 'parse_json' too long (14 > 10) (lines 6-19)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'parse_json' (line 6)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/funky/3_functional/main.py
+- Violation: Function 'main' too long (13 > 10) (lines 9-21)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 9)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/funky/3_functional/puzzle.py
+- Violation: Function 'filter_words' too long (12 > 10) (lines 24-35)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'filter_words' (line 24)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'apply' detected (line 42)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Function 'generate_puzzle' too long (15 > 10) (lines 48-62)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'generate_puzzle' (line 48)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'print_puzzle' too long (30 > 10) (lines 65-94)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'print_puzzle' (line 65)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/funky/4_functional/chat.py
+- Violation: Function 'chatter' too long (16 > 10) (lines 13-28)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'chatter' (line 13)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'send_chat_request' detected (line 16)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Function 'send_chat_request' too long (11 > 10) (lines 16-26)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'send_chat_request' (line 16)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/funky/4_functional/json_helper.py
+- Violation: Function 'parse_json' too long (14 > 10) (lines 6-19)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'parse_json' (line 6)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/funky/4_functional/main.py
+- Violation: Function 'main' too long (13 > 10) (lines 9-21)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 9)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/funky/4_functional/puzzle.py
+- Violation: Function 'filter_words' too long (12 > 10) (lines 25-36)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'filter_words' (line 25)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'apply' detected (line 43)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Function 'generate_puzzle' too long (23 > 10) (lines 49-71)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'generate_puzzle' (line 49)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'generate_str' detected (line 52)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Nested function 'generate_json_list' detected (line 56)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Function 'print_puzzle' too long (30 > 10) (lines 74-103)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'print_puzzle' (line 74)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/gil/main.py
+- Violation: Missing one-line docstring for 'is_prime' (line 13)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'count_primes' (line 22)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'threaded_count_primes' too long (19 > 10) (lines 30-48)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'threaded_count_primes' (line 30)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'worker' detected (line 34)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Missing one-line docstring for 'multiprocess_count_primes' (line 51)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'main' too long (31 > 10) (lines 62-92)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 62)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/gil/main_concurrent.py
+- Violation: Missing type hints on return type in 'count_up' (line 5)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'main' (line 10)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/gil/main_multiproccessing.py
+- Violation: Missing type hints on return type in 'count_up' (line 5)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Function 'main' too long (11 > 10) (lines 10-20)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 10)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/gil/main_threading.py
+- Violation: Missing type hints on return type in 'count_up' (line 5)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Function 'main' too long (11 > 10) (lines 10-20)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 10)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/golroast/after/game.py
+- Violation: Missing one-line docstring for 'update' (line 23)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for '_apply_rules_to_cell' (line 32)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/golroast/after/grid.py
+- Violation: Missing one-line docstring for '__init__' (line 7)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/golroast/after/main.py
+- Violation: Function 'main' too long (14 > 10) (lines 16-29)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 16)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/golroast/after/tests/test_game.py
+- Violation: Missing one-line docstring for 'test_grid_1' (line 9)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'test_grid_2' (line 19)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'test_grid_3' (line 29)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/golroast/after/tests/test_grid.py
+- Violation: Missing one-line docstring for 'test_is_cell_in_bounds' (line 16)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/golroast/after/visualizers/console.py
+- Violation: Missing one-line docstring for 'visualize_console' (line 14)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/golroast/after/visualizers/plot.py
+- Violation: Function 'visualize_plot' too long (14 > 10) (lines 15-28)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'visualize_plot' (line 15)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/golroast/before/game_of_life.py
+- Violation: Missing type hints on params: cell, live_neighbors, return type in 'apply' (line 7)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on params: cell, live_neighbors, return type in 'apply' (line 15)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on params: cell, live_neighbors, return type in 'apply' (line 23)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on params: cell, live_neighbors, return type in 'apply' (line 31)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on params: rows, cols, return type in '__init__' (line 38)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on params: row, col, return type in 'is_cell_in_bounds' (line 43)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on params: row, col, return type in 'is_alive' (line 46)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on params: row, col, return type in 'alive_neighbors' (line 49)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in '__str__' (line 53)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on params: rows, cols, rules, return type in '__init__' (line 59)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Function 'update' too long (17 > 10) (lines 63-79)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'update' (line 63)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'update' (line 63)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'main' too long (28 > 10) (lines 82-109)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'main' (line 82)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'main' (line 82)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/golroast/before/test.py
+- Violation: Missing type hints on return type in 'test_birth_rule_with_dead_cell_and_three_live_neighbors' (line 14)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'test_birth_rule_with_dead_cell_and_two_live_neighbors' (line 19)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'test_birth_rule_with_alive_cell' (line 24)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'test_birth_rule_with_dead_cell_and_four_live_neighbors' (line 27)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'test_lonely_death_rule_with_alive_cell_and_one_live_neighbor' (line 34)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'test_lonely_death_rule_with_alive_cell_and_one_live_neighbor' (line 34)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'test_lonely_death_rule_with_alive_cell_and_zero_live_neighbors' (line 41)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'test_lonely_death_rule_with_alive_cell_and_zero_live_neighbors' (line 41)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'test_lonely_death_rule_with_alive_cell_and_two_live_neighbors' (line 48)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'test_lonely_death_rule_with_dead_cell' (line 54)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'test_stay_alive_rule_with_alive_cell_and_two_live_neighbors' (line 62)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'test_stay_alive_rule_with_alive_cell_and_two_live_neighbors' (line 62)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'test_stay_alive_rule_with_alive_cell_and_three_live_neighbors' (line 69)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'test_stay_alive_rule_with_alive_cell_and_three_live_neighbors' (line 69)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'test_stay_alive_rule_with_alive_cell_and_one_live_neighbor' (line 76)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'test_stay_alive_rule_with_alive_cell_and_four_live_neighbors' (line 82)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'test_stay_alive_rule_with_dead_cell' (line 88)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'test_over_populate_rule_with_alive_cell_and_four_live_neighbors' (line 96)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'test_over_populate_rule_with_alive_cell_and_four_live_neighbors' (line 96)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'test_over_populate_rule_with_alive_cell_and_five_live_neighbors' (line 103)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'test_over_populate_rule_with_alive_cell_and_five_live_neighbors' (line 103)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'test_over_populate_rule_with_alive_cell_and_three_live_neighbors' (line 110)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'test_over_populate_rule_with_dead_cell' (line 116)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'setUp' (line 124)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'test_initialization' (line 127)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'test_is_cell_in_bounds' (line 131)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'test_is_cell_in_bounds' (line 131)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'test_is_alive_with_dead_cell' (line 139)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'test_is_alive_with_alive_cell' (line 142)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'test_is_alive_with_out_of_bounds_cell' (line 146)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'test_is_alive_with_out_of_bounds_cell' (line 146)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'test_alive_neighbors_for_center_cell' (line 153)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'test_alive_neighbors_for_center_cell' (line 153)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'test_alive_neighbors_for_corner_cell' (line 163)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'test_alive_neighbors_for_corner_cell' (line 163)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'setUp' (line 174)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'test_grid_1' (line 177)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'test_grid_1' (line 177)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'test_grid_2' (line 186)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'test_grid_2' (line 186)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'test_grid_3' (line 195)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'test_grid_3' (line 195)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/golroast/before/visualizer.py
+- Violation: Function 'visualize' too long (14 > 10) (lines 5-18)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on params: game, generations, sleep_time, return type in 'visualize' (line 5)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'visualize' (line 5)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/grpc_rest/grpc/analytics-service/analytics/analytics_pb2_grpc.py
+- Violation: Function '__init__' too long (12 > 10) (lines 34-45)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on params: channel, return type in '__init__' (line 34)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Multi-line docstring in '__init__' (line 34)
+  - Minimal fix: Condense to a one-liner unless complex public API.
+- Violation: Missing type hints on params: request, context, return type in 'LogView' (line 51)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Function 'add_AnalyticsServiceServicer_to_server' too long (13 > 10) (lines 58-70)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on params: servicer, server, return type in 'add_AnalyticsServiceServicer_to_server' (line 58)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'add_AnalyticsServiceServicer_to_server' (line 58)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'LogView' too long (28 > 10) (lines 78-105)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on params: request, target, options, channel_credentials, call_credentials, insecure, compression, wait_for_ready, timeout, metadata, return type in 'LogView' (line 78)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'LogView' (line 78)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/grpc_rest/grpc/analytics-service/main.py
+- Violation: Missing type hints on return type in 'initialize_database' (line 34)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Function 'LogView' too long (23 > 10) (lines 40-62)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on params: request, context, return type in 'LogView' (line 40)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'LogView' (line 40)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'serve' too long (11 > 10) (lines 65-75)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'serve' (line 65)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'serve' (line 65)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/grpc_rest/rest/analytics-service/main.py
+- Violation: Missing type hints on return type in 'initialize_database' (line 36)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'get_db' (line 42)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'get_db' (line 42)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'startup_event' (line 61)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Function 'log_view' too long (19 > 10) (lines 67-85)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'log_view' (line 67)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'log_view' (line 67)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/protocol/abc_concrete_example.py
+- Violation: Missing type hints on params: filename, return type in '__init__' (line 8)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on params: data, return type in 'serialize' (line 12)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on params: data, return type in 'deserialize' (line 16)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on params: data, return type in 'write' (line 19)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'read' (line 23)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on params: data, return type in 'serialize' (line 29)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on params: data, return type in 'deserialize' (line 32)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on params: data, return type in 'serialize' (line 37)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on params: data, return type in 'deserialize' (line 40)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Function 'main' too long (12 > 10) (lines 44-55)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'main' (line 44)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'main' (line 44)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/protocol/abc_example.py
+- Violation: Missing type hints on params: filename, return type in '__init__' (line 6)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'write' (line 17)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'main' (line 26)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/protocol/protocol_as_abc.py
+- Violation: Missing type hints on return type in '__str__' (line 19)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'main' (line 26)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/protocol/protocol_as_abc_issues.py
+- Violation: Missing type hints on params: filename, return type in '__init__' (line 9)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on params: data, return type in 'serialize' (line 13)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on params: data, return type in 'deserialize' (line 17)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on params: data, return type in 'write' (line 20)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'read' (line 24)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on params: data, return type in 'serialize' (line 30)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on params: data, return type in 'deserialize' (line 33)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on params: data, return type in 'serialize' (line 38)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on params: data, return type in 'deserialize' (line 41)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Function 'main' too long (12 > 10) (lines 65-76)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'main' (line 65)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'main' (line 65)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/protocol/protocol_as_abc_mistyping.py
+- Violation: Missing type hints on return type in 'main' (line 12)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/protocol/protocol_example.py
+- Violation: Missing type hints on return type in '__str__' (line 16)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'main' (line 20)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/pydantic_refresh/example.py
+- Violation: Missing one-line docstring for 'validate' (line 32)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'main' (line 42)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/pydantic_refresh/example_2.py
+- Violation: Missing type hints on params: cls in 'validate_name' (line 40)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'validate_name' (line 40)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on params: cls in 'validate_role' (line 49)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'validate_role' (line 49)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'validate_user' too long (11 > 10) (lines 61-71)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on params: cls in 'validate_user' (line 61)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'validate_user' (line 61)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'validate' (line 74)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'main' too long (39 > 10) (lines 83-121)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 83)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/pydantic_refresh/example_3.py
+- Violation: Missing type hints on params: cls in 'validate_name' (line 47)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'validate_name' (line 47)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on params: cls in 'validate_role' (line 56)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'validate_role' (line 56)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'validate_user_pre' too long (11 > 10) (lines 68-78)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on params: cls in 'validate_user_pre' (line 68)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'validate_user_pre' (line 68)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on params: cls, v in 'serialize_role' (line 88)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on params: serializer, info in 'serialize_user' (line 92)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Function 'main' too long (28 > 10) (lines 98-125)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 98)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/pydantic_refresh/example_4.py
+- Violation: Missing type hints on return type in 'create_user' (line 41)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Function 'main' too long (46 > 10) (lines 54-99)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 54)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/python15/01_sqlalchemy.py
+- Violation: Missing type hints on return type in '__repr__' (line 17)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Function 'main' too long (15 > 10) (lines 21-35)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'main' (line 21)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'main' (line 21)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/python15/02_beautifulsoup.py
+- Violation: Missing type hints on return type in 'main' (line 6)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'main' (line 6)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/python15/02_scrape_check.py
+- Violation: Missing one-line docstring for 'can_scrape' (line 5)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'main' (line 17)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/python15/03_sympy.py
+- Violation: Missing type hints on return type in 'main' (line 5)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'main' (line 5)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/python15/05_pickle.py
+- Violation: Missing type hints on return type in 'main' (line 5)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'main' (line 5)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/python15/06_pygame.py
+- Violation: Function 'main' too long (23 > 10) (lines 5-27)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'main' (line 5)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'main' (line 5)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/python15/07_missingno.py
+- Violation: Function 'main' too long (25 > 10) (lines 8-32)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'main' (line 8)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'main' (line 8)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/python15/08_jinja2.py
+- Violation: Missing type hints on return type in 'main' (line 5)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/python15/09_watchdog.py
+- Violation: Missing type hints on params: event, return type in 'on_modified' (line 9)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Function 'main' too long (20 > 10) (lines 13-32)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'main' (line 13)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'main' (line 13)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/python15/10_returns.py
+- Violation: Missing type hints on return type in 'divide' (line 5)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'main' (line 11)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'main' (line 11)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/python15/11_numerizer.py
+- Violation: Missing type hints on return type in 'main' (line 5)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/python15/12_box.py
+- Violation: Function 'main' too long (11 > 10) (lines 5-15)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'main' (line 5)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'main' (line 5)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/python15/13_pipe.py
+- Violation: Missing type hints on return type in 'main' (line 5)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/python15/14_nicegui.py
+- Violation: Function 'home' too long (11 > 10) (lines 6-16)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'home' (line 6)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'home' (line 6)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'increment' detected (line 12)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Missing type hints on return type in 'increment' (line 12)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/python_3_13/additional_info_classes.py
+- Violation: Missing type hints on return type in '__init__' (line 12)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'give_raise' (line 18)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Function 'main' too long (12 > 10) (lines 33-44)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 33)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/python_3_13/advantage_jit.py
+- Violation: Function 'create_image' too long (18 > 10) (lines 9-26)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'create_image' (line 9)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'write_image_to_file' (line 29)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/python_3_13/circular_reference.py
+- Violation: Function 'main' too long (16 > 10) (lines 12-27)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 12)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/python_3_13/deprecator_decorator.py
+- Violation: Function 'levenshtein_distance' too long (21 > 10) (lines 12-32)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'levenshtein_distance' (line 12)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'main' (line 35)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/python_3_13/disadvantage_jit.py
+- Violation: Missing one-line docstring for 'main' (line 18)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/python_3_13/garbage_collection.py
+- Violation: Missing type hints on return type in '__init__' (line 6)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for '__init__' (line 6)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'main' too long (16 > 10) (lines 33-48)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 33)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/python_3_13/garbage_collection_time.py
+- Violation: Function 'create_large_cycle' too long (11 > 10) (lines 10-20)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'create_large_cycle' (line 10)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'create_large_cycle' (line 10)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'measure_gc_efficiency' too long (15 > 10) (lines 23-37)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'measure_gc_efficiency' (line 23)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'main' too long (13 > 10) (lines 40-52)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 40)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/python_3_13/gil_test.py
+- Violation: Missing one-line docstring for 'is_prime' (line 13)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'count_primes' (line 22)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'threaded_count_primes' too long (19 > 10) (lines 30-48)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'threaded_count_primes' (line 30)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'worker' detected (line 34)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Missing one-line docstring for 'multiprocess_count_primes' (line 51)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'main' too long (31 > 10) (lines 62-92)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 62)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/python_3_13/new_stuff.py
+- Violation: Function 'main' too long (21 > 10) (lines 18-38)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 18)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/python_cli/notes/bulk_crud.py
+- Violation: Function 'create' too long (19 > 10) (lines 19-37)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'create' (line 19)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Function 'delete' too long (14 > 10) (lines 43-56)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'delete' (line 43)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Function 'update' too long (16 > 10) (lines 63-78)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'update' (line 63)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'to_snake_case' (line 81)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'to_kebab_case' (line 87)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'to_camel_case' (line 93)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'to_pascal_case' (line 98)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Function 'rename' too long (18 > 10) (lines 118-135)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'rename' (line 118)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/python_cli/notes/config.py
+- Violation: Missing type hints on return type in 'load_config' (line 12)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'save_config' (line 19)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/python_cli/notes/crud.py
+- Violation: Function 'create' too long (16 > 10) (lines 14-29)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'create' (line 14)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Function 'read' too long (14 > 10) (lines 35-48)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'read' (line 35)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Function 'update' too long (15 > 10) (lines 55-69)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'update' (line 55)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'delete' (line 75)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Function 'show' too long (18 > 10) (lines 91-108)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'show' (line 91)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/python_cli/notes/file.py
+- Violation: Function 'create_files' too long (22 > 10) (lines 7-28)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'create_files' (line 7)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'load' (line 31)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'load' (line 31)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'save' (line 42)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'save' (line 42)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'exists' (line 52)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'exists' (line 52)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/python_cli/notes/notes.py
+- Violation: Missing type hints on return type in 'cli' (line 12)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'bulk' (line 24)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'config' (line 30)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'create' (line 36)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'show' (line 44)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'update' (line 56)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/rate_limiting/fastapi_rate_limiter.py
+- Violation: Missing one-line docstring for 'main' (line 29)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/rate_limiting/rate_limiter.py
+- Violation: Function 'rate_limit' too long (47 > 10) (lines 30-76)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'rate_limit' (line 30)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'decorator' detected (line 31)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Function 'decorator' too long (44 > 10) (lines 31-74)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'decorator' (line 31)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'wrapper' detected (line 35)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Function 'wrapper' too long (38 > 10) (lines 35-72)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'wrapper' (line 35)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/rate_limiting/rate_limiter_ip_only.py
+- Violation: Function 'rate_limit' too long (35 > 10) (lines 15-49)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'rate_limit' (line 15)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'decorator' detected (line 16)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Function 'decorator' too long (32 > 10) (lines 16-47)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'decorator' (line 16)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'wrapper' detected (line 20)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Function 'wrapper' too long (26 > 10) (lines 20-45)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'wrapper' (line 20)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/repository/after.py
+- Violation: Missing one-line docstring for 'get' (line 34)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'add' too long (15 > 10) (lines 47-61)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'add' (line 47)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'update' too long (15 > 10) (lines 63-77)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'update' (line 63)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'main' (line 84)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/repository/before.py
+- Violation: Missing type hints on return type in 'connect' (line 9)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on params: cls in 'create_table' (line 21)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on params: cls in 'get_post' (line 28)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'get_post' (line 28)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on params: cls in 'get_all_posts' (line 37)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on params: cls, title, content in 'add_post' (line 43)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on params: cls in 'update_post' (line 48)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'update_post' (line 48)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on params: cls in 'delete_post' (line 56)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'main' (line 61)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'main' (line 61)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/repository/mock_tests.py
+- Violation: Missing type hints on return type in 'test_add' (line 8)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'test_get_all' (line 14)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'test_update' (line 21)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'test_delete' (line 28)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'test_delete' (line 28)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/repository/post_repo.py
+- Violation: Missing one-line docstring for 'get' (line 20)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'add' too long (15 > 10) (lines 33-47)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'add' (line 33)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'update' too long (15 > 10) (lines 49-63)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'update' (line 49)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in '__repr__' (line 69)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'main' (line 73)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/repository/with_mock.py
+- Violation: Missing type hints on return type in '__init__' (line 9)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'main' (line 32)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'main' (line 32)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/returns/basic_division.py
+- Violation: Missing one-line docstring for 'main' (line 9)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/returns/exception_map_1.py
+- Violation: Missing one-line docstring for 'main' (line 12)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/returns/exception_map_2.py
+- Violation: Missing one-line docstring for 'main' (line 10)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/returns/io_container.py
+- Violation: Missing one-line docstring for 'main' (line 15)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/returns/io_container_result.py
+- Violation: Missing one-line docstring for 'read_file' (line 5)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'main' (line 18)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/returns/maybe.py
+- Violation: Missing type hints on params: user_id in 'find_user' (line 17)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/returns/maybe_spr.py
+- Violation: Missing type hints on params: user_id in 'find_user' (line 17)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on params: user_id, return type in 'handle_user_data' (line 21)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'handle_user_data' (line 21)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/returns/railway.py
+- Violation: Missing one-line docstring for 'main' (line 16)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/rust_bindings/main_step1.py
+- Violation: Missing type hints on return type in 'main' (line 5)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/rust_bindings/main_step2.py
+- Violation: Missing type hints on return type in 'main' (line 5)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'main' (line 5)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/rust_bindings/main_step3.py
+- Violation: Missing type hints on return type in 'main' (line 5)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'main' (line 5)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/sqlalchemy/oop_approach.py
+- Violation: Missing one-line docstring for 'main' (line 25)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/sqlalchemy/relationship.py
+- Violation: Missing type hints on return type in '__init__' (line 32)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in '__init__' (line 52)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Function 'main' too long (25 > 10) (lines 79-103)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 79)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/sqlmodel/advanced_example_relationships.py
+- Violation: Missing type hints on return type in 'get_session' (line 56)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'create_team' (line 63)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'create_hero' (line 72)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'assign_hero_to_team' (line 81)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'assign_hero_to_team' (line 81)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'create_mission' (line 94)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'assign_hero_to_mission' (line 103)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'assign_hero_to_mission' (line 103)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'read_hero' (line 116)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'read_team' (line 125)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'read_mission' (line 134)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/sqlmodel/basic_example_sqlalchemy.py
+- Violation: Missing type hints on return type in 'get_session' (line 43)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'get_session' (line 43)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'create_hero' (line 53)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'create_hero' (line 53)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'read_heroes' (line 63)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'read_hero' (line 70)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Function 'update_hero' too long (12 > 10) (lines 79-90)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'update_hero' (line 79)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'update_hero' (line 79)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'delete_hero' (line 95)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'delete_hero' (line 95)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/sqlmodel/basic_example_sqlmodel.py
+- Violation: Missing type hints on return type in 'get_session' (line 26)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'create_hero' (line 33)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'read_heroes' (line 42)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'read_hero' (line 49)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Function 'update_hero' too long (11 > 10) (lines 58-68)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'update_hero' (line 58)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'update_hero' (line 58)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'delete_hero' (line 73)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'delete_hero' (line 73)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/streamlit/hello_world.py
+- Violation: Function 'configure_available_algo_heuristics' too long (13 > 10) (lines 16-28)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'configure_available_algo_heuristics' (line 16)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/streamlit/sidebar.py
+- Violation: Function 'configure_available_algo_heuristics' too long (13 > 10) (lines 22-34)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'configure_available_algo_heuristics' (line 22)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'configure_sidebar' (line 37)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'create_plot' too long (11 > 10) (lines 46-56)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'create_plot' (line 46)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'main' (line 59)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/streamlit/sidebar_expanded.py
+- Violation: Function 'configure_available_algo_heuristics' too long (13 > 10) (lines 22-34)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'configure_available_algo_heuristics' (line 22)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'configure_sidebar' too long (26 > 10) (lines 37-62)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'configure_sidebar' (line 37)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'create_plot' too long (11 > 10) (lines 65-75)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'create_plot' (line 65)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'main' (line 78)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/streamlit/simple_plot.py
+- Violation: Function 'configure_available_algo_heuristics' too long (13 > 10) (lines 22-34)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'configure_available_algo_heuristics' (line 22)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'create_plot' too long (11 > 10) (lines 37-47)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'create_plot' (line 37)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'main' (line 50)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/streamlit/utils.py
+- Violation: Function 'generate_maze' too long (15 > 10) (lines 26-40)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'generate_maze' (line 26)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/custom_exceptions/basic_example.py
+- Violation: Missing type hints on return type in '__init__' (line 5)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'age' (line 10)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'age' (line 14)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'main' (line 20)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/custom_exceptions/custom_exceptions.py
+- Violation: Missing type hints on return type in '__init__' (line 7)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in '__init__' (line 16)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in '__init__' (line 22)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Function 'load_item' too long (11 > 10) (lines 26-36)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'load_item' (line 26)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'load_item' (line 26)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'main' (line 39)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/custom_exceptions/else_clause_use_case.py
+- Violation: Function 'main' too long (13 > 10) (lines 8-20)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 8)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/custom_exceptions/exception_chaining.py
+- Violation: Missing one-line docstring for 'main' (line 11)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/custom_exceptions/exception_with_custom_data.py
+- Violation: Missing type hints on return type in '__init__' (line 5)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'main' (line 10)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/custom_exceptions/how_to_use_exceptions.py
+- Violation: Missing one-line docstring for 'rent_car' (line 8)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'main' (line 18)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/dependency_injection/after/main.py
+- Violation: Missing one-line docstring for 'main' (line 6)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/dependency_injection/after/services.py
+- Violation: Missing one-line docstring for 'send_email' (line 27)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/dependency_injection/after/test_email_sender.py
+- Violation: Missing type hints on return type in 'test_email_sender_with_smtp' (line 6)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'test_email_sender_with_smtp' (line 6)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'test_email_sender_with_sendgrid' (line 16)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'test_email_sender_with_sendgrid' (line 16)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'test_email_sender_with_mailchimp' (line 26)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'test_email_sender_with_mailchimp' (line 26)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'test_email_sender_with_mailchimp_attachment' too long (11 > 10) (lines 36-46)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'test_email_sender_with_mailchimp_attachment' (line 36)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'test_email_sender_with_mailchimp_attachment' (line 36)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'test_email_sender_with_default' (line 49)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'test_email_sender_with_default' (line 49)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/dependency_injection/before/email_sender.py
+- Violation: Function 'send_email' too long (21 > 10) (lines 13-33)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'send_email' (line 13)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/dependency_injection/before/main.py
+- Violation: Function 'main' too long (13 > 10) (lines 5-17)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 5)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/dependency_injection/before/services.py
+- Violation: Missing one-line docstring for 'send_email' (line 24)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/dependency_injection/before/test_email_sender.py
+- Violation: Function 'test_send_email_mailchimp' too long (12 > 10) (lines 5-16)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'test_send_email_mailchimp' (line 5)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'test_send_email_mailchimp' (line 5)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'test_send_email_sendgrid' too long (13 > 10) (lines 19-31)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'test_send_email_sendgrid' (line 19)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'test_send_email_sendgrid' (line 19)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'test_send_email_smtp' too long (13 > 10) (lines 34-46)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'test_send_email_smtp' (line 34)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'test_send_email_smtp' (line 34)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/fail_fast/employee_portal/after_main.py
+- Violation: Function 'create_employee' too long (14 > 10) (lines 25-38)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'create_employee' (line 25)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'create_employee' (line 25)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'read_employees' (line 42)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'read_employee' (line 47)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Function 'update_employee' too long (18 > 10) (lines 55-72)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'update_employee' (line 55)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'update_employee' (line 55)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'delete_employee' (line 76)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'delete_employee' (line 76)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'pay_salary' too long (20 > 10) (lines 86-105)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'pay_salary' (line 86)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'pay_salary' (line 86)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/fail_fast/employee_portal/database/database.py
+- Violation: Missing type hints on return type in 'close_connection' (line 21)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/tuesday_tips/fail_fast/employee_portal/employees.py
+- Violation: Function 'create' too long (19 > 10) (lines 10-28)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'create' (line 10)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'create' (line 10)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'index' too long (14 > 10) (lines 31-44)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'index' (line 31)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'show' too long (14 > 10) (lines 47-60)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'show' (line 47)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'update' too long (25 > 10) (lines 63-87)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'update' (line 63)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'delete' too long (15 > 10) (lines 90-104)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'delete' (line 90)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/fail_fast/employee_portal/main.py
+- Violation: Missing type hints on return type in 'create_employee' (line 26)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'create_employee' (line 26)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'read_employees' (line 37)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'read_employee' (line 42)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Function 'update_employee' too long (13 > 10) (lines 50-62)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'update_employee' (line 50)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'update_employee' (line 50)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'delete_employee' (line 66)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'delete_employee' (line 66)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'pay_salary' too long (27 > 10) (lines 76-102)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'pay_salary' (line 76)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'pay_salary' (line 76)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/fail_fast/employee_portal/payment.py
+- Violation: Missing type hints on return type in '__init__' (line 26)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/tuesday_tips/fail_fast/tests/test_main.py
+- Violation: Missing type hints on return type in 'test_successful_employee_update' (line 8)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'test_successful_employee_update' (line 8)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'test_update_non_existing_employee' (line 17)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'test_update_non_existing_employee' (line 17)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'test_invalid_update_missing_fields' (line 25)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/tuesday_tips/fastapi_custom_exceptions/skypulse/alembic/env.py
+- Violation: Function 'run_migrations_offline' too long (22 > 10) (lines 36-57)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Multi-line docstring in 'run_migrations_offline' (line 36)
+  - Minimal fix: Condense to a one-liner unless complex public API.
+- Violation: Function 'run_async_migrations' too long (16 > 10) (lines 67-82)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Multi-line docstring in 'run_async_migrations' (line 67)
+  - Minimal fix: Condense to a one-liner unless complex public API.
+### 2024/tuesday_tips/fastapi_custom_exceptions/skypulse/alembic/versions/1d6ef8d6c1cf_add_city_and_weather_tables.py
+- Violation: Function 'upgrade' too long (28 > 10) (lines 24-51)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'upgrade' (line 24)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'downgrade' (line 54)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/fastapi_custom_exceptions/skypulse/app/api/routes/cities.py
+- Violation: Missing one-line docstring for 'create_city' (line 16)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'get_cities' (line 25)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'update_city' (line 42)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/fastapi_custom_exceptions/skypulse/app/api/routes/weathers.py
+- Violation: Missing one-line docstring for 'create_weather' (line 25)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'get_weathers' (line 36)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'update_weather' (line 45)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/fastapi_custom_exceptions/skypulse/app/crud/cities.py
+- Violation: Missing one-line docstring for 'create_city' (line 24)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'update_city' (line 32)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/fastapi_custom_exceptions/skypulse/app/crud/weathers.py
+- Violation: Missing one-line docstring for 'get_weather' (line 11)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'create_weather' (line 26)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'update_weather' (line 35)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/fastapi_custom_exceptions/skypulse/app/database/session.py
+- Violation: Missing type hints on return type in '__init__' (line 19)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'close' (line 25)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'close' (line 25)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'connect' too long (11 > 10) (lines 33-43)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'connect' (line 33)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'session' too long (14 > 10) (lines 46-59)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'session' (line 46)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'get_db_session' (line 65)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/tuesday_tips/fastapi_custom_exceptions/skypulse/app/database/tables.py
+- Violation: Missing type hints on return type in 'create_tables' (line 7)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/tuesday_tips/fastapi_custom_exceptions/skypulse/app/exceptions/exceptions.py
+- Violation: Missing type hints on return type in '__init__' (line 7)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/tuesday_tips/fastapi_custom_exceptions/skypulse/app/main.py
+- Violation: Missing type hints on return type in 'lifespan' (line 22)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Multi-line docstring in 'lifespan' (line 22)
+  - Minimal fix: Condense to a one-liner unless complex public API.
+- Violation: Function 'create_exception_handler' too long (16 > 10) (lines 36-51)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'create_exception_handler' (line 36)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'exception_handler' detected (line 41)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Missing one-line docstring for 'exception_handler' (line 41)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/fastapi_custom_exceptions/skypulse/app/models/__init__.py
+- Violation: Import not at top of file (line 8)
+  - Minimal fix: Move imports above executable statements (keep module imports together).
+- Violation: Import not at top of file (line 9)
+  - Minimal fix: Move imports above executable statements (keep module imports together).
+### 2024/tuesday_tips/generics/main.py
+- Violation: Function 'main' too long (12 > 10) (lines 6-17)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 6)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/generics/numeric_stack.py
+- Violation: Missing one-line docstring for 'average' (line 19)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/invariant/class_invariance.py
+- Violation: Missing type hints on return type in '__init__' (line 21)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'place_piece' (line 28)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'can_place_bishop' too long (15 > 10) (lines 43-57)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'can_place_bishop' (line 43)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for '__str__' (line 59)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/invariant/loop_invariant.py
+- Violation: Missing one-line docstring for 'find_max' (line 4)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/jinja2/chat.py
+- Violation: Function 'chatter' too long (16 > 10) (lines 13-28)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'chatter' (line 13)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'send_chat_request' detected (line 16)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Function 'send_chat_request' too long (11 > 10) (lines 16-26)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'send_chat_request' (line 16)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/jinja2/jinja_helper.py
+- Violation: Missing one-line docstring for 'process_template' (line 7)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/jinja2/main.py
+- Violation: Function 'main' too long (28 > 10) (lines 11-38)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 11)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/openai/async_main.py
+- Violation: Missing one-line docstring for 'main' (line 15)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/openai/client.py
+- Violation: Missing one-line docstring for 'initialize_openai_client' (line 9)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'initialize__async_openai_client' (line 17)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/openai/file_handler.py
+- Violation: Missing one-line docstring for 'read_file' (line 4)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/openai/main.py
+- Violation: Missing one-line docstring for 'main' (line 12)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/openai/tip_1/chunker.py
+- Violation: Function 'concatenate_sentences' too long (14 > 10) (lines 12-25)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'concatenate_sentences' (line 12)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/openai/tip_1/encoding.py
+- Violation: Missing one-line docstring for 'get_number_of_tokens' (line 6)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/openai/tip_1/request_handler.py
+- Violation: Missing one-line docstring for 'send_request' (line 11)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'handle_request' too long (19 > 10) (lines 23-41)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'handle_request' (line 23)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/openai/tip_2/rate_limiter.py
+- Violation: Function 'rate_limit' too long (21 > 10) (lines 7-27)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'rate_limit' (line 7)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'decorator' detected (line 8)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Function 'decorator' too long (18 > 10) (lines 8-25)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'decorator' (line 8)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'wrapper' detected (line 12)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Function 'wrapper' too long (12 > 10) (lines 12-23)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'wrapper' (line 12)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/openai/tip_2/request_handler.py
+- Violation: Missing one-line docstring for 'send_request' (line 11)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'handle_request' too long (19 > 10) (lines 23-41)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'handle_request' (line 23)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/openai/tip_3/request_handler.py
+- Violation: Missing one-line docstring for 'send_request_async' (line 14)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'handle_request' too long (12 > 10) (lines 27-38)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'handle_request' (line 27)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/openai/tip_3/timer.py
+- Violation: Function 'timer' too long (23 > 10) (lines 12-34)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'timer' (line 12)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'wrapper' detected (line 16)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Function 'wrapper' too long (17 > 10) (lines 16-32)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'wrapper' (line 16)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'wrapper' (line 16)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/regex/benchmark/timer.py
+- Violation: Function 'timer_decorator' too long (11 > 10) (lines 6-16)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'timer_decorator' (line 6)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'wrapper' detected (line 7)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Missing one-line docstring for 'wrapper' (line 7)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/regex/dashboard/src/components/layout.py
+- Violation: Function 'create_layout' too long (26 > 10) (lines 12-37)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'create_layout' (line 12)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/regex/dashboard/src/components/line_chart.py
+- Violation: Missing one-line docstring for 'render' (line 10)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/regex/dashboard/src/data/reader.py
+- Violation: Function 'load_json' too long (25 > 10) (lines 5-29)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Multi-line docstring in 'load_json' (line 5)
+  - Minimal fix: Condense to a one-liner unless complex public API.
+### 2024/tuesday_tips/storing_credentials/main.py
+- Violation: Function 'main' too long (20 > 10) (lines 12-31)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'main' (line 12)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'main' (line 12)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/testing_async/fetch_event.py
+- Violation: Missing one-line docstring for 'read_data' (line 9)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'fetch_event' (line 18)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/testing_async/main.py
+- Violation: Missing one-line docstring for 'main' (line 9)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/testing_async/test/fixture_based_fetch_event_test.py
+- Violation: Missing type hints on return type in 'session' (line 13)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'event_loop' (line 19)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'test_fetch_event' (line 26)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'test_fetch_multiple_events_with_custom_event_loop' (line 31)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'test_fetch_multiple_events_with_custom_event_loop' (line 31)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/tuesday_tips/testing_async/test/plugin_based_fetch_event_test.py
+- Violation: Missing type hints on return type in 'session' (line 11)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'test_fetch_event' (line 17)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'test_fetch_event' (line 17)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'test_fetch_multiple_events' (line 26)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'test_fetch_multiple_events' (line 26)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/uncommon_db/chat.py
+- Violation: Function 'chatter' too long (22 > 10) (lines 15-36)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'chatter' (line 15)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'send_chat_request' detected (line 25)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Missing one-line docstring for 'send_chat_request' (line 25)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/uncommon_db/llm_example.py
+- Violation: Function 'store_data' too long (12 > 10) (lines 26-37)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'store_data' (line 26)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'retrieve_data' (line 40)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/uncommon_db/milvus_example.py
+- Violation: Function 'main' too long (32 > 10) (lines 5-36)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 5)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/uncommon_db/neo4j_example.py
+- Violation: Missing one-line docstring for 'add_friend' (line 8)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'main' (line 16)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/uncommon_db/redis_example.py
+- Violation: Missing one-line docstring for '_decode' (line 16)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'real_time_data' (line 39)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'task_queue' (line 48)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'redis_set' (line 58)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'pub_sub_messaging' too long (30 > 10) (lines 77-106)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'pub_sub_messaging' (line 77)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'message_handler' detected (line 80)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Nested function 'listen_for_messages' detected (line 84)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Missing one-line docstring for 'listen_for_messages' (line 84)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'main' too long (25 > 10) (lines 109-133)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 109)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/unit_of_work/unit_of_work.py
+- Violation: Function 'create_user' too long (13 > 10) (lines 68-80)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'create_user' (line 68)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'update_user' too long (23 > 10) (lines 83-105)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'update_user' (line 83)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'unit' too long (11 > 10) (lines 130-140)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'unit' (line 130)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'main' too long (20 > 10) (lines 143-162)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 143)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/unit_of_work/unit_of_work_basic.py
+- Violation: Missing one-line docstring for 'insert_new' (line 32)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'update_dirty' (line 39)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'delete_removed' (line 46)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'main' too long (18 > 10) (lines 54-71)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 54)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/unit_of_work/unit_of_work_repository.py
+- Violation: Missing type hints on return type in '__init__' (line 10)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for '__exit__' (line 19)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'create_tables' too long (11 > 10) (lines 29-39)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'create_tables' (line 29)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in '__init__' (line 50)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'add' (line 53)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in '__init__' (line 67)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for '__enter__' (line 72)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function '__exit__' too long (12 > 10) (lines 79-90)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for '__exit__' (line 79)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'main' too long (19 > 10) (lines 93-111)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 93)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/vscode_python/src/main.py
+- Violation: Function 'levenshtein_distance' too long (21 > 10) (lines 4-24)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'levenshtein_distance' (line 4)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/weird_things/10_return_after.py
+- Violation: Missing type hints on return type in 'f' (line 4)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/weird_things/12_function_attribute_mutation.py
+- Violation: Missing type hints on return type in 'timer' (line 4)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2024/weird_things/13_class_members.py
+- Violation: Function 'main' too long (12 > 10) (lines 8-19)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 8)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/weird_things/13_class_members_dataclass.py
+- Violation: Function 'main' too long (12 > 10) (lines 10-21)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 10)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/weird_things/1_integer_caching.py
+- Violation: Missing one-line docstring for 'main' (line 4)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/weird_things/2_default_empty_list.py
+- Violation: Missing one-line docstring for 'main' (line 9)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/weird_things/3_not_implemented.py
+- Violation: Function 'main' too long (18 > 10) (lines 24-41)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 24)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/weird_things/5_booleans_subclassing_integers.py
+- Violation: Missing one-line docstring for 'main' (line 4)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/weird_things/6_reference_inconsistency.py
+- Violation: Missing type hints on return type in 'f' (line 4)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Function 'main' too long (15 > 10) (lines 8-22)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 8)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2024/weird_things/8_for_else_clause.py
+- Violation: Missing one-line docstring for 'check_element_existence' (line 4)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.

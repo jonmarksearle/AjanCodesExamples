@@ -400907,3 +400907,8 @@ Standards consulted: /home/jon/Work/CODE_STANDARDS.md
 
 Standards consulted: /home/jon/Work/CODE_STANDARDS.md
 No Python files found.
+
+## Project: .github
+
+Standards consulted: /home/jon/Work/CODE_STANDARDS.md
+No Python files found.

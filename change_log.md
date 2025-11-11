@@ -1664,3 +1664,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:41:59+11:00
 Action: Gates and fixes for ./2025/decorators
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:41:59+11:00
+Action: Gates and fixes for ./2025/duckdb/convex_data/pymetric
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

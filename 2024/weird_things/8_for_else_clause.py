@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 def check_element_existence[T](data: list[T], to_find: T) -> None:
     for num in data:
         if num == to_find:

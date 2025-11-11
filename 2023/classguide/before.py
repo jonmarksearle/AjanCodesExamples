@@ -1,3 +1,4 @@
+from __future__ import annotations
 from dataclasses import dataclass
 from email.message import EmailMessage
 from smtplib import SMTP_SSL
@@ -50,9 +51,7 @@ class Person:
         self.email = email
         # send email to the new address
         msg = EmailMessage()
-        msg.set_content(
-            "Your email has been updated. If this was not you, you have a problem."
-        )
+        msg.set_content("Your email has been updated. If this was not you, you have a problem.")
         msg["Subject"] = "Your email has been updated."
         msg["To"] = self.email
 

@@ -1,10 +1,9 @@
+from __future__ import annotations
 import httpx
 import asyncio
 import time
 
-BASE_URL = (
-    "https://httpbin.org/delay/1"  # This endpoint delays the response by 1 second
-)
+BASE_URL = "https://httpbin.org/delay/1"  # This endpoint delays the response by 1 second
 
 
 async def fetch(http2: bool = False):

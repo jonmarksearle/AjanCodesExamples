@@ -1,3 +1,4 @@
+from __future__ import annotations
 from math import fma
 from pathlib import Path
 from re import PatternError, compile

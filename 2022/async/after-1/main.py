@@ -1,3 +1,4 @@
+from __future__ import annotations
 import asyncio
 
 from iot.devices import HueLightDevice, SmartSpeakerDevice, SmartToiletDevice

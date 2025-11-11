@@ -1,3 +1,4 @@
+from __future__ import annotations
 import gzip
 import struct
 from pathlib import Path

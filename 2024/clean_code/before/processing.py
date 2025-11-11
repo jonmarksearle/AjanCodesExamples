@@ -1,3 +1,4 @@
+from __future__ import annotations
 import os
 from datetime import datetime, timedelta
 
@@ -42,9 +43,7 @@ def construct_invoice_data_from_stripe(
         return None
 
     # retrieve the balance transaction
-    balance_transaction = stripe.BalanceTransaction.retrieve(
-        charge["balance_transaction"]
-    )
+    balance_transaction = stripe.BalanceTransaction.retrieve(charge["balance_transaction"])
     if not balance_transaction:
         return None
 

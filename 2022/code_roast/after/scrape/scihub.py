@@ -1,3 +1,4 @@
+from __future__ import annotations
 import os
 import time
 from contextlib import suppress
@@ -37,9 +38,7 @@ class SciHubScraper:
         self.payload = {"request": f"{search_text}"}
         with change_dir(self.research_dir):
             time.sleep(1)
-            with suppress(
-                requests.exceptions.HTTPError, requests.exceptions.RequestException
-            ):
+            with suppress(requests.exceptions.HTTPError, requests.exceptions.RequestException):
                 r = self.sessions.post(url=self.scihub_url, data=self.payload)
                 r.raise_for_status()
                 log_msg(str(r.status_code))
@@ -62,9 +61,7 @@ class SciHubScraper:
             paper_url = f"{link}=true"
             paper_title = f"{date}_{search_text.replace('/', '')}.pdf"
             time.sleep(1)
-            paper_content = (
-                requests.get(paper_url, stream=True, allow_redirects=True)
-            ).content
+            paper_content = (requests.get(paper_url, stream=True, allow_redirects=True)).content
             with open("temp_file.txt", "wb") as _tempfile:
                 _tempfile.write(paper_content)
             with open(paper_title, "wb") as file:

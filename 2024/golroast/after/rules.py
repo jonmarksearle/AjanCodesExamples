@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 def birth_rule(cell: int, live_neighbors: int) -> int | None:
     if cell == 0 and live_neighbors == 3:
         return 1

@@ -1,3 +1,4 @@
+from __future__ import annotations
 from typing import Annotated
 
 from fastapi import APIRouter, HTTPException
@@ -53,7 +54,9 @@ def update_automation(
 
 
 @router.delete("/{automation_id}")
-def delete_item(automation_id: int, db: Annotated[Session, Depends(get_db)]) -> Automation:
+def delete_item(
+    automation_id: int, db: Annotated[Session, Depends(get_db)]
+) -> Automation:
     try:
         db_automation = delete_db_automation(automation_id, db)
     except NotFoundError as e:

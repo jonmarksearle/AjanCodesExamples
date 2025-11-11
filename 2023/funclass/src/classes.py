@@ -24,17 +24,13 @@ class BankAccount:
 
     def deposit(self, amount: int) -> None:
         self._balance += amount
-        self._transaction_history.append(
-            (TransactionType.DEPOSIT, datetime.now(), amount)
-        )
+        self._transaction_history.append((TransactionType.DEPOSIT, datetime.now(), amount))
 
     def withdraw(self, amount: int) -> None:
         if not self._sufficient_balance(amount):
             raise InsufficientBalanceError
         self._balance -= amount
-        self._transaction_history.append(
-            (TransactionType.WITHDRAWAL, datetime.now(), amount)
-        )
+        self._transaction_history.append((TransactionType.WITHDRAWAL, datetime.now(), amount))
 
     def transfer(self, other: BankAccount, amount: int) -> None:
         if not self._sufficient_balance(amount):

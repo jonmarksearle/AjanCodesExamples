@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 def digits_of(number_sequence: str) -> list[int]:
     return [int(digit) for digit in str(number_sequence)]
 

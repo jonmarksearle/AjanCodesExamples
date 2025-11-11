@@ -1,3 +1,4 @@
+from __future__ import annotations
 from controller import Controller
 from model import Model
 from view import TodoList

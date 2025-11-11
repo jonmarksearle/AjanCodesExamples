@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 def main() -> None:
     func = eval("lambda x: x * 2")
     print(func(5))  # 10

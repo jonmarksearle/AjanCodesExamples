@@ -1,3 +1,4 @@
+from __future__ import annotations
 from typing import Sequence
 
 from fastapi import APIRouter, Depends
@@ -14,9 +15,7 @@ router = APIRouter()
 
 
 @router.post("/cities/", response_model=City)
-async def create_city(
-    city: CityCreate, db: AsyncSession = Depends(get_db_session)
-) -> models.City:
+async def create_city(city: CityCreate, db: AsyncSession = Depends(get_db_session)) -> models.City:
     logger.info(f"Creating city: {city}")
     city_params = CityCreate(**city.model_dump())
     created_city = await cities.create_city(db, city_params)
@@ -36,9 +35,7 @@ async def get_cities(
 
 
 @router.get("/cities/{city_id}", response_model=City)
-async def get_city(
-    city_id: int, db: AsyncSession = Depends(get_db_session)
-) -> models.City:
+async def get_city(city_id: int, db: AsyncSession = Depends(get_db_session)) -> models.City:
     logger.info(f"Fetching city with id: {city_id}")
     city = await cities.get_city(db, city_id)
     logger.info(f"Fetched city: {city}")
@@ -56,9 +53,7 @@ async def update_city(
 
 
 @router.delete("/cities/{city_id}", response_model=City)
-async def delete_city(
-    city_id: int, db: AsyncSession = Depends(get_db_session)
-) -> models.City:
+async def delete_city(city_id: int, db: AsyncSession = Depends(get_db_session)) -> models.City:
     logger.info(f"Deleting city with id: {city_id}")
     city = await cities.delete_city(db, city_id)
     logger.info(f"Deleted city: {city}")

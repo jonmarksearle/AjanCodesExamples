@@ -1,3 +1,4 @@
+from __future__ import annotations
 from typing import Callable, cast
 
 from fastapi import FastAPI, APIRouter, Request

@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 PRICE_DATA = {
     "BTC/USD": [
         35_842_00,

@@ -1,3 +1,4 @@
+from __future__ import annotations
 from unit_of_work_basic import UnitOfWork, User
 
 

@@ -1,3 +1,4 @@
+from __future__ import annotations
 import click
 
 from bragir.directory import get_files
@@ -75,9 +76,7 @@ def translate(context: click.Context, path: str, language: str) -> None:
     translator = context.obj["client"]
 
     for target_file in files:
-        translated_content = translate_srt(
-            translator, target_file, target_file.language.value
-        )
+        translated_content = translate_srt(translator, target_file, target_file.language.value)
         create_file(target_file, translated_content)
 
         click.echo(f"Created file {target_file.target_path}")

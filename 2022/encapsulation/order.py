@@ -1,3 +1,4 @@
+from __future__ import annotations
 from dataclasses import dataclass, field
 from enum import Enum
 
@@ -33,9 +34,7 @@ class Order:
 
     def set_payment_status(self, status: PaymentStatus) -> None:
         if self._payment_status == PaymentStatus.PAID:
-            raise PaymentStatusError(
-                "You can't change the status of an already paid order."
-            )
+            raise PaymentStatusError("You can't change the status of an already paid order.")
         self._payment_status = status
 
     @property

@@ -1,3 +1,4 @@
+from __future__ import annotations
 from src.model.model import Model
 from src.commands.command_base import Command, CommandArgs
 from src.commands.merge import MergeCommand, MergeCommandArgs
@@ -10,9 +11,7 @@ from src.commands.show_data import ShowDataCommand, ShowDataCommandArgs
 
 from typing import TypedDict, Type
 
-FactoryResult = TypedDict(
-    "FactoryResult", {"command": Type[Command], "args": Type[CommandArgs]}
-)
+FactoryResult = TypedDict("FactoryResult", {"command": Type[Command], "args": Type[CommandArgs]})
 
 COMMANDS: dict[str, FactoryResult] = {
     "merge": {"command": MergeCommand, "args": MergeCommandArgs},

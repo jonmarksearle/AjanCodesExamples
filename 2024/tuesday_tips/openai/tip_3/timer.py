@@ -1,7 +1,8 @@
+from __future__ import annotations
 import functools
 import logging
 import time
-from typing import Any, Callable
+from typing import Callable
 
 from openai import AsyncOpenAI
 
@@ -24,9 +25,7 @@ def timer(
             finish = time.time() - start
             model: OpenAIModels = kwargs["model"]
             if model:
-                logging.info(
-                    f"{func} with model: {model.name} succeeded in {finish:.2f}"
-                )
+                logging.info(f"{func} with model: {model.name} succeeded in {finish:.2f}")
             else:
                 logging.info(f"{func} succeeded in {finish:.2f}")
 

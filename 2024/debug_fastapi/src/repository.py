@@ -1,3 +1,4 @@
+from __future__ import annotations
 from datetime import datetime
 from datetime import timezone
 from typing import Any, Literal
@@ -35,9 +36,7 @@ async def get_resources(resource_type: ResourceType) -> list[CoreModel] | None:
     return resources.values()
 
 
-async def create_resource(
-    resource_type: ResourceType, params: dict[str, Any]
-) -> CoreModel:
+async def create_resource(resource_type: ResourceType, params: dict[str, Any]) -> CoreModel:
     # Create a new resource and add it to the "FAKE_DB"
     id = uuid4()
 

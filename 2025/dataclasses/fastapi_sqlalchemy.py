@@ -1,3 +1,4 @@
+from __future__ import annotations
 import secrets
 
 import uvicorn
@@ -31,9 +32,7 @@ class Base(DeclarativeBase):
 class Book(Base):
     __tablename__ = "books"
 
-    id: Mapped[str] = mapped_column(
-        primary_key=True, default=lambda: secrets.token_hex(12)
-    )
+    id: Mapped[str] = mapped_column(primary_key=True, default=lambda: secrets.token_hex(12))
     title: Mapped[str] = mapped_column(String, nullable=False)
     author: Mapped[str] = mapped_column(String, nullable=False)
     pages: Mapped[int] = mapped_column(Integer, default=0)

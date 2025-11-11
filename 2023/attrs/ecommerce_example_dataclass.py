@@ -1,3 +1,4 @@
+from __future__ import annotations
 from dataclasses import dataclass, field
 from datetime import date
 from enum import StrEnum, auto
@@ -42,9 +43,7 @@ class Order:
 
     @property
     def tax(self) -> float:
-        return sum(
-            (product.unit_price * product.tax_percent for product in self.products)
-        )
+        return sum((product.unit_price * product.tax_percent for product in self.products))
 
     @property
     def total_price(self) -> float:

@@ -1,3 +1,4 @@
+from __future__ import annotations
 from decimal import Decimal
 from string import Template
 from employee_portal.database.database import DatabaseConnector
@@ -6,9 +7,7 @@ from employee_portal.position import Position
 DATABASE = "./examples.db"
 
 
-def create(
-    connector: DatabaseConnector, name: str, position: Position, salary: Decimal
-):
+def create(connector: DatabaseConnector, name: str, position: Position, salary: Decimal):
     conn = connector.connect(DATABASE)
     cursor = connector.create_cursor(conn)
 
@@ -45,9 +44,7 @@ def index(connector: DatabaseConnector) -> list[tuple[int, str, str, Decimal]]:
         connector.close_connection(conn)
 
 
-def show(
-    connector: DatabaseConnector, employee_id: int
-) -> tuple[int, str, str, Decimal]:
+def show(connector: DatabaseConnector, employee_id: int) -> tuple[int, str, str, Decimal]:
     conn = connector.connect(DATABASE)
     cursor = connector.create_cursor(conn)
 

@@ -1,3 +1,4 @@
+from __future__ import annotations
 import os
 import random
 from typing import Callable
@@ -118,9 +119,7 @@ def play_game(player_count: int, board: BattleshipBoard) -> None:
 def main() -> None:
     os.system("clear")
 
-    player_count = read_int(
-        "Please enter how many players are going to play: ", max_value=2
-    )
+    player_count = read_int("Please enter how many players are going to play: ", max_value=2)
     board = BattleshipBoard(BOARD_SIZE_X, BOARD_SIZE_Y)
     play_game(player_count, board)
 

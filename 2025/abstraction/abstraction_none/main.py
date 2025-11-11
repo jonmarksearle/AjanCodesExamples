@@ -1,3 +1,4 @@
+from __future__ import annotations
 from filters.grayscale import GrayscaleFilter
 from filters.invert import InvertFilter
 from process_img import process_img

@@ -1,3 +1,4 @@
+from __future__ import annotations
 import pulumi
 import pulumi_docker
 import pulumi_gcp as gcp
@@ -9,17 +10,13 @@ IMAGE_NAME = "app"
 
 def create_registry(name: str) -> pulumi.Output[str]:
     registry = gcp.container.Registry(name)
-    return registry.id.apply(
-        lambda _: gcp.container.get_registry_repository().repository_url
-    )
+    return registry.id.apply(lambda _: gcp.container.get_registry_repository().repository_url)
 
 
 def build_image(image_name: pulumi.Input[str], context: str) -> pulumi_docker.Image:
     return pulumi_docker.Image(
         "my-image",
-        build=pulumi_docker.DockerBuild(
-            context=context, extra_options=["--platform=linux/amd64"]
-        ),
+        build=pulumi_docker.DockerBuild(context=context, extra_options=["--platform=linux/amd64"]),
         image_name=image_name,
         registry=None,  # we're using gcloud for authentication
     )
@@ -77,9 +74,7 @@ def main() -> None:
     image = build_image(image_name, "app")
 
     # Create the Cloud Run service
-    service = create_cloud_run_service(
-        resource_name="default", location="us-central1", image=image
-    )
+    service = create_cloud_run_service(resource_name="default", location="us-central1", image=image)
 
     create_noauth_iam_policy(service)
 

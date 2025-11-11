@@ -1,3 +1,4 @@
+from __future__ import annotations
 from neo4j import GraphDatabase, ManagedTransaction
 
 URI = "bolt://localhost:7687"
@@ -17,9 +18,7 @@ def main() -> None:
         session.write_transaction(add_friend, "Alice", "Bob")
 
     with DRIVER.session() as session:
-        result = session.run(
-            "MATCH (a:Person)-[:FRIEND]->(b:Person) RETURN a.name, b.name"
-        )
+        result = session.run("MATCH (a:Person)-[:FRIEND]->(b:Person) RETURN a.name, b.name")
         for record in result:
             print(f"{record['a.name']} is friends with {record['b.name']}")
 

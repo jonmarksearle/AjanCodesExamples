@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 def my_function():
     x: int = 3
 

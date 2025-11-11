@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 def write_warnings(log_entries: list[dict[str, str]]) -> None:
     def process(entry: dict[str, str]) -> None:
         timestamped = f"[{entry['timestamp']}] {entry['message']}"

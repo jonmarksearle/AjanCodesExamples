@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 """
 Very advanced Employee management system.
 """
@@ -33,9 +35,7 @@ class Employee:
                 pass
         else:
             if self.vacation_days < 1:
-                raise ValueError(
-                    "You don't have any holidays left. Now back to work, you!"
-                )
+                raise ValueError("You don't have any holidays left. Now back to work, you!")
             self.vacation_days -= 1
             print("Have fun on your holiday. Don't forget to check your emails!")
 

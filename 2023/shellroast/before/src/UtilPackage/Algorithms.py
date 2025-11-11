@@ -1,10 +1,4 @@
-import cryptography
-from .EncodingApi import (
-    EncodingManager,
-    ENCODE,
-    DECODE,
-)  # EncodingManager(Func: callable, s: str | bytes, Op: int)
-from .HashingApi import Hasher  # Hasher(HashingFunc: callable, s: str | bytes) -> str:
+from __future__ import annotations
 from binascii import hexlify, unhexlify
 
 from hashlib import (

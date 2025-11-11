@@ -1,3 +1,4 @@
+from __future__ import annotations
 from decimal import Decimal
 from typing import Iterable
 
@@ -6,9 +7,7 @@ def add_number_to_each_element(number: int, numbers: list[int]) -> list[int]:
     return [num + number for num in numbers]
 
 
-def add_number_to_each_element_generic_return(
-    number: int, numbers: list[int]
-) -> Iterable[int]:
+def add_number_to_each_element_generic_return(number: int, numbers: list[int]) -> Iterable[int]:
     return [num + number for num in numbers]
 
 

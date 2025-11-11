@@ -1,3 +1,4 @@
+from __future__ import annotations
 from dotenv import load_dotenv
 from pydantic_settings import BaseSettings
 

@@ -1,3 +1,4 @@
+from __future__ import annotations
 from pydub import AudioSegment
 
 from bragir.tracing.logger import logger

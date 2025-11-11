@@ -1,3 +1,4 @@
+from __future__ import annotations
 import sqlite3
 import tkinter as tk
 from dataclasses import dataclass
@@ -27,14 +28,10 @@ class Model:
     def __init__(self) -> None:
         self.connection = sqlite3.connect("products.db")
         self.cursor = self.connection.cursor()
-        self.cursor.execute(
-            "create table if not exists products (name text, price real)"
-        )
+        self.cursor.execute("create table if not exists products (name text, price real)")
 
     def add_product(self, product: Product) -> None:
-        self.cursor.execute(
-            "insert into products values (?, ?)", (product.name, product.price)
-        )
+        self.cursor.execute("insert into products values (?, ?)", (product.name, product.price))
         self.connection.commit()
 
     def delete_product(self, product_name: str) -> None:
@@ -43,8 +40,7 @@ class Model:
 
     def get_products(self) -> list[tuple[str, float]]:
         products: list[tuple[str, float]] = [
-            (row[0], row[1])
-            for row in self.cursor.execute("select name, price from products")
+            (row[0], row[1]) for row in self.cursor.execute("select name, price from products")
         ]
         return products
 

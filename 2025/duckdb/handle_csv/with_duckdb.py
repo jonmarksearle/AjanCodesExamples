@@ -1,3 +1,4 @@
+from __future__ import annotations
 import duckdb
 
 
@@ -28,9 +29,7 @@ def main() -> None:
         full_df = relation.to_df()
 
         # apply a filter to the DataFrame
-        filtered_df = full_df[full_df["salary"] > 125000][
-            ["name", "job_title", "salary"]
-        ].head(3)
+        filtered_df = full_df[full_df["salary"] > 125000][["name", "job_title", "salary"]].head(3)
         print("3 records with a high salary:")
         print(filtered_df)
 

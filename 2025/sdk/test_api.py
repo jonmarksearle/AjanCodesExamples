@@ -1,3 +1,4 @@
+from __future__ import annotations
 from typing import Optional
 from uuid import uuid4
 
@@ -23,9 +24,7 @@ def get_api_key(authorization: Optional[str] = Header(None)):
 
     token = authorization.split(" ")[1]
     if token != API_KEY:
-        raise HTTPException(
-            status_code=status.HTTP_403_FORBIDDEN, detail="Invalid API key"
-        )
+        raise HTTPException(status_code=status.HTTP_403_FORBIDDEN, detail="Invalid API key")
 
     return token
 
@@ -63,9 +62,7 @@ def get_user(user_id: str, api_key: str = Depends(get_api_key)):
 
 
 @app.put("/users/{user_id}", response_model=User)
-def update_user(
-    user_id: str, user_update: UserCreate, api_key: str = Depends(get_api_key)
-):
+def update_user(user_id: str, user_update: UserCreate, api_key: str = Depends(get_api_key)):
     if user_id not in fake_users_db:
         raise HTTPException(status_code=404, detail="User not found")
     updated_user = User(id=user_id, **user_update.dict())

@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 # A non-generic type alias
 type IntOrStr = int | str
 

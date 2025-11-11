@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 def bubble_sort(data: list[int]) -> list[int]:
     sorted_data = data.copy()  # copy the data to ensure immutability
     n = len(sorted_data)

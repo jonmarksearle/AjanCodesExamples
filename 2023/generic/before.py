@@ -1,3 +1,4 @@
+from __future__ import annotations
 from typing import TypeAlias, TypeVar, Generic
 
 T = TypeVar("T")  # T is a generic type variable

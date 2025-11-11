@@ -1,3 +1,4 @@
+from __future__ import annotations
 from iot.message import MessageType
 
 
@@ -11,9 +12,7 @@ class HueLightDevice:
         print("Hue Light disconnected.")
 
     def send_message(self, message_type: MessageType, data: str = "") -> None:
-        print(
-            f"Hue Light handling message of type {message_type.name} with data [{data}]."
-        )
+        print(f"Hue Light handling message of type {message_type.name} with data [{data}].")
         print("Hue Light received message.")
 
 
@@ -27,9 +26,7 @@ class SmartSpeakerDevice:
         print("Smart Speaker disconnected.")
 
     def send_message(self, message_type: MessageType, data: str = "") -> None:
-        print(
-            f"Smart Speaker handling message of type {message_type.name} with data [{data}]."
-        )
+        print(f"Smart Speaker handling message of type {message_type.name} with data [{data}].")
         print("Smart Speaker received message.")
 
 
@@ -43,7 +40,5 @@ class SmartToiletDevice:
         print("Smart Toilet disconnected.")
 
     def send_message(self, message_type: MessageType, data: str = "") -> None:
-        print(
-            f"Smart Toilet handling message of type {message_type.name} with data [{data}]."
-        )
+        print(f"Smart Toilet handling message of type {message_type.name} with data [{data}].")
         print("Smart Toilet received message.")

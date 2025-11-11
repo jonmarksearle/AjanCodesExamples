@@ -1,3 +1,4 @@
+from __future__ import annotations
 import enum
 import hashlib
 import re
@@ -31,12 +32,8 @@ class User(BaseModel):
         description="The email address of the user",
         frozen=True,
     )
-    password: SecretStr = Field(
-        examples=["Password123"], description="The password of the user"
-    )
-    role: Role = Field(
-        default=None, description="The role of the user", examples=[1, 2, 4, 8]
-    )
+    password: SecretStr = Field(examples=["Password123"], description="The password of the user")
+    role: Role = Field(default=None, description="The role of the user", examples=[1, 2, 4, 8])
 
     @field_validator("name")
     @classmethod

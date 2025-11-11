@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 """A simple plugin loader."""
 
 import importlib

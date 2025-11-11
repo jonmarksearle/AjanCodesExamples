@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 def reverse_and_uppercase(s: str) -> str:
     return s[::-1].upper()
 

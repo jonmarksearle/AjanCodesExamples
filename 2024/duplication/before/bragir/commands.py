@@ -1,3 +1,4 @@
+from __future__ import annotations
 import os
 
 import click
@@ -122,9 +123,7 @@ def translate(context: click.Context, path: str, language: str) -> None:
         click.echo(f"Adding file {path} for translation")
 
         for target_language in translate_to_languages:
-            click.echo(
-                f"Adding file {path} with {target_language.value} for translation"
-            )
+            click.echo(f"Adding file {path} with {target_language.value} for translation")
 
             target_path = get_new_file_path(path, target_language)
 
@@ -164,9 +163,7 @@ def translate(context: click.Context, path: str, language: str) -> None:
         click.echo(f"Processing {num_of_file_paths} files")
 
     for target_file in files:
-        translated_content = translate_srt(
-            translator, target_file, target_file.language.value
-        )
+        translated_content = translate_srt(translator, target_file, target_file.language.value)
         create_file(target_file, translated_content)
 
         click.echo(f"Created file {target_file.target_path}")

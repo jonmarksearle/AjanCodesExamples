@@ -1,3 +1,4 @@
+from __future__ import annotations
 from bragir.files.file import File
 from bragir.tracing.logger import logger
 

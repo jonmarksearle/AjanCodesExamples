@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 BAR_CHART = "bar-chart"
 LINE_CHART = "line-chart"
 REGEX_DROPDOWN = "regex-dropdown"

@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 class Payment:
     def __new__(cls, payment_type: str):
         if payment_type == "paypal":

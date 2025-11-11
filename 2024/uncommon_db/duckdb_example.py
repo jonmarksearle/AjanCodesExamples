@@ -1,3 +1,4 @@
+from __future__ import annotations
 import duckdb
 import numpy as np
 import pandas as pd
@@ -45,9 +46,7 @@ print(ranked_salaries)
 department_df = pd.DataFrame(
     {
         "employee_id": range(1, 101),
-        "department": np.random.choice(
-            ["Engineering", "HR", "Sales", "Marketing"], size=100
-        ),
+        "department": np.random.choice(["Engineering", "HR", "Sales", "Marketing"], size=100),
     }
 )
 

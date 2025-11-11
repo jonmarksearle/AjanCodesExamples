@@ -1,3 +1,4 @@
+from __future__ import annotations
 from functools import reduce
 from typing import Any, Callable
 
@@ -70,8 +71,7 @@ def print_puzzle(puzzle: PuzzleGame) -> None:
 
     # compute the maximum index (needed to align the words)
     indices = [
-        word.lower().index(puzzle.solution[i].lower())
-        for i, word in enumerate(puzzle.words)
+        word.lower().index(puzzle.solution[i].lower()) for i, word in enumerate(puzzle.words)
     ]
     max_index = max(indices)
 
@@ -79,9 +79,7 @@ def print_puzzle(puzzle: PuzzleGame) -> None:
     # so that the solution forms a column. Each solution character should be printed as 'X' and the rest as '_'
     # align them so that solution forms a vertical column
     for i, word in enumerate(puzzle.words):
-        mystery_word = "".join(
-            "X " if j == indices[i] else "_ " for j, _ in enumerate(word)
-        )
+        mystery_word = "".join("X " if j == indices[i] else "_ " for j, _ in enumerate(word))
         index_diff = max_index - indices[i]
         blanks = " " * index_diff * 2
         # now add the number of the word and make sure that it also works for double digits

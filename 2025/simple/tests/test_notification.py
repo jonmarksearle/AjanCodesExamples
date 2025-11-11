@@ -1,3 +1,4 @@
+from __future__ import annotations
 from ops.employees.employee import Employee
 from ops.notification import send_email
 

@@ -1,3 +1,4 @@
+from __future__ import annotations
 import pandas as pd
 from dash import Dash, dcc, html
 from dash.dependencies import Input, Output
@@ -27,10 +28,7 @@ def render(app: Dash, data: pd.DataFrame) -> html.Div:
             html.H6("Category"),
             dcc.Dropdown(
                 id=ids.CATEGORY_DROPDOWN,
-                options=[
-                    {"label": category, "value": category}
-                    for category in unique_categories
-                ],
+                options=[{"label": category, "value": category} for category in unique_categories],
                 value=unique_categories,
                 multi=True,
                 placeholder="Select",

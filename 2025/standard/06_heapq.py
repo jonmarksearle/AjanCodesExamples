@@ -1,4 +1,6 @@
+from __future__ import annotations
 import heapq
+
 
 def main() -> None:
     # Initial tasks with priorities
@@ -23,6 +25,7 @@ def main() -> None:
 
         if task == "Write documentation":
             heapq.heappush(tasks, (4, "Refactor old module"))
+
 
 if __name__ == "__main__":
     main()

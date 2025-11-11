@@ -17,6 +17,4 @@ class City(Base):
     name: Mapped[str] = mapped_column(index=True)
     country: Mapped[str] = mapped_column(index=True)
     population: Mapped[str] = mapped_column(nullable=True)
-    weather_records: Mapped[list[Weather]] = relationship(
-        "Weather", back_populates="city"
-    )
+    weather_records: Mapped[list[Weather]] = relationship("Weather", back_populates="city")

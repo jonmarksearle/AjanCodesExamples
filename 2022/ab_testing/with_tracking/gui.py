@@ -1,3 +1,4 @@
+from __future__ import annotations
 import tkinter as tk
 from pathlib import Path
 from tkinter import filedialog, messagebox
@@ -7,9 +8,7 @@ DEFAULT_FILENAME = "untitled.txt"
 
 
 class WorsePad(tk.Tk):
-    def __init__(
-        self, post_event: Callable[[str], None], show_save_button: bool = True
-    ) -> None:
+    def __init__(self, post_event: Callable[[str], None], show_save_button: bool = True) -> None:
         super().__init__()
         self.title("Worsepad")
         self.geometry("400x250+300+300")

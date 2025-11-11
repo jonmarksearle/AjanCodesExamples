@@ -1,5 +1,6 @@
+from __future__ import annotations
 import tkinter as tk
-from typing import Any, Callable
+from typing import Callable
 
 from model import Model
 

@@ -1,3 +1,4 @@
+from __future__ import annotations
 from data import Author, all_authors, get_author
 from graphql.type.definition import GraphQLResolveInfo
 

@@ -1,3 +1,4 @@
+from __future__ import annotations
 from dataclasses import dataclass
 
 
@@ -27,9 +28,7 @@ def main() -> None:
         louis = Employee(name="Louis")
         louis.take_holiday(30)
     except VacationDaysShortageError as err:
-        print(
-            f"{err.requested_days} days requested, but only {err.remaining_days} left"
-        )
+        print(f"{err.requested_days} days requested, but only {err.remaining_days} left")
 
 
 if __name__ == "__main__":

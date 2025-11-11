@@ -1,5 +1,5 @@
+from __future__ import annotations
 import logging
-import sys
 from logging.handlers import SysLogHandler
 
 PAPERTRAIL_HOST = "logs.papertrailapp.com"

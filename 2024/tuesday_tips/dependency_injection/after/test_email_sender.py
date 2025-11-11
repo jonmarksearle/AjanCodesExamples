@@ -1,3 +1,4 @@
+from __future__ import annotations
 from email_sender import EmailSender
 from services import MailChimp, SendGrid, Smtp
 

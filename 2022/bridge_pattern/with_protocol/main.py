@@ -1,3 +1,4 @@
+from __future__ import annotations
 import logging
 
 from stream.dslr_camera import DSLRCamera

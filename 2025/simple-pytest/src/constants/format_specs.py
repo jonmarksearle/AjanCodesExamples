@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 # Bitrates in kbps for different audio file formats
 BITRATES_KBPS = {
     "mp3": [128, 192, 256, 320],

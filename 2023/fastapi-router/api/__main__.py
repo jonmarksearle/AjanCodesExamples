@@ -1,3 +1,4 @@
+from __future__ import annotations
 import pulumi
 import pulumi_docker
 import pulumi_gcp as gcp

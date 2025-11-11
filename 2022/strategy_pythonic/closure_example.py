@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 def a(x: int = 1):
     def b():
         return x

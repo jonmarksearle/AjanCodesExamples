@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 class CustomError(Exception):
     def __init__(self, message: str, extra_data: dict[str, str]):
         super().__init__(message)

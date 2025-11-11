@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 def convert_to_integer(text: str) -> int:
     try:
         return int(text)

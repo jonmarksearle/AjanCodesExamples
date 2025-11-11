@@ -1,3 +1,4 @@
+from __future__ import annotations
 import logging
 from fastapi import FastAPI, Depends
 from sqlalchemy import create_engine, Column, Integer, String
@@ -7,9 +8,7 @@ from pydantic import BaseModel
 import uvicorn
 
 # Set up logging
-logging.basicConfig(
-    level=logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s"
-)
+logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s")
 logger = logging.getLogger(__name__)
 
 # FastAPI instance

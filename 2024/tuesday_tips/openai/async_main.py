@@ -1,3 +1,4 @@
+from __future__ import annotations
 import asyncio
 import logging
 from file_handler import read_file
@@ -16,10 +17,7 @@ async def main() -> None:
 
     query = read_file("./files/short_story.txt")
 
-    tasks = [
-        handle_request(query=query, model=model, client=client)
-        for model in OpenAIModels
-    ]
+    tasks = [handle_request(query=query, model=model, client=client) for model in OpenAIModels]
 
     result: list[str] = await asyncio.gather(*tasks)
 

@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 """
 Example application showing Python 3.10 structural pattern matching.
 """
@@ -63,9 +65,7 @@ def run_command_v4(command: Command) -> None:
             print(f"Loading filename {filename}.")
         case Command(command="save", arguments=[filename]):
             print(f"Saving filename {filename}.")
-        case Command(
-            command="quit" | "exit" | "bye", arguments=["--force" | "-f", *rest]
-        ):
+        case Command(command="quit" | "exit" | "bye", arguments=["--force" | "-f", *rest]):
             print("Sending SIGTERM to all processes and quitting the program.")
             quit()
         case Command(command="quit" | "exit" | "bye"):

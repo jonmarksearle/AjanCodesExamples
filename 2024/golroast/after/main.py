@@ -1,3 +1,4 @@
+from __future__ import annotations
 from visualizers.plot import visualize_plot
 from visualizers.console import visualize_console
 from rules import birth_rule, lonely_death_rule, stay_alive_rule, over_populate_rule

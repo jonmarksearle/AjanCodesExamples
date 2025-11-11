@@ -1,3 +1,4 @@
+from __future__ import annotations
 import tkinter as tk
 from typing import Callable
 
@@ -20,9 +21,7 @@ class SmartApp(tk.Tk):
         self.create_ui()
 
     def create_ui(self) -> None:
-        self.toggle_button = tk.Button(
-            self, text=OFF_TEXT, width=10, command=self.toggle
-        )
+        self.toggle_button = tk.Button(self, text=OFF_TEXT, width=10, command=self.toggle)
         self.get_status_button = tk.Button(
             self, text=STATUS_UPDATE_TEXT, width=10, command=self.display_status
         )

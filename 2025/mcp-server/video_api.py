@@ -1,3 +1,4 @@
+from __future__ import annotations
 from typing import Optional
 
 import uvicorn
@@ -21,9 +22,7 @@ class Video(BaseModel):
 @app.get("/videos", response_model=list[Video])
 async def get_videos(
     search: str = Query(..., description="Search query"),
-    max_results: int = Query(
-        5, ge=1, le=50, description="Max number of videos to return"
-    ),
+    max_results: int = Query(5, ge=1, le=50, description="Max number of videos to return"),
 ):
     """Search for YouTube videos."""
     results = search_youtube(search, max_results=max_results)

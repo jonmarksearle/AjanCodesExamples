@@ -36,14 +36,18 @@ class Repository[ModelType: Blog]:
         cur.connection.commit()
         return self
 
-    def create_new(self, model: ModelType, cursor: sqlite3.Cursor | None = None) -> ModelType:
+    def create_new(
+        self, model: ModelType, cursor: sqlite3.Cursor | None = None
+    ) -> ModelType:
         cur = _resolve_cursor(cursor)
         cur.execute(self.create_new_sql, model.model_dump())
         cur.connection.commit()
         model.post_id = cur.lastrowid
         return model
 
-    def get(self, post_id: int, cursor: sqlite3.Cursor | None = None) -> ModelType | None:
+    def get(
+        self, post_id: int, cursor: sqlite3.Cursor | None = None
+    ) -> ModelType | None:
         cur = _resolve_cursor(cursor)
         cur.execute(self.get_sql, {"post_id": post_id})
         row = cur.fetchone()
@@ -51,7 +55,9 @@ class Repository[ModelType: Blog]:
             return None
         return self.model.model_validate(dict(row))
 
-    def update(self, model: ModelType, cursor: sqlite3.Cursor | None = None) -> ModelType:
+    def update(
+        self, model: ModelType, cursor: sqlite3.Cursor | None = None
+    ) -> ModelType:
         cur = _resolve_cursor(cursor)
         cur.execute(self.update_sql, model.model_dump())
         cur.connection.commit()
@@ -105,7 +111,9 @@ def get_blog(post_id: int, repo: BlogRepository | None = None) -> Blog | None:
 def update_blog(
     post_id: int, title: str, content: str, repo: BlogRepository | None = None
 ) -> Blog:
-    return (repo or get_repo()).update(Blog(post_id=post_id, title=title, content=content))
+    return (repo or get_repo()).update(
+        Blog(post_id=post_id, title=title, content=content)
+    )
 
 
 def delete_blog(post_id: int, repo: BlogRepository | None = None) -> None:

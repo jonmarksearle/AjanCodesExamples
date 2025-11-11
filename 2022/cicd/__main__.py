@@ -1,5 +1,4 @@
-import os
-import time
+from __future__ import annotations
 
 import pulumi
 from pulumi_gcp import cloudfunctions, storage

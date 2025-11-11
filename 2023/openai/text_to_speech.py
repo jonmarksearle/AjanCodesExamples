@@ -1,3 +1,4 @@
+from __future__ import annotations
 import os
 import time
 from typing import BinaryIO
@@ -10,9 +11,7 @@ BASE_URL = "https://api.elevenlabs.io"
 
 
 def _get_id_from_name(response: Response, name: str) -> str:
-    id_to_name = {
-        item.get("name"): item.get("voice_id") for item in response.json()["voices"]
-    }
+    id_to_name = {item.get("name"): item.get("voice_id") for item in response.json()["voices"]}
 
     return id_to_name[name]
 

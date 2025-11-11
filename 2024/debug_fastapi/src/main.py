@@ -1,3 +1,4 @@
+from __future__ import annotations
 from fastapi import FastAPI
 from src.routers.customers import customer_router
 from src.routers.payments import payments_route

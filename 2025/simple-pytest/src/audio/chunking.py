@@ -1,3 +1,4 @@
+from __future__ import annotations
 from pydub import AudioSegment  # type:ignore
 from pydub.silence import split_on_silence  # type:ignore
 

@@ -1,3 +1,4 @@
+from __future__ import annotations
 from src.model.model import Model
 from src.commands.command_base import CommandArgs, Command
 import src.commands.factory as factory
@@ -22,7 +23,7 @@ class Shell:
             try:
                 command, args = _parse_commands(self.model, user_input)
             except TypeError as e:
-                self.display_message(f"Incorrect args provided for command")
+                self.display_message("Incorrect args provided for command")
                 self.display_message(e)
             else:
                 command.execute(args)

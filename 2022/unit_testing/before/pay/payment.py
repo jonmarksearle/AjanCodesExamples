@@ -1,3 +1,4 @@
+from __future__ import annotations
 from pay.order import Order
 from pay.processor import PaymentProcessor
 

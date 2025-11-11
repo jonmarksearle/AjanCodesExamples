@@ -1,3 +1,4 @@
+from __future__ import annotations
 import csv
 from collections import Counter
 from csv import DictReader
@@ -39,9 +40,7 @@ def show_all_answers(counter: Counter[str]) -> None:
     print(f"{';'.join(list(counter))}\n")
 
 
-def analyze_frequencies(
-    column_name: str, file: DictReader, field_sep: str | None = None
-) -> None:
+def analyze_frequencies(column_name: str, file: DictReader, field_sep: str | None = None) -> None:
     target = cumulative_count(column_name=column_name, file=file, field_sep=field_sep)
     show_all_answers(target)
     show_frequencies(target)
@@ -55,9 +54,7 @@ def main() -> None:
         # the analysis should run again starting from the first line, not from header.
         csv_file.seek(1)
 
-        analyze_frequencies(
-            column_name="LanguageHaveWorkedWith", file=csv_reader, field_sep=";"
-        )
+        analyze_frequencies(column_name="LanguageHaveWorkedWith", file=csv_reader, field_sep=";")
 
 
 if __name__ == "__main__":

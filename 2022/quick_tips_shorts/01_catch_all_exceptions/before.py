@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 def main():
     try:
         my_var = float(input("Please enter a number: "))

@@ -1,3 +1,4 @@
+from __future__ import annotations
 from email_service import EmailService
 
 
@@ -21,7 +22,9 @@ class MailChimp(EmailService):
         self.attachment: str = attachment
 
     def send_email(self, to_address: str, subject: str, body: str) -> str:
-        base_message = f"Sent email to {to_address} with subject '{subject}' and body: {body} using MailChimp"
+        base_message = (
+            f"Sent email to {to_address} with subject '{subject}' and body: {body} using MailChimp"
+        )
         if self.attachment:
             return base_message + f"with attachement {self.attachment}"
 

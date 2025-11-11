@@ -1,3 +1,4 @@
+from __future__ import annotations
 import time
 import gzip
 import bz2
@@ -9,10 +10,7 @@ type CompressionFunction = Callable[[bytes], bytes]
 
 
 def benchmark_compression(
-    name: str,
-    compress_fn: CompressionFunction,
-    decompress_fn: CompressionFunction,
-    data: bytes
+    name: str, compress_fn: CompressionFunction, decompress_fn: CompressionFunction, data: bytes
 ) -> None:
     """Benchmark compression and decompression performance."""
     # Compress
@@ -35,9 +33,7 @@ def benchmark_compression(
 
 
 def main() -> None:
-    data: bytes = (
-        b"ArjanCodes is the best Python channel on YouTube!" * 50_000
-    )
+    data: bytes = b"ArjanCodes is the best Python channel on YouTube!" * 50_000
 
     print("== Compression Benchmark ==")
 

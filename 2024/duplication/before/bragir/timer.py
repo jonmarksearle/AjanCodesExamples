@@ -1,3 +1,4 @@
+from __future__ import annotations
 import time
 from typing import Callable, Any
 from bragir.tracing.logger import logger

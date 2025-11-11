@@ -1,4 +1,4 @@
-import rustimport.import_hook
+from __future__ import annotations
 from pyo3_rust_simple import Attachment, AttachmentType, Email
 
 

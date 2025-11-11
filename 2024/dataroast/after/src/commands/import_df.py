@@ -1,3 +1,4 @@
+from __future__ import annotations
 import pandas as pd
 from commands.validations import validate_path_exists
 from events import raise_event

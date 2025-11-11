@@ -1,3 +1,4 @@
+from __future__ import annotations
 # mypy: disable-error-code=no-untyped-call
 
 from pandera import Check, Column, DataFrameSchema

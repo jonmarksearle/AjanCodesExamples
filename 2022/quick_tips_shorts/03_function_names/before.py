@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 def first_step() -> str:
     return input("Enter your name: ")
 

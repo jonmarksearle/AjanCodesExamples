@@ -1,3 +1,4 @@
+from __future__ import annotations
 from dataclasses import dataclass
 from datetime import datetime
 from typing import Protocol
@@ -46,8 +47,7 @@ class CardInfo(Protocol):
 
 def validate_card(card: CardInfo) -> bool:
     return (
-        luhn_checksum(card.number)
-        and datetime(card.exp_year, card.exp_month, 1) > datetime.now()
+        luhn_checksum(card.number) and datetime(card.exp_year, card.exp_month, 1) > datetime.now()
     )
 
 

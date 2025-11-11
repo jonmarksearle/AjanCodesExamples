@@ -1,12 +1,11 @@
+from __future__ import annotations
 import random
 
 from entity import Entity
 
 
 def _entities_str() -> str:
-    return ", ".join(
-        f"({index + 1} for {entity})" for index, entity in enumerate(Entity)
-    )
+    return ", ".join(f"({index + 1} for {entity})" for index, entity in enumerate(Entity))
 
 
 class CLI:
@@ -47,9 +46,7 @@ class CLI:
     def display_tie(self) -> None:
         print("It's a tie..")
 
-    def display_round_winner(
-        self, winner_name: str, winner_entity: Entity, message: str
-    ) -> None:
+    def display_round_winner(self, winner_name: str, winner_entity: Entity, message: str) -> None:
         print(f"{winner_name} ({winner_entity}) wins the round as {message}")
 
     def display_scores(self, scores: dict[str, int]) -> None:

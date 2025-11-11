@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 """
 Basic example showing how to read and validate data from a file using Pydantic.
 """

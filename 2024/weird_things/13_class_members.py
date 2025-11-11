@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 class X:
     some_attribute = 1
 

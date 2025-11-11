@@ -1,3 +1,4 @@
+from __future__ import annotations
 from unittest.mock import Mock
 
 from src.translation import (
@@ -35,9 +36,7 @@ def test_list_of_different_types():
 def test_breakpoint_out_of_bounds():
     collection = [1, 2, 3]
     breakpoints = [5]
-    expected: list[list[int]] = [
-        [1, 2, 3]
-    ]  # Might need clarification based on desired behavior
+    expected: list[list[int]] = [[1, 2, 3]]  # Might need clarification based on desired behavior
     assert split_by_breakpoints(collection, breakpoints) == expected
 
 
@@ -55,9 +54,7 @@ def test_translate_with_mock_openai(mocker: Mock):
     # Mock the translator object and its method chain
     mock_translator = mocker.Mock()
     mock_parse = mock_translator.beta.chat.completions.parse
-    mock_parse.return_value = Mock(
-        choices=[Mock(message=Mock(content="translated content"))]
-    )
+    mock_parse.return_value = Mock(choices=[Mock(message=Mock(content="translated content"))])
 
     # Mock the SRTPart object
     mock_part = Mock()

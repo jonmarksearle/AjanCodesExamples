@@ -1,3 +1,4 @@
+from __future__ import annotations
 import numpy as np
 import pandas as pd
 from data_processing import encode_categorical, fill_missing_values, normalize_columns

@@ -1,3 +1,4 @@
+from __future__ import annotations
 from bragir.file import (
     chunk_content_into_srt_parts,
 )

@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 class Item:
     def __init__(self, name: str, sell_in: int, quality: int) -> None:
         self.name = name

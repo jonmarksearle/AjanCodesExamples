@@ -1,3 +1,4 @@
+from __future__ import annotations
 import i18n
 import plotly.express as px
 from dash import Dash, dcc, html
@@ -17,9 +18,7 @@ def render(app: Dash, source: DataSource) -> html.Div:
             Input(ids.CATEGORY_DROPDOWN, "value"),
         ],
     )
-    def update_bar_chart(
-        years: list[str], months: list[str], categories: list[str]
-    ) -> html.Div:
+    def update_bar_chart(years: list[str], months: list[str], categories: list[str]) -> html.Div:
         filtered_source = source.filter(years, months, categories)
         if not filtered_source.row_count:
             return html.Div(i18n.t("general.no_data"), id=ids.BAR_CHART)

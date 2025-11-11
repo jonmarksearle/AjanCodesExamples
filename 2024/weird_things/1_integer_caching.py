@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 def main() -> None:
     a = int("256")
     b = int("256")

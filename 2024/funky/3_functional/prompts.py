@@ -1,3 +1,4 @@
+from __future__ import annotations
 from string import Template
 
 TITLE_PROMPT = Template(

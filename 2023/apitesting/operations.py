@@ -1,3 +1,4 @@
+from __future__ import annotations
 from typing import Optional
 from sqlalchemy import String
 from sqlalchemy.orm import Session, DeclarativeBase, Mapped, mapped_column

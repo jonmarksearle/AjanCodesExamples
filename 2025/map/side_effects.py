@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 def write_warnings(log_entries: list[dict[str, str]]) -> None:
     with open("warnings.txt", "w") as f:
         for entry in log_entries:

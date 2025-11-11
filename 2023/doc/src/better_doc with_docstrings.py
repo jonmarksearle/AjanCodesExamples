@@ -36,9 +36,7 @@ class BankAccount:
             Amount sent in cents.
         """
         self._balance += amount
-        self._transaction_history.append(
-            (TransactionType.DEPOSIT, datetime.now(), amount)
-        )
+        self._transaction_history.append((TransactionType.DEPOSIT, datetime.now(), amount))
 
     def withdraw(self, amount: int) -> None:
         """Get money from the account in cash
@@ -56,9 +54,7 @@ class BankAccount:
         if not self._sufficient_balance(amount):
             raise InsufficientBalanceError
         self._balance -= amount
-        self._transaction_history.append(
-            (TransactionType.WITHDRAWAL, datetime.now(), amount)
-        )
+        self._transaction_history.append((TransactionType.WITHDRAWAL, datetime.now(), amount))
 
     def transfer(self, other: BankAccount, amount: int) -> None:
         """Transfer money from this account to another one.

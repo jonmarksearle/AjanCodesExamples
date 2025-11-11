@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 """Initial tables
 
 Revision ID: 57065631a799

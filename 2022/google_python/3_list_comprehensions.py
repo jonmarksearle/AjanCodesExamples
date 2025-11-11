@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 ListResult = list[tuple[int, int]]
 
 
@@ -15,14 +17,7 @@ def better() -> ListResult:
 
 
 def what_the():
-    return (
-        (x, y, z)
-        for x in range(5)
-        for y in range(5)
-        if x != y
-        for z in range(5)
-        if y != z
-    )
+    return ((x, y, z) for x in range(5) for y in range(5) if x != y for z in range(5) if y != z)
 
 
 def main():

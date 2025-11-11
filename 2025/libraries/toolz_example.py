@@ -1,3 +1,4 @@
+from __future__ import annotations
 from toolz import compose
 
 strip_upper = compose(str.strip, str.upper)

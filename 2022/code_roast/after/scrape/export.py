@@ -1,3 +1,4 @@
+from __future__ import annotations
 import random
 from datetime import datetime
 from typing import Optional
@@ -16,6 +17,4 @@ def export_data(dataframe: Optional[pd.DataFrame], export_dir: str):
         export_name = f"{date}_DIMScrape_Refactor_{print_id}.csv"
         dataframe.to_csv(export_name)
         print(dataframe.head())
-        log_msg(
-            f"\n[sciscraper]: A spreadsheet was exported as {export_name} in {export_dir}.\n"
-        )
+        log_msg(f"\n[sciscraper]: A spreadsheet was exported as {export_name} in {export_dir}.\n")

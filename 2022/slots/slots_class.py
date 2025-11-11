@@ -1,3 +1,4 @@
+from __future__ import annotations
 import timeit
 from functools import partial
 

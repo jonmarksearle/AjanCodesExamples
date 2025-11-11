@@ -1,3 +1,4 @@
+from __future__ import annotations
 import pytest
 
 from main import levenshtein_distance

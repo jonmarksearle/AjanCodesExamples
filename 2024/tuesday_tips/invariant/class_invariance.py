@@ -1,3 +1,4 @@
+from __future__ import annotations
 from dataclasses import dataclass
 
 
@@ -50,7 +51,9 @@ class Chessboard:
                         continue
 
                     if piece.name.lower() == "bishop" and piece.color == color:
-                        return False  # Found another bishop of the same color on the same color square
+                        return (
+                            False  # Found another bishop of the same color on the same color square
+                        )
         return True
 
     def __str__(self) -> str:

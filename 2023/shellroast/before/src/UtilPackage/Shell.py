@@ -1,3 +1,4 @@
+from __future__ import annotations
 from colorama import Fore as f
 from dataclasses import dataclass
 
@@ -23,9 +24,7 @@ class Shell:
     def shellInput(self, Tool: str = None) -> Command | bool:
         """Gets User input then returns a parsed command."""
         if Tool:
-            re_val = self.parseCmd(
-                input(f"  {f.YELLOW}[*][{Tool}] {f.CYAN}-> {f.WHITE}")
-            )
+            re_val = self.parseCmd(input(f"  {f.YELLOW}[*][{Tool}] {f.CYAN}-> {f.WHITE}"))
             if re_val:
                 return re_val
             else:

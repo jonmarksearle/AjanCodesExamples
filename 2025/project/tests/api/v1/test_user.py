@@ -1,3 +1,4 @@
+from __future__ import annotations
 from fastapi.testclient import TestClient
 
 from app.api.v1.user import get_user_service

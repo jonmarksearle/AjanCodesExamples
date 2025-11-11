@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 def main() -> None:
     print(1.1 + 2.2)
 

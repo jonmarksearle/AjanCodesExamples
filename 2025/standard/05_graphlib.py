@@ -1,3 +1,4 @@
+from __future__ import annotations
 from graphlib import TopologicalSorter
 
 ts = TopologicalSorter[str]()

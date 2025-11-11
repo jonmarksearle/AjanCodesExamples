@@ -1,3 +1,4 @@
+from __future__ import annotations
 from os.path import exists
 
 from .model import Model

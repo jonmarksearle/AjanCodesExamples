@@ -1,3 +1,4 @@
+from __future__ import annotations
 import datetime as dt
 from functools import partial, reduce
 from typing import Callable

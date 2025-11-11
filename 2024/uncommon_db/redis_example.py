@@ -1,3 +1,4 @@
+from __future__ import annotations
 import subprocess
 import threading
 import time
@@ -24,9 +25,7 @@ def _decode(value: bytes | str | None) -> str:
 
 # Start Redis server locally (this will run as a subprocess)
 def start_redis_server() -> RedisProcess:
-    process = subprocess.Popen(
-        ["redis-server"], stdout=subprocess.PIPE, stderr=subprocess.PIPE
-    )
+    process = subprocess.Popen(["redis-server"], stdout=subprocess.PIPE, stderr=subprocess.PIPE)
     time.sleep(0.5)  # Give Redis server a second to start up
     return process
 

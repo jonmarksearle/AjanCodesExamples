@@ -1,3 +1,4 @@
+from __future__ import annotations
 from typing import Protocol
 
 from entity import Entity
@@ -40,9 +41,7 @@ class UI(Protocol):
     def display_tie(self) -> None:
         raise NotImplementedError()
 
-    def display_round_winner(
-        self, winner_name: str, winner_entity: Entity, message: str
-    ) -> None:
+    def display_round_winner(self, winner_name: str, winner_entity: Entity, message: str) -> None:
         raise NotImplementedError()
 
     def display_scores(self, scores: dict[str, int]) -> None:

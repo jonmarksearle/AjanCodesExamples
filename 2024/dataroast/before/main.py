@@ -1,3 +1,4 @@
+from __future__ import annotations
 from src.model.dictionary import DataDictionary
 from src.view.shell_view import Shell
 from src.controller.shell_controller import ShellController

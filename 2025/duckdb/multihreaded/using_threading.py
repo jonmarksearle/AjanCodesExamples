@@ -1,3 +1,4 @@
+from __future__ import annotations
 import duckdb
 import threading
 
@@ -44,9 +45,7 @@ def main() -> None:
     threads: list[threading.Thread] = []
     for i, threshold in enumerate(salary_thresholds):
         thread_name = f"Thread-{i + 1}"
-        thread = threading.Thread(
-            target=query_database, args=(db_path, thread_name, threshold)
-        )
+        thread = threading.Thread(target=query_database, args=(db_path, thread_name, threshold))
         threads.append(thread)
         thread.start()
 

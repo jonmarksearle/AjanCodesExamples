@@ -1,3 +1,4 @@
+from __future__ import annotations
 from filters.base import FilterBase
 from PIL import Image
 

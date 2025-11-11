@@ -1,3 +1,4 @@
+from __future__ import annotations
 import json
 from dataclasses import dataclass
 from datetime import datetime
@@ -24,9 +25,7 @@ class CsvSalesReader:
 
 
 class DateRangeFilter:
-    def apply(
-        self, df: pd.DataFrame, start: datetime | None, end: datetime | None
-    ) -> pd.DataFrame:
+    def apply(self, df: pd.DataFrame, start: datetime | None, end: datetime | None) -> pd.DataFrame:
         if start:
             df = df[df["date"] >= pd.Timestamp(start)]
         if end:
@@ -63,9 +62,7 @@ class TotalSalesMetric:
 
 
 class SalesReportGenerator:
-    def __init__(
-        self, reader: SalesReader, filterer: DateRangeFilter, metrics: list[Metric]
-    ):
+    def __init__(self, reader: SalesReader, filterer: DateRangeFilter, metrics: list[Metric]):
         self.reader = reader
         self.filterer = filterer
         self.metrics = metrics
@@ -81,9 +78,7 @@ class SalesReportGenerator:
         result["report_start"] = (
             config.start_date.strftime("%Y-%m-%d") if config.start_date else "N/A"
         )
-        result["report_end"] = (
-            config.end_date.strftime("%Y-%m-%d") if config.end_date else "N/A"
-        )
+        result["report_end"] = config.end_date.strftime("%Y-%m-%d") if config.end_date else "N/A"
         return result
 
 

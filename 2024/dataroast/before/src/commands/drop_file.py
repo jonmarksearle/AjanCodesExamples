@@ -1,3 +1,4 @@
+from __future__ import annotations
 from src.controller.events import raise_event
 from src.commands.validations import value_exists_in_dataframes
 from src.commands.command_base import CommandArgs, Command

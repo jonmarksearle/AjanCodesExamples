@@ -1,3 +1,4 @@
+from __future__ import annotations
 import stripe
 from dotenv import load_dotenv
 from invoices import (

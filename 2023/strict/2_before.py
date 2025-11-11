@@ -1,3 +1,4 @@
+from __future__ import annotations
 from base64 import b64encode
 from dataclasses import dataclass
 
@@ -11,9 +12,7 @@ class URI:
     fragment: str
 
     def __str__(self) -> str:
-        return (
-            f"{self.scheme}://{self.authority}{self.path}?{self.query}#{self.fragment}"
-        )
+        return f"{self.scheme}://{self.authority}{self.path}?{self.query}#{self.fragment}"
 
 
 def to_uri(s: str | int | bytes) -> URI | bool:

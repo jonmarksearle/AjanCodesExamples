@@ -1,3 +1,4 @@
+from __future__ import annotations
 import os
 from typing import Callable
 
@@ -12,9 +13,7 @@ from src.tracing.logger import logger
 
 def calculate_duration_ms(file_size_mb: int, bitrate_kbps: int) -> float:
     file_size_bits = file_size_mb * 8 * 1024 * 1024  # Convert MB to bits
-    duration_ms = (
-        file_size_bits / bitrate_kbps
-    ) * 1000  # Calculate duration in milliseconds
+    duration_ms = (file_size_bits / bitrate_kbps) * 1000  # Calculate duration in milliseconds
     return duration_ms
 
 
@@ -167,8 +166,6 @@ def remove_files(file_paths: list[str]):
             os.remove(path)
             logger.info(f"File {path} has been successfully removed.")
         except PermissionError as e:
-            raise click.ClickException(
-                f"Permission denied while trying to remove {path}: {e}"
-            )
+            raise click.ClickException(f"Permission denied while trying to remove {path}: {e}")
         except Exception as e:
             raise click.ClickException(f"Error removing file {path}: {e}")

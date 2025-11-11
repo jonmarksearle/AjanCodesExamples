@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 """
 Basic example showing how to create objects from data using a dynamic factory with
 register/unregister methods.

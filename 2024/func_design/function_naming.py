@@ -1,3 +1,4 @@
+from __future__ import annotations
 # Function naming convention
 # 1. Use lowercase letters
 # 2. Separate words with underscores

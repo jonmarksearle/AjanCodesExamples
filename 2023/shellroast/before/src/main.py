@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 """
 
 Author: Hossin azmoud (Moody0101)
@@ -7,7 +9,7 @@ Language: Python3.10
 
 """
 
-from time import sleep, time
+from time import sleep
 from colorama import Fore as f
 from UtilPackage import (
     Shell,

@@ -1,3 +1,4 @@
+from __future__ import annotations
 import unittest
 
 from scrape.pdf import compute_filtered_tokens

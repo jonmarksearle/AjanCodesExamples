@@ -1,3 +1,4 @@
+from __future__ import annotations
 from .translation import (
     translate_srt_parts as translate_srt_parts,
     translate_srt_part as translate_srt_part,

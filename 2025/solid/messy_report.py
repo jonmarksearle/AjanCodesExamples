@@ -1,3 +1,4 @@
+from __future__ import annotations
 import json
 from datetime import datetime
 
@@ -20,9 +21,7 @@ class MessySalesReport:
             df = df[df["date"] <= pd.Timestamp(end_date)]
 
         num_customers = df["name"].nunique()
-        avg_order = (
-            df[df["price"] > 0]["price"].mean() if not df[df["price"] > 0].empty else 0
-        )
+        avg_order = df[df["price"] > 0]["price"].mean() if not df[df["price"] > 0].empty else 0
         returns = df[df["price"] < 0]
         return_pct = (len(returns) / len(df)) * 100 if len(df) > 0 else 0
         total_sales = df["price"].sum()

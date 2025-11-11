@@ -1,3 +1,4 @@
+from __future__ import annotations
 from typing import Sequence
 from fastapi import APIRouter, Depends
 from loguru import logger
@@ -13,9 +14,7 @@ router = APIRouter()
 
 
 @router.get("/weather/{weather_id}", response_model=Weather)
-async def get_weather(
-    weather_id: int, db: AsyncSession = Depends(get_db_session)
-) -> Weather:
+async def get_weather(weather_id: int, db: AsyncSession = Depends(get_db_session)) -> Weather:
     logger.info(f"Fetching weather with id: {weather_id}")
     weather = await weathers.get_weather(db, weather_id)
     logger.info(f"Fetched weather: {weather}")
@@ -53,9 +52,7 @@ async def update_weather(
 
 
 @router.delete("/weather/{weather_id}", response_model=Weather)
-async def delete_weather(
-    weather_id: int, db: AsyncSession = Depends(get_db_session)
-) -> Weather:
+async def delete_weather(weather_id: int, db: AsyncSession = Depends(get_db_session)) -> Weather:
     logger.info(f"Deleting weather with id: {weather_id}")
     weather = await weathers.delete_weather(db, weather_id)
     logger.info(f"Deleted weather: {weather}")

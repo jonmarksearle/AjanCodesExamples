@@ -1,6 +1,6 @@
-from typing import Callable
+from __future__ import annotations
 
-from hypothesis import given, settings
+from hypothesis import given
 from hypothesis.strategies import integers
 
 from ..office import Employee, fire_random_employee, generate_random_team

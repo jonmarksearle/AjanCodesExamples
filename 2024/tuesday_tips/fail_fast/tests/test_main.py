@@ -1,3 +1,4 @@
+from __future__ import annotations
 from fastapi.testclient import TestClient
 from employee_portal.main import app
 

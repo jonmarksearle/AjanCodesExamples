@@ -1,3 +1,4 @@
+from __future__ import annotations
 import random
 from scoreboard import Scoreboard
 from rules import Rules
@@ -29,9 +30,7 @@ class Game:
 
     def display_entity_to_select(self) -> None:
         """Displays the user choices"""
-        choices_text = ", ".join(
-            f"({entity.value} for {entity.name})" for entity in self.entities
-        )
+        choices_text = ", ".join(f"({entity.value} for {entity.name})" for entity in self.entities)
         print(f"Select {choices_text}:", end="\t")
 
     def get_user_input(self) -> Entity:
@@ -74,11 +73,9 @@ class Game:
 
     def display_tie(self) -> None:
         """Display tie message"""
-        print(f"It's a tie..")
+        print("It's a tie..")
 
-    def display_round_winner(
-        self, winner_name: str, winner_entity: Entity, message: str
-    ) -> None:
+    def display_round_winner(self, winner_name: str, winner_entity: Entity, message: str) -> None:
         """Display the winner of the round
 
         Args:

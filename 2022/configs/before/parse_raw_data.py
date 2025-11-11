@@ -1,3 +1,4 @@
+from __future__ import annotations
 import os
 import shutil
 import pathlib
@@ -48,16 +49,12 @@ def reset_tree(root: pathlib.Path) -> None:
     shutil.rmtree(root, ignore_errors=True)
 
 
-def save_dataset_to_png(
-    root: pathlib.Path, array: Iterable[Tuple[np.ndarray, np.ndarray]]
-) -> None:
+def save_dataset_to_png(root: pathlib.Path, array: Iterable[Tuple[np.ndarray, np.ndarray]]) -> None:
     for i, xy in enumerate(tqdm(tuple(array), ncols=80)):
         save_xy_to_png(root, xy, str(i))
 
 
-def save_xy_to_png(
-    root: pathlib.Path, xy: Tuple[np.ndarray, np.ndarray], name: str
-) -> None:
+def save_xy_to_png(root: pathlib.Path, xy: Tuple[np.ndarray, np.ndarray], name: str) -> None:
     x, y = xy
     Image.fromarray(x).save(root / str(int(y)) / f"{name}.jpg")
 

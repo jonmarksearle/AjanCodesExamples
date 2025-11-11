@@ -1,3 +1,4 @@
+from __future__ import annotations
 from flask import Request
 from io import StringIO
 from contextlib import redirect_stdout, redirect_stderr

@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 class StringProcessor:
     @staticmethod
     def reverse_and_uppercase(s: str) -> str:

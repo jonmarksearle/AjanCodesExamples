@@ -1,3 +1,4 @@
+from __future__ import annotations
 from sqlalchemy.orm import mapped_column, Mapped, relationship
 
 from app.models.weather import Weather
@@ -12,6 +13,4 @@ class City(Base):
     name: Mapped[int] = mapped_column(index=True)
     country: Mapped[str] = mapped_column(index=True)
     population: Mapped[str] = mapped_column(nullable=True)
-    weather_records: Mapped[list[Weather]] = relationship(
-        "Weather", back_populates="city"
-    )
+    weather_records: Mapped[list[Weather]] = relationship("Weather", back_populates="city")

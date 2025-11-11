@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 API_URL = "https://api.company.com"
 API_VERSION_ID = "v2"
 TOKEN = "a3f5c7e8d9b1c2e3f4a5b62e3f4a5b6c7d8e9f0a1"

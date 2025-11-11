@@ -1,3 +1,4 @@
+from __future__ import annotations
 from hypothesis import given
 from hypothesis.strategies import text
 from hypothesis_testing.example import from_ascii_codes, to_ascii_codes

@@ -1,3 +1,4 @@
+from __future__ import annotations
 import unittest
 from game_of_life import (
     BirthRule,
@@ -21,9 +22,7 @@ class TestBirthRule(unittest.TestCase):
         )
 
     def test_birth_rule_with_alive_cell(self):
-        self.assertIsNone(
-            BirthRule.apply(1, 3), "Alive cell should not be affected by BirthRule."
-        )
+        self.assertIsNone(BirthRule.apply(1, 3), "Alive cell should not be affected by BirthRule.")
 
     def test_birth_rule_with_dead_cell_and_four_live_neighbors(self):
         self.assertIsNone(
@@ -142,9 +141,7 @@ class TestGrid(unittest.TestCase):
 
     def test_is_alive_with_alive_cell(self):
         self.grid.grid[1][1] = 1
-        self.assertEqual(
-            self.grid.is_alive(1, 1), 1, "Cell should be alive after being set."
-        )
+        self.assertEqual(self.grid.is_alive(1, 1), 1, "Cell should be alive after being set.")
 
     def test_is_alive_with_out_of_bounds_cell(self):
         self.assertEqual(

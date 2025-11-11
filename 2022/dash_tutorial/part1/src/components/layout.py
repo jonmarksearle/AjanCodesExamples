@@ -1,3 +1,4 @@
+from __future__ import annotations
 from dash import Dash, html
 
 from . import bar_chart, nation_dropdown

@@ -1,3 +1,4 @@
+from __future__ import annotations
 import logging
 import tkinter as tk
 
@@ -28,9 +29,7 @@ class SmartApp(tk.Tk):
         self.create_ui()
 
     def create_ui(self) -> None:
-        self.toggle_button = tk.Button(
-            self, text=OFF_TEXT, width=10, command=self.toggle
-        )
+        self.toggle_button = tk.Button(self, text=OFF_TEXT, width=10, command=self.toggle)
         self.get_status_button = tk.Button(
             self, text=STATUS_UPDATE_TEXT, width=10, command=self.display_status
         )
@@ -46,15 +45,11 @@ class SmartApp(tk.Tk):
         self.toggle_button.config(text=ON_TEXT if self.speaker_on else OFF_TEXT)
 
         # create a connection to the smart speaker
-        speaker_ip, speaker_port = self.service.get_device(
-            self.speaker_id
-        ).connection_info()
+        speaker_ip, speaker_port = self.service.get_device(self.speaker_id).connection_info()
         speaker_connection = Connection(speaker_ip, speaker_port)
 
         # construct a message
-        message = Msg(
-            "SERVER", self.speaker_id, "switch_on" if self.speaker_on else "switch_off"
-        )
+        message = Msg("SERVER", self.speaker_id, "switch_on" if self.speaker_on else "switch_off")
 
         # send the message
         speaker_connection.connect()
@@ -64,7 +59,7 @@ class SmartApp(tk.Tk):
         logging.info(f"Speaker {self.speaker_id} status: {self.speaker_on}")
 
     def display_status(self) -> None:
-        logging.info(f"Display status for IOT devices.")
+        logging.info("Display status for IOT devices.")
         status = ""
         for device_id, device in self.service.devices().items():
             status += f"{device_id}: {device.status_update()}"

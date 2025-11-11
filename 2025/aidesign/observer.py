@@ -1,3 +1,4 @@
+from __future__ import annotations
 import asyncio
 import time
 from dataclasses import dataclass
@@ -14,6 +15,7 @@ load_dotenv()
 # Dependencies and Output Schema
 # ----------------------------------
 
+
 @dataclass
 class TravelDeps:
     user_name: str
@@ -29,6 +31,7 @@ class TravelResponse(BaseModel):
 # Observer Interface
 # ----------------------------------
 
+
 class AgentCallObserver(Protocol):
     def notify(
         self,
@@ -37,8 +40,7 @@ class AgentCallObserver(Protocol):
         deps: TravelDeps,
         output: BaseModel,
         duration: float,
-    ) -> None:
-        ...
+    ) -> None: ...
 
 
 class ConsoleLogger(AgentCallObserver):
@@ -61,6 +63,7 @@ class ConsoleLogger(AgentCallObserver):
 # ----------------------------------
 # Wrapper to run agent with observers
 # ----------------------------------
+
 
 async def run_with_observers(
     *,
@@ -102,6 +105,7 @@ travel_agent = Agent(
 # ----------------------------------
 # Main Program
 # ----------------------------------
+
 
 async def main():
     deps = TravelDeps(user_name="Nina", origin_city="Copenhagen")

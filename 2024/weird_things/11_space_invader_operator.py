@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 def main() -> None:
     a = 420
     a -= -1

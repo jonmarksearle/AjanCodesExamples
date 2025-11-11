@@ -1,3 +1,4 @@
+from __future__ import annotations
 import logging
 from math import sqrt
 from time import perf_counter

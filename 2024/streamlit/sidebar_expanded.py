@@ -1,3 +1,4 @@
+from __future__ import annotations
 from typing import cast
 
 import streamlit as st
@@ -14,12 +15,8 @@ def configure_page() -> None:
 
 def configure_overview() -> None:
     st.markdown("## Overview")
-    st.markdown(
-        "This app generates a maze and visualizes the pathfinding algorithms solving it."
-    )
-    st.markdown(
-        "The aim is to compare the performance of different algorithms and heuristics."
-    )
+    st.markdown("This app generates a maze and visualizes the pathfinding algorithms solving it.")
+    st.markdown("The aim is to compare the performance of different algorithms and heuristics.")
 
 
 def configure_available_algo_heuristics() -> None:
@@ -42,9 +39,7 @@ def configure_sidebar() -> MazeConfig:
     width = st.sidebar.slider("Width", 5, 101, 11)
     height = st.sidebar.slider("Height", 5, 101, 11)
     num_rooms = st.sidebar.slider("Number of rooms", 0, 5, 0)
-    room_size_range = st.sidebar.slider(
-        "Room size range", 1, min(width, height) // 4, (3, 6)
-    )
+    room_size_range = st.sidebar.slider("Room size range", 1, min(width, height) // 4, (3, 6))
 
     algorithms_multiselect = st.sidebar.multiselect(
         "Select algorithms",
@@ -64,9 +59,7 @@ def configure_sidebar() -> MazeConfig:
         for heuristic in heuristics_multiselect
     )
 
-    return MazeConfig(
-        seed, width, height, num_rooms, room_size_range, solving_strategies
-    )
+    return MazeConfig(seed, width, height, num_rooms, room_size_range, solving_strategies)
 
 
 def create_plot(maze_config: MazeConfig) -> Figure:

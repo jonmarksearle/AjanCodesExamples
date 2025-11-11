@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 VAT = 0.18
 
 

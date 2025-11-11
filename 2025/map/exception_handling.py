@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 def parse_numbers(user_inputs: list[str]) -> list[int]:
     valid_numbers: list[int] = []
     for value in user_inputs:

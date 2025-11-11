@@ -1,3 +1,4 @@
+from __future__ import annotations
 import pandas as pd
 from commands.validations import validate_alias_exists, validate_cols_exist
 from events import raise_event

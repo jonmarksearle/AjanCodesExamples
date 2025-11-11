@@ -1,3 +1,4 @@
+from __future__ import annotations
 import json
 
 
@@ -10,9 +11,7 @@ def setup_logging(path: str):
 
 
 def train_model(epochs: int, learning_rate: float, batch_size: int):
-    print(
-        f"Training model for {epochs} epochs, LR {learning_rate}, batch size {batch_size}..."
-    )
+    print(f"Training model for {epochs} epochs, LR {learning_rate}, batch size {batch_size}...")
 
 
 def main():

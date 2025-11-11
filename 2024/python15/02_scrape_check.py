@@ -1,3 +1,4 @@
+from __future__ import annotations
 import urllib.robotparser
 
 
@@ -20,9 +21,7 @@ def main() -> None:
     if can_scrape(website_url, user_agent):
         print(f"Scraping is allowed on {website_url} for user agent '{user_agent}'.")
     else:
-        print(
-            f"Scraping is not allowed on {website_url} for user agent '{user_agent}'."
-        )
+        print(f"Scraping is not allowed on {website_url} for user agent '{user_agent}'.")
 
 
 if __name__ == "__main__":

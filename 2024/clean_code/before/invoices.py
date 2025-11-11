@@ -1,3 +1,4 @@
+from __future__ import annotations
 from datetime import datetime
 from enum import StrEnum
 from typing import Any
@@ -66,9 +67,7 @@ def create_mb_invoice(data: InvoiceData):
     return post_moneybird_request("sales_invoices", {"sales_invoice": invoice_data})
 
 
-def send_mb_invoice(
-    invoice_id: int, delivery_method: InvoiceDelivery = InvoiceDelivery.EMAIL
-):
+def send_mb_invoice(invoice_id: int, delivery_method: InvoiceDelivery = InvoiceDelivery.EMAIL):
     return post_moneybird_request(
         f"sales_invoices/{invoice_id}/send_invoice",
         {"sales_invoice_sending": {"delivery_method": delivery_method.value}},
@@ -76,9 +75,7 @@ def send_mb_invoice(
     )
 
 
-def create_financial_statement(
-    date: str, amount: float, account_id: int, reference: str
-):
+def create_financial_statement(date: str, amount: float, account_id: int, reference: str):
     return post_moneybird_request(
         "financial_statements",
         {
@@ -107,9 +104,7 @@ def create_and_send_invoice(
     # construct the invoice data
     invoice_data = construct_invoice_data_from_stripe(payment_intent)
     if not invoice_data:
-        print(
-            f"Could not construct invoice data for payment intent {payment_intent['id']}."
-        )
+        print(f"Could not construct invoice data for payment intent {payment_intent['id']}.")
         return
 
     # create an invoice in Moneybird

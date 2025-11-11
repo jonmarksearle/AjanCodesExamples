@@ -1,3 +1,4 @@
+from __future__ import annotations
 from typing import Protocol
 
 from pay.card import CreditCard
@@ -9,9 +10,7 @@ class PaymentProcessor(Protocol):
         """Charge the card."""
 
 
-def pay_order(
-    order: Order, payment_processor: PaymentProcessor, card: CreditCard
-) -> None:
+def pay_order(order: Order, payment_processor: PaymentProcessor, card: CreditCard) -> None:
     if order.total == 0:
         raise ValueError("Can't pay an order with total 0.")
     payment_processor.charge(card, amount=order.total)

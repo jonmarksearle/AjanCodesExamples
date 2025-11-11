@@ -1,3 +1,4 @@
+from __future__ import annotations
 from pydub import AudioSegment
 
 from src.tracing.logger import logger

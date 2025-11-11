@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 def read_and_sum_integers(file_path):
     try:
         with open(file_path, "r") as file:
@@ -7,9 +10,7 @@ def read_and_sum_integers(file_path):
                     num = int(line.strip())
                     sum += num
                 except ValueError as e:
-                    raise ValueError(
-                        f"Invalid content in file: '{line.strip()}'"
-                    ) from e
+                    raise ValueError(f"Invalid content in file: '{line.strip()}'") from e
             return sum
     except FileNotFoundError as e:
         raise FileNotFoundError(f"File not found: {file_path}") from e

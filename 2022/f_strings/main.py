@@ -1,3 +1,4 @@
+from __future__ import annotations
 import datetime
 from dataclasses import dataclass
 
@@ -85,15 +86,13 @@ def main():
     print(f"{today:%D}")  # only date
     print(f"{today:%Y}")  # only year
     print(f"Today is a {today:%A}")  # full weekday name
-    print(
-        f"The date is {today:%A, %B %D, %Y}"
-    )  # full weekday name, full month name, day, year
+    print(f"The date is {today:%A, %B %D, %Y}")  # full weekday name, full month name, day, year
     print(f"Locale appropriate date: {today:%x}")  # locale appropriate date
     print(f"Locale appropriate time: {today:%X}")  # locale appropriate time
 
     # printing braces
-    print(f"{{'Single Braces'}}")
-    print(f"{{{{'This will print Double Braces'}}}}")
+    print("{'Single Braces'}")
+    print("{{'This will print Double Braces'}}")
 
     # printing dictionary items (combining double and single quotes)
     details = {"name": "saral", "age": 30}

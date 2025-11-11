@@ -1,3 +1,4 @@
+from __future__ import annotations
 import pandas as pd
 import plotly.express as px
 from dash import Dash, dcc, html
@@ -16,9 +17,7 @@ def render(app: Dash, data: pd.DataFrame) -> html.Div:
             Input(ids.CATEGORY_DROPDOWN, "value"),
         ],
     )
-    def update_bar_chart(
-        years: list[str], months: list[str], categories: list[str]
-    ) -> html.Div:
+    def update_bar_chart(years: list[str], months: list[str], categories: list[str]) -> html.Div:
         filtered_data = data.query(
             "year in @years and month in @months and category in @categories"
         )

@@ -1,3 +1,4 @@
+from __future__ import annotations
 import unittest
 import string
 from ..src.idgenerator import (
@@ -39,9 +40,7 @@ class GeneratorTest(unittest.TestCase):
 
     def test_generate_pin_number(self) -> None:
         self.assertTrue(len(generate_pin_number(length=4)) == 4)
-        self.assertTrue(
-            all(digits in string.digits for digits in generate_pin_number(length=4))
-        )
+        self.assertTrue(all(digits in string.digits for digits in generate_pin_number(length=4)))
 
     def test_generate_object_id(self) -> None:
         objid = generate_object_id()

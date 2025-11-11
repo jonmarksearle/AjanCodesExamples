@@ -1,3 +1,4 @@
+from __future__ import annotations
 from functools import partial
 
 from filters.grayscale import apply_grayscale

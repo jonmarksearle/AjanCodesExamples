@@ -1,3 +1,4 @@
+from __future__ import annotations
 from expressions import EMAIL_REGEX_1
 from validator import validate_email
 

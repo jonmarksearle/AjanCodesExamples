@@ -1,3 +1,4 @@
+from __future__ import annotations
 import asyncio
 from random import randint
 from typing import AsyncIterable

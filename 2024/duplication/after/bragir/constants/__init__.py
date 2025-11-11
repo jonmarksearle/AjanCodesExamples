@@ -1,3 +1,4 @@
+from __future__ import annotations
 # Constants for file operations
 
 # List of files to be ignored during processing

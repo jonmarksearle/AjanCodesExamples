@@ -1,3 +1,4 @@
+from __future__ import annotations
 from pos.customer import Customer
 from pos.line_item import LineItem
 from pos.order import Order

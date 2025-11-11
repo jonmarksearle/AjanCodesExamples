@@ -1,3 +1,4 @@
+from __future__ import annotations
 import asyncio
 from typing import Any
 
@@ -10,9 +11,7 @@ from src.timer import timing_decorator
 from src.tracing.logger import logger
 
 
-def split_by_breakpoints(
-    collection: list[Any], breakpoints: list[int]
-) -> list[list[Any]]:
+def split_by_breakpoints(collection: list[Any], breakpoints: list[int]) -> list[list[Any]]:
     if len(collection) == 0 or len(collection) == 1:
         return collection
 
@@ -109,9 +108,7 @@ async def translate_srt_part(
 
 
 @timing_decorator
-def translate_srt_parts(
-    translator: OpenAI, parts: list[SRTPart], language: str
-) -> list[SRTPart]:
+def translate_srt_parts(translator: OpenAI, parts: list[SRTPart], language: str) -> list[SRTPart]:
     for i, part in enumerate(parts):
         part.translation = translate(translator, part, language)
         logger.info(f"Translated {i + 1}/{len(parts)}")

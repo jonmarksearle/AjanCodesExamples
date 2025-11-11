@@ -1,3 +1,4 @@
+from __future__ import annotations
 import hydra
 import torch
 from hydra.core.config_store import ConfigStore

@@ -1,3 +1,4 @@
+from __future__ import annotations
 import math
 
 
@@ -21,17 +22,13 @@ def calculate_square_area(side_length: float) -> float:
 
 def calculate_cuboid_volume(length: float, width: float, height: float) -> float:
     if length <= 0 or width <= 0 or height <= 0:
-        raise ValueError(
-            "Invalid dimensions: length, width, and height must be greater than 0."
-        )
+        raise ValueError("Invalid dimensions: length, width, and height must be greater than 0.")
     return length * width * height
 
 
 def calculate_cylinder_volume(radius: float, height: float) -> float:
     if radius <= 0 or height <= 0:
-        raise ValueError(
-            "Invalid dimensions: radius and height must be greater than 0."
-        )
+        raise ValueError("Invalid dimensions: radius and height must be greater than 0.")
     return math.pi * radius * radius * height
 
 

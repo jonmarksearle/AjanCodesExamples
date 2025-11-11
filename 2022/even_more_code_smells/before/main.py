@@ -1,3 +1,4 @@
+from __future__ import annotations
 from pos.order import Order
 from pos.system import POSSystem
 
@@ -8,9 +9,7 @@ def main() -> None:
     system.setup_payment_processor("https://api.stripe.com/v2")
 
     # create the order
-    order = Order(
-        12345, "Arjan", "Sesame street 104", "1234", "Amsterdam", "hi@arjancodes.com"
-    )
+    order = Order(12345, "Arjan", "Sesame street 104", "1234", "Amsterdam", "hi@arjancodes.com")
     order.create_line_item("Keyboard", 1, 5000)
     order.create_line_item("SSD", 1, 15000)
     order.create_line_item("USB cable", 2, 500)

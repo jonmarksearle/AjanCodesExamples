@@ -1,3 +1,4 @@
+from __future__ import annotations
 import os
 
 from src.constants.files import BLACKLISTED_FILES

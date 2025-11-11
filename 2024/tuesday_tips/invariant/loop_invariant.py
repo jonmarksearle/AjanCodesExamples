@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 def find_max(list_of_integers: list[int]) -> int:
     max_element = list_of_integers[0]  # Assume the first element is the max initially
     for i in range(1, len(list_of_integers)):

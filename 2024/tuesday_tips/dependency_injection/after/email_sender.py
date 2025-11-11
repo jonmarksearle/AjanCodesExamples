@@ -1,3 +1,4 @@
+from __future__ import annotations
 from email_service import EmailService
 from services import MailChimp
 

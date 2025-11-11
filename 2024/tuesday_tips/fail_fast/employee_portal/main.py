@@ -1,3 +1,4 @@
+from __future__ import annotations
 from fastapi import Depends, FastAPI, HTTPException
 from decimal import Decimal
 from typing import Any
@@ -38,9 +39,7 @@ def read_employees(connector: SQLiteConnector = Depends(setup_db_connection)):
 
 
 @app.get("/employees/{employee_id}", response_model=tuple[Any, ...])
-def read_employee(
-    employee_id: int, connector: SQLiteConnector = Depends(setup_db_connection)
-):
+def read_employee(employee_id: int, connector: SQLiteConnector = Depends(setup_db_connection)):
     employee = show(connector, employee_id)
     if not employee:
         raise HTTPException(status_code=404, detail="Employee not found")
@@ -64,9 +63,7 @@ def update_employee(
 
 
 @app.delete("/employees/{employee_id}", response_model=None)
-def delete_employee(
-    employee_id: int, connector: SQLiteConnector = Depends(setup_db_connection)
-):
+def delete_employee(employee_id: int, connector: SQLiteConnector = Depends(setup_db_connection)):
     existing_employee = show(connector, employee_id)
     if not existing_employee:
         raise HTTPException(status_code=404, detail="Employee not found")

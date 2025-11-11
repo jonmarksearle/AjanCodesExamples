@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 def levenshtein_distance(s1: str, s2: str) -> int:
     m, n = len(s1), len(s2)
 

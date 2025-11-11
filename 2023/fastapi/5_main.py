@@ -1,3 +1,4 @@
+from __future__ import annotations
 import requests
 
 # These requests will result in an error, since price and count are negative:

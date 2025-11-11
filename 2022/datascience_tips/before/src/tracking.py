@@ -1,3 +1,4 @@
+from __future__ import annotations
 from abc import ABC, abstractmethod
 from dataclasses import dataclass
 from numbers import Real
@@ -33,9 +34,7 @@ class ExperimentTracker(ABC):
         """Implements logging a confusion matrix at epoch-level."""
 
     @abstractmethod
-    def add_hparams(
-        self, hparams: dict[str, Union[str, Real]], metrics: dict[str, Real]
-    ):
+    def add_hparams(self, hparams: dict[str, Union[str, Real]], metrics: dict[str, Real]):
         """Implements logging hyperparameters."""
 
     def add_batch_metrics(self, values: dict[str, Real], step: int):
@@ -78,9 +77,7 @@ class TensorboardExperiment(ExperimentTracker):
         tag = f"{self.stage}/epoch/{name}"
         self._writer.add_scalar(tag, value, step)
 
-    def add_epoch_confusion_matrix(
-        self, y_true: list[np.array], y_pred: list[np.array], step: int
-    ):
+    def add_epoch_confusion_matrix(self, y_true: list[np.array], y_pred: list[np.array], step: int):
         y_true, y_pred = self.collapse_batches(y_true, y_pred)
         fig = self.create_confusion_matrix(y_true, y_pred, step)
         tag = f"{self.stage}/epoch/confusion_matrix"
@@ -92,18 +89,14 @@ class TensorboardExperiment(ExperimentTracker):
     ) -> Tuple[np.ndarray, np.ndarray]:
         return np.concatenate(y_true), np.concatenate(y_pred)
 
-    def create_confusion_matrix(
-        self, y_true: np.array, y_pred: np.array, step: int
-    ) -> plt.Figure:
+    def create_confusion_matrix(self, y_true: np.array, y_pred: np.array, step: int) -> plt.Figure:
         cm = ConfusionMatrixDisplay(confusion_matrix(y_true, y_pred)).plot(cmap="Blues")
         fig: plt.Figure = cm.figure_
         ax: plt.Axes = cm.ax_
         ax.set_title(f"{self.stage.title()} Epoch: {step}")
         return fig
 
-    def add_hparams(
-        self, hparams: dict[str, Union[str, Real]], metrics: dict[str, Real]
-    ):
+    def add_hparams(self, hparams: dict[str, Union[str, Real]], metrics: dict[str, Real]):
         _metrics = self._validate_hparam_metric_keys(metrics)
         self._writer.add_hparams(hparams, _metrics)
 

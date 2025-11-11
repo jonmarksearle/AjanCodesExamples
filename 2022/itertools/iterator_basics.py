@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 def main() -> None:
     countries = ("Germany", "France", "Italy", "Spain", "Portugal", "Greece")
     country_iterator = iter(countries)

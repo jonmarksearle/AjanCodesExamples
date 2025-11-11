@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 def risky_function(value: str) -> int:
     if value == "int":
         return int("not a number")  # raises ValueError
@@ -6,6 +9,7 @@ def risky_function(value: str) -> int:
     else:
         raise RuntimeError("Something else went wrong")
 
+
 def main() -> None:
     try:
         risky_function("key")
@@ -13,6 +17,7 @@ def main() -> None:
         print("Caught either ValueError or KeyError")
     except RuntimeError as e:
         print(f"Caught a runtime error: {e}")
+
 
 if __name__ == "__main__":
     main()

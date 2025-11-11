@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 class Config:
     _instance = None
 
@@ -10,7 +13,8 @@ class Config:
             print("Creating new instance")
             cls._instance = super().__new__(cls)
         return cls._instance
-    
+
+
 def main():
     s1 = Config()
     s2 = Config()
@@ -18,6 +22,7 @@ def main():
     print(s1 is s2)
     print(id(s1))
     print(id(s2))
+
 
 if __name__ == "__main__":
     main()

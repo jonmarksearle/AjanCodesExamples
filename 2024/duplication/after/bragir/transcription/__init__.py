@@ -1,3 +1,4 @@
+from __future__ import annotations
 from anyio import Path
 from openai import OpenAI
 from bragir.tracing.logger import logger

@@ -1,3 +1,4 @@
+from __future__ import annotations
 from rules import over_populate_rule
 
 

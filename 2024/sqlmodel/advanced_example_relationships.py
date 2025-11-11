@@ -1,3 +1,4 @@
+from __future__ import annotations
 from typing import Optional
 
 import uvicorn
@@ -8,12 +9,8 @@ from sqlmodel import Field, Relationship, Session, SQLModel, create_engine
 
 
 class HeroMissionLink(SQLModel, table=True):
-    hero_id: Optional[int] = Field(
-        default=None, foreign_key="hero.id", primary_key=True
-    )
-    mission_id: Optional[int] = Field(
-        default=None, foreign_key="mission.id", primary_key=True
-    )
+    hero_id: Optional[int] = Field(default=None, foreign_key="hero.id", primary_key=True)
+    mission_id: Optional[int] = Field(default=None, foreign_key="mission.id", primary_key=True)
 
 
 class Team(SQLModel, table=True):
@@ -31,27 +28,19 @@ class Hero(SQLModel, table=True):
     team_id: Optional[int] = Field(default=None, foreign_key="team.id")
 
     team: Optional[Team] = Relationship(back_populates="heroes")
-    missions: list["Mission"] = Relationship(
-        back_populates="heroes", link_model=HeroMissionLink
-    )
+    missions: list["Mission"] = Relationship(back_populates="heroes", link_model=HeroMissionLink)
 
 
 class Mission(SQLModel, table=True):
     id: Optional[int] = Field(default=None, primary_key=True)
     description: str
 
-    heroes: list[Hero] = Relationship(
-        back_populates="missions", link_model=HeroMissionLink
-    )
+    heroes: list[Hero] = Relationship(back_populates="missions", link_model=HeroMissionLink)
 
 
 class HeroMissionLink(SQLModel, table=True):
-    hero_id: Optional[int] = Field(
-        default=None, foreign_key="hero.id", primary_key=True
-    )
-    mission_id: Optional[int] = Field(
-        default=None, foreign_key="mission.id", primary_key=True
-    )
+    hero_id: Optional[int] = Field(default=None, foreign_key="hero.id", primary_key=True)
+    mission_id: Optional[int] = Field(default=None, foreign_key="mission.id", primary_key=True)
 
 
 # Setup FastAPI app
@@ -89,9 +78,7 @@ def create_hero(hero: Hero, session: Session = Depends(get_session)):
 
 # Assign Hero to Team
 @app.put("/heroes/{hero_id}/team/{team_id}", response_model=Hero)
-def assign_hero_to_team(
-    hero_id: int, team_id: int, session: Session = Depends(get_session)
-):
+def assign_hero_to_team(hero_id: int, team_id: int, session: Session = Depends(get_session)):
     hero = session.get(Hero, hero_id)
     team = session.get(Team, team_id)
     if not hero or not team:
@@ -113,9 +100,7 @@ def create_mission(mission: Mission, session: Session = Depends(get_session)):
 
 # Assign Hero to Mission (Many-to-Many)
 @app.put("/missions/{mission_id}/heroes/{hero_id}", response_model=Mission)
-def assign_hero_to_mission(
-    mission_id: int, hero_id: int, session: Session = Depends(get_session)
-):
+def assign_hero_to_mission(mission_id: int, hero_id: int, session: Session = Depends(get_session)):
     hero = session.get(Hero, hero_id)
     mission = session.get(Mission, mission_id)
     if not hero or not mission:

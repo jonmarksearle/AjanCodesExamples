@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 def read_file(filename: str) -> str:
     try:
         with open(filename, "r") as file:

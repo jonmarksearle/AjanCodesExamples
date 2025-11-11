@@ -1,3 +1,4 @@
+from __future__ import annotations
 import asyncio
 from dataclasses import dataclass
 from typing import Callable
@@ -100,9 +101,7 @@ async def main():
     deps = TravelDeps(user_name="Sam")
 
     print("=== Professional Agent ===")
-    await run_travel_strategy(
-        "I want a peaceful place by the sea.", deps, professional_agent
-    )
+    await run_travel_strategy("I want a peaceful place by the sea.", deps, professional_agent)
 
     print("\n=== Fun Agent ===")
     await run_travel_strategy("I want a peaceful place by the sea.", deps, fun_agent)

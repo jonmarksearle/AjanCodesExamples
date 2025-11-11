@@ -1,3 +1,4 @@
+from __future__ import annotations
 from enum import auto, IntFlag
 from typing import Any
 
@@ -24,9 +25,7 @@ class User(BaseModel):
         description="The email address of the user",
         frozen=True,
     )
-    password: SecretStr = Field(
-        examples=["Password123"], description="The password of the user"
-    )
+    password: SecretStr = Field(examples=["Password123"], description="The password of the user")
     role: Role = Field(default=None, description="The role of the user")
 
 

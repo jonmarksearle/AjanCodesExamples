@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 # Machine learning parameters
 EPOCH_COUNT = 40
 LR = 5e-5
@@ -15,9 +17,7 @@ def setup_logging(path: str):
 
 
 def train_model(epochs: int, learning_rate: float, batch_size: int):
-    print(
-        f"Training model for {epochs} epochs, LR {learning_rate}, batch size {batch_size}..."
-    )
+    print(f"Training model for {epochs} epochs, LR {learning_rate}, batch size {batch_size}...")
 
 
 def main():

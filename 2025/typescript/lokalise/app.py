@@ -1,3 +1,4 @@
+from __future__ import annotations
 import io
 import json
 import os
@@ -48,9 +49,7 @@ translator = LokaliseTranslator(LOKALISE_API_KEY, LOKALISE_PROJECT_ID, LANGUAGE)
 st.title(translator("dashboard_title"))
 
 DATE_COLUMN = "date/time"
-DATA_URL = (
-    "https://s3-us-west-2.amazonaws.com/streamlit-demo-data/uber-raw-data-sep14.csv.gz"
-)
+DATA_URL = "https://s3-us-west-2.amazonaws.com/streamlit-demo-data/uber-raw-data-sep14.csv.gz"
 
 
 @st.cache_data

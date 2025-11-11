@@ -1,3 +1,4 @@
+from __future__ import annotations
 from typing import Sequence
 from sqlalchemy import select
 from sqlalchemy.ext.asyncio import AsyncSession
@@ -9,9 +10,7 @@ from app.schemas import Weather, WeatherCreate, WeatherUpdate
 
 async def get_weather(db_session: AsyncSession, weather_id: int) -> Weather:
     weather = (
-        await db_session.scalars(
-            select(models.Weather).where(models.Weather.id == weather_id)
-        )
+        await db_session.scalars(select(models.Weather).where(models.Weather.id == weather_id))
     ).first()
     if not weather:
         raise EntityDoesNotExistError

@@ -1,3 +1,4 @@
+from __future__ import annotations
 import os
 from configparser import ConfigParser
 from enum import StrEnum, auto
@@ -135,9 +136,7 @@ def set_config_value(key: str, value: str, file_path: Path = CONFIG_FILE_PATH) -
 def get_config(file_path: Path = CONFIG_FILE_PATH) -> Config | None:
     config_parser = get_config_parser(file_path=file_path)
 
-    config_dict = {
-        section: dict(config_parser[section]) for section in config_parser.sections()
-    }
+    config_dict = {section: dict(config_parser[section]) for section in config_parser.sections()}
 
     if config_dict == {}:
         return None

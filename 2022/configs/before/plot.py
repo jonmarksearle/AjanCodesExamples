@@ -1,3 +1,4 @@
+from __future__ import annotations
 import pathlib
 from typing import Iterable, Tuple
 
@@ -47,9 +48,7 @@ def sample(
     return data, labels
 
 
-def plot(
-    data: Iterable[np.ndarray], labels: Iterable[np.ndarray], dataset: str
-) -> None:
+def plot(data: Iterable[np.ndarray], labels: Iterable[np.ndarray], dataset: str) -> None:
     fig: plt.Figure
     ax: plt.Axes
     fig, axes = plt.subplots(NUM_BLOCKS, NUM_BLOCKS)

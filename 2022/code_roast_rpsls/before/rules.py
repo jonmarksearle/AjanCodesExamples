@@ -1,3 +1,4 @@
+from __future__ import annotations
 from entity import Entity
 from typing import Tuple
 
@@ -63,11 +64,11 @@ class Rules:
             str: Reason for win
         """
         if (entity1, entity2) in self.rules:
-            return self.rules[(entity1, entity2)]["winner"], self.rules[
-                (entity1, entity2)
-            ]["message"]
+            return self.rules[(entity1, entity2)]["winner"], self.rules[(entity1, entity2)][
+                "message"
+            ]
         elif (entity2, entity1) in self.rules:
-            return self.rules[(entity2, entity1)]["winner"], self.rules[
-                (entity2, entity1)
-            ]["message"]
+            return self.rules[(entity2, entity1)]["winner"], self.rules[(entity2, entity1)][
+                "message"
+            ]
         raise KeyError("Invalid entities")

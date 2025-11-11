@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 def calculate_average(numbers: list[int | float]) -> float:
     """
     Calculates the average of a list of numbers.

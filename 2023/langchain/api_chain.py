@@ -23,9 +23,7 @@ def _require_api_key() -> str:
 def main() -> None:
     llm = ChatOpenAI(api_key=_require_api_key(), model=OPENAI_MODEL)
 
-    chain_new = APIChain.from_llm_and_api_docs(
-        llm, open_meteo_docs.OPEN_METEO_DOCS, verbose=False
-    )
+    chain_new = APIChain.from_llm_and_api_docs(llm, open_meteo_docs.OPEN_METEO_DOCS, verbose=False)
 
     result = chain_new.run(
         "What is the weather like right now in Amsterdam, The Netherlands in degrees Celcius?"

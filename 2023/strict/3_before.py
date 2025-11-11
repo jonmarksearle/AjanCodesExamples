@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 def count(words: list[str]) -> list[int]:
     result = []
     for word in words:

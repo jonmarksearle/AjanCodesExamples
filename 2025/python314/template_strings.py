@@ -1,9 +1,11 @@
+from __future__ import annotations
 from string.templatelib import Template
 from typing import Literal
 
 
 from html import escape
-from string.templatelib import Template, Interpolation
+from string.templatelib import Interpolation
+
 
 def convert(value: object, conversion: Literal["a", "r", "s"] | None) -> object:
     if conversion == "a":
@@ -13,6 +15,7 @@ def convert(value: object, conversion: Literal["a", "r", "s"] | None) -> object:
     elif conversion == "s":
         return str(value)
     return value
+
 
 def f(template: Template, sanitize: bool = False) -> str:
     parts: list[str] = []
@@ -28,8 +31,10 @@ def f(template: Template, sanitize: bool = False) -> str:
                 parts.append(value)
     return "".join(parts)
 
+
 def to_html(template: Template) -> str:
     return f(template, sanitize=True)
+
 
 def main() -> None:
     evil = "<script>alert('evil')</script>"
@@ -37,6 +42,7 @@ def main() -> None:
 
     print(f(template))
     print(to_html(template))
+
 
 if __name__ == "__main__":
     main()

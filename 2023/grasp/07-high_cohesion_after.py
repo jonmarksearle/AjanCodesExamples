@@ -1,3 +1,4 @@
+from __future__ import annotations
 import random
 import string
 from dataclasses import dataclass, field
@@ -51,9 +52,7 @@ class VehicleRegistry:
         self.add_vehicle_info(Brand.BMW_5, False, 45_000)
         self.add_vehicle_info(Brand.TESLA_MODEL_5, True, 75_000)
 
-    def add_vehicle_info(
-        self, brand: Brand, electric: bool, catalogue_price: int
-    ) -> None:
+    def add_vehicle_info(self, brand: Brand, electric: bool, catalogue_price: int) -> None:
         self.vehicle_info[brand] = VehicleInfo(brand, electric, catalogue_price)
 
     def generate_vehicle_id(self, length: int) -> str:

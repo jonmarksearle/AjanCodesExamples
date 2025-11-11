@@ -11,24 +11,18 @@ class OrderStatus(StrEnum):
     CLOSED = auto()
 
 
-def positive_number(
-    instance: type, attribute: Attribute[str], value: int | float
-) -> None:
+def positive_number(instance: type, attribute: Attribute[str], value: int | float) -> None:
     """Custom check whether an attribute of an instance has a positive value assingned."""
     class_name = instance.__class__.__name__
     if value <= 0:
-        raise ValueError(
-            f"{class_name} {attribute.name} attribute must be greater then zero."
-        )
+        raise ValueError(f"{class_name} {attribute.name} attribute must be greater then zero.")
 
 
 def percentage_value(instance: type, attribute: Attribute[str], value: float) -> None:
     """Custom check whether an attribute of an instance has a percentage assigned."""
     class_name = instance.__class__.__name__
     if not 0 <= value <= 1:
-        raise ValueError(
-            f"{class_name} {attribute.name} attribute must be between 0 and 1."
-        )
+        raise ValueError(f"{class_name} {attribute.name} attribute must be between 0 and 1.")
 
 
 @define
@@ -38,9 +32,7 @@ class Product:
     shipping_weight: float = field(
         validator=[validators.instance_of(float), positive_number], eq=False
     )
-    unit_price: int = field(
-        validator=[validators.instance_of(int), positive_number], eq=False
-    )
+    unit_price: int = field(validator=[validators.instance_of(int), positive_number], eq=False)
     tax_percent: float = field(
         validator=[validators.instance_of(float), percentage_value], eq=False
     )

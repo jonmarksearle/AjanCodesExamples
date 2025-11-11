@@ -1,3 +1,4 @@
+from __future__ import annotations
 from typing import Any
 
 from ariadne import ObjectType
@@ -38,9 +39,7 @@ def resolve_blog(_, info: GraphQLResolveInfo, id: str) -> Blog:
 
 
 @mutation.field("update_blog")
-def resolve_update_blog(
-    _, info: GraphQLResolveInfo, id: str, payload: BlogPayload
-) -> Blog:
+def resolve_update_blog(_, info: GraphQLResolveInfo, id: str, payload: BlogPayload) -> Blog:
     return update_blog(int(id), payload)
 
 

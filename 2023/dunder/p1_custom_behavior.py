@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 class Point:
     def __init__(self, x: int, y: int) -> None:
         self.x = x

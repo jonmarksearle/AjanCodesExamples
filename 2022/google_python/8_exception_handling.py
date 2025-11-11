@@ -1,3 +1,4 @@
+from __future__ import annotations
 import logging
 import random
 
@@ -17,9 +18,7 @@ def connect_to_next_port(minimum: int) -> int:
         raise MinimumPortError(minimum)
     port = find_open_port(minimum)
     if not port:
-        raise ConnectionError(
-            f"Could not connect to service on port {minimum} or higher."
-        )
+        raise ConnectionError(f"Could not connect to service on port {minimum} or higher.")
     assert port >= minimum, f"Unexpected port {port} when minimum was {minimum}."
     return port
 

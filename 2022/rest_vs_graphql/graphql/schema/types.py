@@ -1,3 +1,4 @@
+from __future__ import annotations
 from ariadne import MutationType, QueryType
 
 MAIN_TYPEDEF = """

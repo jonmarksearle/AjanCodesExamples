@@ -1,3 +1,4 @@
+from __future__ import annotations
 from base64 import (
     a85decode,
     a85encode,

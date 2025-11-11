@@ -1,6 +1,7 @@
+from __future__ import annotations
 import os
 
-from chat import GPT3_TURBO, chatter
+from chat import chatter
 from dotenv import load_dotenv
 from jinja_helper import process_template
 
@@ -10,9 +11,7 @@ load_dotenv()
 def main() -> None:
     api_key = os.getenv("OPENAI_KEY")
     if not api_key:
-        raise ValueError(
-            "No API key found. Please set your OPENAI_KEY in the .env file."
-        )
+        raise ValueError("No API key found. Please set your OPENAI_KEY in the .env file.")
     chat_fn = chatter(api_key)
 
     email = {

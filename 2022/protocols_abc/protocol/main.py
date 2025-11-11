@@ -1,3 +1,4 @@
+from __future__ import annotations
 from iot.devices import CurtainsDevice, HueLightDevice, SmartSpeakerDevice
 from iot.diagnostics import collect_diagnostics
 from iot.message import Message, MessageType

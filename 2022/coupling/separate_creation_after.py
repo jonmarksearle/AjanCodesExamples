@@ -1,3 +1,4 @@
+from __future__ import annotations
 from email.message import Message
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText

@@ -1,3 +1,4 @@
+from __future__ import annotations
 import pandas as pd
 from dash import Dash, dcc, html
 from dash.dependencies import Input, Output

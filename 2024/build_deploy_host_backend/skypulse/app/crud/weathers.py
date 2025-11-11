@@ -1,3 +1,4 @@
+from __future__ import annotations
 from typing import Sequence
 
 from sqlalchemy import select
@@ -8,13 +9,9 @@ from app.exceptions.exceptions import EntityDoesNotExistError
 from app.schemas import WeatherCreate, WeatherUpdate
 
 
-async def get_weather(
-    db_session: AsyncSession, weather_id: int
-) -> models.Weather:
+async def get_weather(db_session: AsyncSession, weather_id: int) -> models.Weather:
     weather = (
-        await db_session.scalars(
-            select(models.Weather).where(models.Weather.id == weather_id)
-        )
+        await db_session.scalars(select(models.Weather).where(models.Weather.id == weather_id))
     ).first()
     if not weather:
         raise EntityDoesNotExistError
@@ -27,9 +24,7 @@ async def get_weathers(db_session: AsyncSession) -> Sequence[models.Weather]:
     return weathers
 
 
-async def create_weather(
-    db_session: AsyncSession, params: WeatherCreate
-) -> models.Weather:
+async def create_weather(db_session: AsyncSession, params: WeatherCreate) -> models.Weather:
     weather = models.Weather(**params.model_dump())
 
     db_session.add(weather)
@@ -50,9 +45,7 @@ async def update_weather(
     return weather
 
 
-async def delete_weather(
-    db_session: AsyncSession, weather_id: int
-) -> models.Weather:
+async def delete_weather(db_session: AsyncSession, weather_id: int) -> models.Weather:
     weather = await get_weather(db_session, weather_id)
     await db_session.delete(weather)
     await db_session.commit()

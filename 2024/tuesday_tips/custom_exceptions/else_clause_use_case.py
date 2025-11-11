@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 def process(data: str) -> None:
     print("Processing data")
 

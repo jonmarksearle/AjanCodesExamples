@@ -1,3 +1,4 @@
+from __future__ import annotations
 from pathlib import Path
 
 import numpy as np
@@ -41,9 +42,7 @@ class TensorboardExperiment:
         tag = f"{self.stage.name}/epoch/{name}"
         self._writer.add_scalar(tag, value, step)
 
-    def add_epoch_confusion_matrix(
-        self, y_true: list[np.array], y_pred: list[np.array], step: int
-    ):
+    def add_epoch_confusion_matrix(self, y_true: list[np.array], y_pred: list[np.array], step: int):
         y_true, y_pred = self.collapse_batches(y_true, y_pred)
         fig = self.create_confusion_matrix(y_true, y_pred, step)
         tag = f"{self.stage.name}/epoch/confusion_matrix"

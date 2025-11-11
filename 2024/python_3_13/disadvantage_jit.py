@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 LARGE_STRING = "The quick brown fox jumps over the lazy dog.\n" * 10000
 
 num_iterations = 1000

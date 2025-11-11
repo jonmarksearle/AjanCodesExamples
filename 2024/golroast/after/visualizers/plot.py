@@ -12,7 +12,6 @@ class Game(Protocol):
     def raw_grid(self) -> list[list[int]]: ...
 
 
-
 def visualize_plot(game: Game, generations: int, sleep_time: float) -> None:
     _, ax = plt.subplots()
     game_display = ax.imshow(game.raw_grid, cmap="gray_r")

@@ -1,3 +1,4 @@
+from __future__ import annotations
 from commands.validations import validate_alias_exists
 from events import raise_event
 

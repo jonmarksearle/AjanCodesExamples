@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 """
 Very advanced Employee management system.
 """
@@ -88,9 +90,7 @@ class SalariedEmployee(Employee):
     monthly_salary: float = 5000
 
     def pay(self) -> None:
-        print(
-            f"Paying employee {self.name} a monthly salary of ${self.monthly_salary}."
-        )
+        print(f"Paying employee {self.name} a monthly salary of ${self.monthly_salary}.")
 
 
 class Company:

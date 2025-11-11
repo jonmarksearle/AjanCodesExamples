@@ -1,3 +1,4 @@
+from __future__ import annotations
 from gilded_rose import (
     Item,
     update_quality,

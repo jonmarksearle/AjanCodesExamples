@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 def calculate_tax(employee_name: str, salary: float, tax_rate: float) -> None:
     """Calculate and print the tax for a given employee."""
     tax_amount = salary * tax_rate

@@ -1,0 +1,6 @@
+- Entering ./.github
+- Created pyproject.toml with ruff/mypy/pytest baseline
+- uvx ruff format .
+- uvx ruff check --fix .
+- uvx mypy . --ignore-missing-imports
+- PYTHONPATH=. uvx pytest -q

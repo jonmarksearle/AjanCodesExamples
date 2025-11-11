@@ -1,3 +1,4 @@
+from __future__ import annotations
 from cli import CLI
 from game import Game
 from scoreboard import Scoreboard

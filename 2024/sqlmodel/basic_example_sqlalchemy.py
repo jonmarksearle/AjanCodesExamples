@@ -1,3 +1,4 @@
+from __future__ import annotations
 from typing import Optional
 
 import uvicorn
@@ -59,9 +60,7 @@ def create_hero(hero: Hero, session: Session = Depends(get_session)):
 
 # Read all heroes
 @app.get("/heroes/", response_model=list[Hero])
-def read_heroes(
-    skip: int = 0, limit: int = 10, session: Session = Depends(get_session)
-):
+def read_heroes(skip: int = 0, limit: int = 10, session: Session = Depends(get_session)):
     heroes = session.query(DBHero).offset(skip).limit(limit).all()
     return heroes
 

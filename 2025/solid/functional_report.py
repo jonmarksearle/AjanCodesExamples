@@ -1,3 +1,4 @@
+from __future__ import annotations
 import json
 from dataclasses import dataclass, field
 from datetime import datetime
@@ -20,9 +21,7 @@ def read_sales(file: str) -> pd.DataFrame:
     return pd.read_csv(file, parse_dates=["date"])
 
 
-def filter_sales(
-    df: pd.DataFrame, start: datetime | None, end: datetime | None
-) -> pd.DataFrame:
+def filter_sales(df: pd.DataFrame, start: datetime | None, end: datetime | None) -> pd.DataFrame:
     if start:
         df = df[df["date"] >= pd.Timestamp(start)]
     if end:
@@ -54,12 +53,8 @@ def generate_report_data(df: pd.DataFrame, config: ReportConfig) -> dict[str, An
     result: dict[str, Any] = {}
     for metric in config.metrics:
         result.update(metric(df))
-    result["report_start"] = (
-        config.start_date.strftime("%Y-%m-%d") if config.start_date else "N/A"
-    )
-    result["report_end"] = (
-        config.end_date.strftime("%Y-%m-%d") if config.end_date else "N/A"
-    )
+    result["report_start"] = config.start_date.strftime("%Y-%m-%d") if config.start_date else "N/A"
+    result["report_end"] = config.end_date.strftime("%Y-%m-%d") if config.end_date else "N/A"
     return result
 
 

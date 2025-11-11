@@ -1,3 +1,4 @@
+from __future__ import annotations
 from py_wanderer import ALGORITHMS, HEURISTICS
 
 from utils import generate_maze, solve_maze

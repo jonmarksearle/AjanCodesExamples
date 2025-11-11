@@ -1,3 +1,4 @@
+from __future__ import annotations
 from commands.command import Command
 from commands.model import Model
 

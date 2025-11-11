@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 def clean_vat_id(vat_id: str, country: str) -> str:
     # remove spaces
     vat_id = vat_id.replace(" ", "")

@@ -38,9 +38,7 @@ app.include_router(router, prefix=API_PREFIX)
 ExceptionHandler = Callable[[Request, Exception], Awaitable[Response]]
 
 
-def create_exception_handler(
-    status_code: int, initial_detail: str
-) -> ExceptionHandler:
+def create_exception_handler(status_code: int, initial_detail: str) -> ExceptionHandler:
     async def exception_handler(_: Request, exc: Exception) -> JSONResponse:
         detail_message = initial_detail
 
@@ -57,16 +55,12 @@ def create_exception_handler(
 
 app.add_exception_handler(
     exc_class_or_status_code=EntityDoesNotExistError,
-    handler=create_exception_handler(
-        status.HTTP_404_NOT_FOUND, "Entity does not exist."
-    ),
+    handler=create_exception_handler(status.HTTP_404_NOT_FOUND, "Entity does not exist."),
 )
 
 app.add_exception_handler(
     exc_class_or_status_code=InvalidOperationError,
-    handler=create_exception_handler(
-        status.HTTP_400_BAD_REQUEST, "Can't perform the operation."
-    ),
+    handler=create_exception_handler(status.HTTP_400_BAD_REQUEST, "Can't perform the operation."),
 )
 
 app.add_exception_handler(

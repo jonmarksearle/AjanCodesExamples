@@ -1,3 +1,4 @@
+from __future__ import annotations
 from dataclasses import dataclass
 from typing import Any
 import asyncio
@@ -19,10 +20,12 @@ class Patient:
     name: str
     vitals: dict[str, Any]
 
+
 PATIENT_DB = {
     42: Patient(id=42, name="John Doe", vitals={"heart_rate": 72, "blood_pressure": "120/80"}),
     43: Patient(id=43, name="Jane Smith", vitals={"heart_rate": 65, "blood_pressure": "110/70"}),
 }
+
 
 class DatabaseConn:
     async def patient_name(self, id: int) -> str:
@@ -51,8 +54,7 @@ triage_agent = Agent(
     deps_type=TriageDependencies,
     output_type=TriageOutput,
     system_prompt=(
-        "You are a triage assistant helping patients. "
-        "Provide clear advice and assess urgency."
+        "You are a triage assistant helping patients. Provide clear advice and assess urgency."
     ),
 )
 

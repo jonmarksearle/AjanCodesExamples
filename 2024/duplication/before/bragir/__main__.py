@@ -1,3 +1,4 @@
+from __future__ import annotations
 import click
 
 from bragir.client import initiate_client

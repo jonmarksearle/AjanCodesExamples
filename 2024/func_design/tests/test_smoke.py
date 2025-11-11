@@ -50,11 +50,13 @@ def test_api_request_merges_default_headers(monkeypatch) -> None:
     calls: list[dict[str, object]] = []
 
     def fake_request(method: str, url: str, *args, **kwargs):  # type: ignore[override]
-        calls.append({
-            "method": method,
-            "url": url,
-            "headers": kwargs.get("headers"),
-        })
+        calls.append(
+            {
+                "method": method,
+                "url": url,
+                "headers": kwargs.get("headers"),
+            }
+        )
         return "ok"  # pragma: no cover - sentinel
 
     monkeypatch.setattr(args_kwargs, "request", fake_request)

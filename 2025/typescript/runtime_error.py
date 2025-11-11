@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 def process_data(data):
     return data.lower()  # Assumes data is a string
 

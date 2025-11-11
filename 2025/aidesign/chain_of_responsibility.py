@@ -1,3 +1,4 @@
+from __future__ import annotations
 import asyncio
 from dataclasses import dataclass
 from typing import Optional
@@ -111,27 +112,22 @@ activity_agent = Agent(
 # Chain Execution Logic
 # ----------------------------------
 
-async def handle_destination(
-    user_input: str, deps: TravelDeps, ctx: TripContext
-) -> None:
+
+async def handle_destination(user_input: str, deps: TravelDeps, ctx: TripContext) -> None:
     dest_result = await destination_agent.run(user_input, deps=deps)
     ctx.destination = dest_result.output.destination
     print(f"📍 Destination: {ctx.destination}")
 
-async def handle_flight(
-    user_input: str, deps: TravelDeps, ctx: TripContext
-) -> None:
+
+async def handle_flight(user_input: str, deps: TravelDeps, ctx: TripContext) -> None:
     flight_prompt = f"Plan a flight from {deps.origin_city} to {ctx.destination}."
     flight_result = await flight_agent.run(flight_prompt, deps=deps)
     ctx.from_city = flight_result.output.from_city
     ctx.arrival_time = flight_result.output.arrival_time
-    print(
-        f"✈️ Flight: from {ctx.from_city} → {ctx.destination}, arriving at {ctx.arrival_time}"
-    )
+    print(f"✈️ Flight: from {ctx.from_city} → {ctx.destination}, arriving at {ctx.arrival_time}")
 
-async def handle_hotel(
-    user_input: str, deps: TravelDeps, ctx: TripContext
-) -> None:
+
+async def handle_hotel(user_input: str, deps: TravelDeps, ctx: TripContext) -> None:
     hotel_prompt = (
         f"Recommend a hotel in {ctx.destination} for a traveler arriving at {ctx.arrival_time}. "
         f"Prefer locations near the airport or city center."
@@ -143,9 +139,8 @@ async def handle_hotel(
         f"🏨 Hotel: {ctx.hotel_name}, {hotel_result.output.stars}★ at ${hotel_result.output.price_per_night_usd}/night"
     )
 
-async def handle_activities(
-    user_input: str, deps: TravelDeps, ctx: TripContext
-) -> None:
+
+async def handle_activities(user_input: str, deps: TravelDeps, ctx: TripContext) -> None:
     activities_prompt = (
         f"Suggest activities in {ctx.destination} close to {ctx.hotel_location} "
         f"and suitable for a traveler arriving at {ctx.arrival_time}."
@@ -154,6 +149,7 @@ async def handle_activities(
     print(f"🎯 Activities for {activity_result.output.personalized_for}:")
     for a in activity_result.output.top_activities:
         print(f"  - {a}")
+
 
 async def plan_trip(user_input: str, deps: TravelDeps):
     print(f"\n👤 {deps.user_name} says: {user_input}")

@@ -1,3 +1,4 @@
+from __future__ import annotations
 from returns.io import IOFailure, IOResult, IOSuccess
 
 

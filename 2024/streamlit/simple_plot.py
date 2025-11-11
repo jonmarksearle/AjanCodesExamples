@@ -1,3 +1,4 @@
+from __future__ import annotations
 from typing import cast
 
 import streamlit as st
@@ -14,12 +15,8 @@ def configure_page() -> None:
 
 def configure_overview() -> None:
     st.markdown("## Overview")
-    st.markdown(
-        "This app generates a maze and visualizes the pathfinding algorithms solving it."
-    )
-    st.markdown(
-        "The aim is to compare the performance of different algorithms and heuristics."
-    )
+    st.markdown("This app generates a maze and visualizes the pathfinding algorithms solving it.")
+    st.markdown("The aim is to compare the performance of different algorithms and heuristics.")
 
 
 def configure_available_algo_heuristics() -> None:
@@ -51,9 +48,7 @@ def create_plot(maze_config: MazeConfig) -> Figure:
 
 
 def main() -> None:
-    maze_config = MazeConfig(
-        seed=0, width=11, height=11, num_rooms=0, room_size_range=(3, 6)
-    )
+    maze_config = MazeConfig(seed=0, width=11, height=11, num_rooms=0, room_size_range=(3, 6))
     configure_page()
     configure_overview()
     configure_available_algo_heuristics()

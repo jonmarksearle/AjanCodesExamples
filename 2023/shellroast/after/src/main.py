@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 """
 HEDShell
 Date: 10/18/2022

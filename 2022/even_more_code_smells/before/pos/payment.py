@@ -1,3 +1,4 @@
+from __future__ import annotations
 from typing import Protocol
 
 from pos.order import Order
@@ -27,6 +28,4 @@ class StripePaymentProcessor:
             raise PaymentServiceConnectionError()
         order = self.system.find_order(order_id)
         total_price = self.system.compute_order_total_price(order)
-        print(
-            f"Processing payment of ${(total_price / 100):.2f}, reference: {order.id}."
-        )
+        print(f"Processing payment of ${(total_price / 100):.2f}, reference: {order.id}.")

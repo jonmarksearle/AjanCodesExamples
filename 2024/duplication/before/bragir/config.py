@@ -1,3 +1,4 @@
+from __future__ import annotations
 from configparser import ConfigParser
 from enum import StrEnum, auto
 import os

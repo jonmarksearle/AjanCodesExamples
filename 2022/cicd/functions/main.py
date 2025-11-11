@@ -1,3 +1,4 @@
+from __future__ import annotations
 from flask.wrappers import Request, Response
 from routes import app
 

@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 class Connection:
     def __init__(self, host: str, port: int):
         self.host = host

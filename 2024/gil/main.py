@@ -1,3 +1,4 @@
+from __future__ import annotations
 import math
 import multiprocessing
 import sys
@@ -78,9 +79,7 @@ def main() -> None:
     start_time = time.time()
     single_threaded_result = count_primes(0, N)
     single_threaded_time = time.time() - start_time
-    print(
-        f"Single-threaded: {single_threaded_result} primes in {single_threaded_time:.2f} seconds"
-    )
+    print(f"Single-threaded: {single_threaded_result} primes in {single_threaded_time:.2f} seconds")
 
     start_time = time.time()
     threaded_result = threaded_count_primes(N, NUM_THREADS)
@@ -90,9 +89,7 @@ def main() -> None:
     start_time = time.time()
     multiprocess_result = multiprocess_count_primes(N, NUM_PROCESSES)
     multiprocess_time = time.time() - start_time
-    print(
-        f"Multiprocessed: {multiprocess_result} primes in {multiprocess_time:.2f} seconds"
-    )
+    print(f"Multiprocessed: {multiprocess_result} primes in {multiprocess_time:.2f} seconds")
 
 
 if __name__ == "__main__":

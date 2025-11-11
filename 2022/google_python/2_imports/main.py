@@ -1,3 +1,4 @@
+from __future__ import annotations
 import logging
 
 # from my_package.my_module import my_function <- not good!

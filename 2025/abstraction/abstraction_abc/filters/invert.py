@@ -1,6 +1,8 @@
+from __future__ import annotations
 from .base import FilterBase
 from PIL import Image, ImageOps
 from typing import Any
+
 
 class InvertFilter(FilterBase):
     def __init__(self) -> None:

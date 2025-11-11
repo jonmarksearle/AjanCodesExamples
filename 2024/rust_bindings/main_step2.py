@@ -1,3 +1,4 @@
+from __future__ import annotations
 from pyo3_rust import Attachment, AttachmentType, Email
 
 

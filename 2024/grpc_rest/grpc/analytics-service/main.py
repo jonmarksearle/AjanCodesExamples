@@ -1,3 +1,4 @@
+from __future__ import annotations
 import logging
 from sqlalchemy import create_engine, Column, Integer, String
 from sqlalchemy.ext.declarative import declarative_base
@@ -8,9 +9,7 @@ import analytics.analytics_pb2_grpc as analytics_pb2_grpc
 import analytics.analytics_pb2 as analytics_pb2
 
 # Set up logging
-logging.basicConfig(
-    level=logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s"
-)
+logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s")
 logger = logging.getLogger(__name__)
 
 # SQLAlchemy setup
@@ -40,17 +39,13 @@ def initialize_database():
 class AnalyticsService(analytics_pb2_grpc.AnalyticsServiceServicer):
     def LogView(self, request, context):
         # Log the incoming request
-        logger.info(
-            f"Received LogView request for video_name (URL): {request.video_name}"
-        )
+        logger.info(f"Received LogView request for video_name (URL): {request.video_name}")
 
         session = SessionLocal()
         video_name = request.video_name
 
         # Try to find the video URL in the database
-        analytics_entry = (
-            session.query(Analytics).filter_by(video_name=video_name).first()
-        )
+        analytics_entry = session.query(Analytics).filter_by(video_name=video_name).first()
 
         if analytics_entry:
             logger.info(f"Video URL {video_name} already exists in the database.")
@@ -73,9 +68,7 @@ def serve():
 
     # Start the gRPC server
     server = grpc.server(futures.ThreadPoolExecutor(max_workers=10))
-    analytics_pb2_grpc.add_AnalyticsServiceServicer_to_server(
-        AnalyticsService(), server
-    )
+    analytics_pb2_grpc.add_AnalyticsServiceServicer_to_server(AnalyticsService(), server)
     server.add_insecure_port("[::]:50052")
     logger.info("gRPC server is running on port 50052...")
     server.start()

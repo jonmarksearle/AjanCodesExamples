@@ -1,3 +1,4 @@
+from __future__ import annotations
 import streamlit as st
 from py_wanderer import ALGORITHMS, HEURISTICS
 
@@ -8,12 +9,8 @@ def configure_page() -> None:
 
 def configure_overview() -> None:
     st.markdown("## Overview")
-    st.markdown(
-        "This app generates a maze and visualizes the pathfinding algorithms solving it."
-    )
-    st.markdown(
-        "The aim is to compare the performance of different algorithms and heuristics."
-    )
+    st.markdown("This app generates a maze and visualizes the pathfinding algorithms solving it.")
+    st.markdown("The aim is to compare the performance of different algorithms and heuristics.")
 
 
 def configure_available_algo_heuristics() -> None:

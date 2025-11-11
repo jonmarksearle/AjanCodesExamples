@@ -1,3 +1,4 @@
+from __future__ import annotations
 from dash import Dash, html
 from src.components import (
     bar_chart,

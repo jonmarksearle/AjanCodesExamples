@@ -1,3 +1,4 @@
+from __future__ import annotations
 from datetime import datetime
 from enum import StrEnum
 from typing import Any
@@ -43,9 +44,7 @@ def create_and_send_invoice(
     invoice_data: InvoiceData,
     delivery_method: InvoiceDelivery,
 ) -> dict[str, Any]:
-    print(
-        f"Creating invoice for payment intent {invoice_data.stripe_payment_intent_id}."
-    )
+    print(f"Creating invoice for payment intent {invoice_data.stripe_payment_intent_id}.")
 
     # create an invoice in Moneybird
     invoice = create_mb_invoice(invoice_data)
@@ -117,9 +116,7 @@ def create_mb_invoice(data: InvoiceData):
     return post_moneybird_request("sales_invoices", {"sales_invoice": invoice_data})
 
 
-def send_mb_invoice(
-    invoice_id: int, delivery_method: InvoiceDelivery = InvoiceDelivery.EMAIL
-):
+def send_mb_invoice(invoice_id: int, delivery_method: InvoiceDelivery = InvoiceDelivery.EMAIL):
     return post_moneybird_request(
         f"sales_invoices/{invoice_id}/send_invoice",
         {"sales_invoice_sending": {"delivery_method": delivery_method.value}},
@@ -146,9 +143,7 @@ def book_invoice_payment(
     )
 
 
-def create_financial_statement(
-    date: str, amount: float, account_id: int, reference: str
-) -> int:
+def create_financial_statement(date: str, amount: float, account_id: int, reference: str) -> int:
     financial_statement = post_moneybird_request(
         "financial_statements",
         {

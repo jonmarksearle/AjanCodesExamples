@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 def main() -> None:
     if 1:
         print("1 is True")

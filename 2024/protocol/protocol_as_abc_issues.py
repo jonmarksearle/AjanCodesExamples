@@ -1,3 +1,4 @@
+from __future__ import annotations
 from typing import Protocol
 from abc import ABC, abstractmethod
 from pickle import dumps as pickle_dumps, loads as pickle_loads

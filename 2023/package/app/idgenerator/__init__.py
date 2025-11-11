@@ -1,3 +1,4 @@
+from __future__ import annotations
 from .src.idgenerator import (
     generate_password,
     generate_guid,

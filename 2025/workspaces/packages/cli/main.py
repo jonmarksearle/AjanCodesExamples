@@ -1,3 +1,4 @@
+from __future__ import annotations
 import typer
 from rich.console import Console
 from core.news import fetch_headlines
@@ -12,6 +13,7 @@ load_dotenv()  # Load OPENAI_API_KEY from .env
 app = typer.Typer()
 console = Console()
 
+
 @app.command()
 def headlines(limit: int = 5):
     headlines = fetch_headlines(limit)
@@ -24,6 +26,7 @@ def headlines(limit: int = 5):
     console.print("\n[bold blue]Summary:[/bold blue]")
     summary = summarize_text("\n".join(headlines), api_key)
     console.print(summary)
+
 
 if __name__ == "__main__":
     app()

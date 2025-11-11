@@ -1,3 +1,4 @@
+from __future__ import annotations
 import json
 import time
 from expressions import EMAIL_REGEX_BAD, EMAIL_REGEX_GOOD, EMAIL_REGEX_GOOD_2

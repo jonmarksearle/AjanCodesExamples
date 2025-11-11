@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 """Factory for creating a game character."""
 
 from typing import Any, Callable

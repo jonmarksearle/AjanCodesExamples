@@ -1,3 +1,4 @@
+from __future__ import annotations
 from email.message import EmailMessage
 from smtplib import SMTP_SSL
 

@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 def main() -> None:
     greet = lambda name: f"Hello, {name}!"
     print(greet("Alice"))  # "Hello, Alice!"

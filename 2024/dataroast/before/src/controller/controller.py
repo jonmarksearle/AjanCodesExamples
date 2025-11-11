@@ -1,3 +1,4 @@
+from __future__ import annotations
 from src.view.view import View
 from src.controller.events import clear_events
 

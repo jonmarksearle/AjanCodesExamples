@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 """
 Basic example of a Vehicle registration system.
 """

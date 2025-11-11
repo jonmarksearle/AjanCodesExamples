@@ -1,4 +1,6 @@
+from __future__ import annotations
 import textwrap
+
 
 def main() -> None:
     text = (
@@ -17,6 +19,7 @@ def main() -> None:
     shortened = textwrap.shorten(text, width=50, placeholder="...")
     print("\nShortened text:")
     print(shortened)
+
 
 if __name__ == "__main__":
     main()

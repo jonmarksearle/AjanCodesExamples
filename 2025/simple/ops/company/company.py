@@ -1,3 +1,4 @@
+from __future__ import annotations
 from ..employees.employee import Employee
 from ..employees.types.hourly import HourlyEmployee
 from ..employees.types.salaried import SalariedEmployee

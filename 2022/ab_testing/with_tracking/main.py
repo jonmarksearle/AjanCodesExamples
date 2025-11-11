@@ -1,3 +1,4 @@
+from __future__ import annotations
 from dotenv import load_dotenv
 
 from event import post_event

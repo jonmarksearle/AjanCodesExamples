@@ -1,3 +1,4 @@
+from __future__ import annotations
 from pulumi import asset, export
 from pulumi_gcp import cloudfunctionsv2, cloudrunv2, storage
 

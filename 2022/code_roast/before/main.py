@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 r"""This module looks up bibliographic information from directories, csv files and pandas databases.
 
 From a .csv file input, you can get:
@@ -38,7 +40,6 @@ From a folder input, you can get:
 # ==============================================
 
 ## File Structure Related Imports
-import __future__
 
 __version__ = "1.01"
 __author__ = "John Fallot"
@@ -148,9 +149,7 @@ class SciHubScrape(ScrapeRequest, slookup_code="sci"):
         self.payload = {"request": f"{search_text}"}
         with change_dir(RESEARCH_DIR):
             time.sleep(1)
-            with suppress(
-                requests.exceptions.HTTPError, requests.exceptions.RequestException
-            ):
+            with suppress(requests.exceptions.HTTPError, requests.exceptions.RequestException):
                 r = self.sessions.post(url=self.base_url, data=self.payload)
                 r.raise_for_status()
                 logging.info(r.status_code)
@@ -171,9 +170,7 @@ class SciHubScrape(ScrapeRequest, slookup_code="sci"):
             paper_url = f"{link}=true"
             paper_title = f"{date}_{search_text.replace('/', '')}.pdf"
             time.sleep(1)
-            paper_content = (
-                requests.get(paper_url, stream=True, allow_redirects=True)
-            ).content
+            paper_content = (requests.get(paper_url, stream=True, allow_redirects=True)).content
             with open("temp_file.txt", "wb") as _tempfile:
                 _tempfile.write(paper_content)
             with open(paper_title, "wb") as file:
@@ -278,24 +275,16 @@ class PDFScrape:
             self.n = len(self.study.pages)
             self.pages_to_check = [page for page in self.study.pages][: self.n]
             for page_number, page in enumerate(self.pages_to_check):
-                page = self.study.pages[page_number].extract_text(
-                    x_tolerance=3, y_tolerance=3
-                )
+                page = self.study.pages[page_number].extract_text(x_tolerance=3, y_tolerance=3)
                 print(
                     f"[sciscraper]: Processing Page {page_number} of {self.n - 1} | {search_text}...",
                     end="\r",
                 )
-                self.preprints.append(
-                    page
-                )  # Each page's string gets appended to preprint []
+                self.preprints.append(page)  # Each page's string gets appended to preprint []
 
-            self.manuscripts = [
-                str(preprint).strip().lower() for preprint in self.preprints
-            ]
+            self.manuscripts = [str(preprint).strip().lower() for preprint in self.preprints]
             # The preprints are stripped of extraneous characters and all made lower case.
-            self.postprints = [
-                re.sub(r"\W+", " ", manuscript) for manuscript in self.manuscripts
-            ]
+            self.postprints = [re.sub(r"\W+", " ", manuscript) for manuscript in self.manuscripts]
             # The ensuing manuscripts are stripped of lingering whitespace and non-alphanumeric characters.
             self.all_words = self.get_tokens()
             self.research_word_overlap = self.get_research_words()
@@ -310,7 +299,7 @@ class PDFScrape:
         self.name_words = set(names.words())
         self.word_tokens = word_tokenize(str(self.postprints))
         return [
-            w for w in self.word_tokens if not w in self.stop_words and self.name_words
+            w for w in self.word_tokens if w not in self.stop_words and self.name_words
         ]  # Filters out the stopwords
 
     def _overlap(self, li) -> list:
@@ -490,14 +479,9 @@ class DOIRequest(FileRequest, dlookup_code="doi"):
         print(f"\n[sciscraper]: Getting entries from file: {self.target}")
         with open(self.target, newline="") as f:
             self.df = [doi for doi in pd.read_csv(f, usecols=["DOI"])["DOI"]]
-            self.search_terms = [
-                search_text for search_text in self.df if search_text is not None
-            ]
+            self.search_terms = [search_text for search_text in self.df if search_text is not None]
             return pd.DataFrame(
-                [
-                    self.scraper.download(search_text)
-                    for search_text in tqdm(self.search_terms)
-                ]
+                [self.scraper.download(search_text) for search_text in tqdm(self.search_terms)]
             )
 
 
@@ -508,13 +492,9 @@ class PubIDRequest(FileRequest, dlookup_code="pub"):
 
     def __init__(self, target: pd.DataFrame, slookup_key: bool = False):
         if slookup_key:
-            print(
-                "\n[sciscraper]: Getting Pub IDs from dataframe to download from web..."
-            )
+            print("\n[sciscraper]: Getting Pub IDs from dataframe to download from web...")
         else:
-            print(
-                "\n[sciscraper]: Expounding upon existing PubIDs to generate a new dataframe..."
-            )
+            print("\n[sciscraper]: Expounding upon existing PubIDs to generate a new dataframe...")
         self.target = target
         self.slookup_key = slookup_key
         self.scraper = ScrapeRequest(self.slookup_key)
@@ -529,10 +509,7 @@ class PubIDRequest(FileRequest, dlookup_code="pub"):
         self.src_title = pd.Series(self.df["title"])
 
         return pd.DataFrame(
-            [
-                self.scraper.download(search_text)
-                for search_text in tqdm(list(self.search_terms))
-            ]
+            [self.scraper.download(search_text) for search_text in tqdm(list(self.search_terms))]
         ).join(self.src_title)
 
 
@@ -560,9 +537,7 @@ class FolderRequest(FileRequest, dlookup_code="fold"):
             for file in listdir(self.target)
             if fnmatch(path.basename(file), "*.pdf")
         ]
-        return pd.DataFrame(
-            [self.scraper.download(file) for file in tqdm(self.search_terms)]
-        )
+        return pd.DataFrame([self.scraper.download(file) for file in tqdm(self.search_terms)])
 
 
 # ==============================================
@@ -574,7 +549,9 @@ def export(dataframe: Optional[pd.DataFrame]):
     with change_dir(export_dir):
         print_id = random.randint(0, 100)
         export_name = f"{date}_DIMScrape_Refactor_{print_id}.csv"
-        msg_spreadsheetexported = f"\n[sciscraper]: A spreadsheet was exported as {export_name} in {export_dir}.\n"
+        msg_spreadsheetexported = (
+            f"\n[sciscraper]: A spreadsheet was exported as {export_name} in {export_dir}.\n"
+        )
         dataframe.to_csv(export_name)
         print(dataframe.head())
         logging.info(msg_spreadsheetexported)

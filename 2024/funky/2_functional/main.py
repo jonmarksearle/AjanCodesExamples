@@ -1,3 +1,4 @@
+from __future__ import annotations
 import os
 
 from chat import chatter
@@ -10,9 +11,7 @@ def main() -> None:
 
     openai_key = os.getenv("OPENAI_KEY")
     if not openai_key:
-        raise ValueError(
-            "No API key found. Please set your OPENAI_KEY in the .env file."
-        )
+        raise ValueError("No API key found. Please set your OPENAI_KEY in the .env file.")
 
     chat = chatter(api_key=openai_key)
 

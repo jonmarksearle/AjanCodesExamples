@@ -1,3 +1,4 @@
+from __future__ import annotations
 import os
 from typing import Any
 
@@ -28,14 +29,7 @@ def post_moneybird_request(
         method, fullpath, json=data, headers=headers, timeout=MB_REQUEST_TIMEOUT
     )
     if response.status_code >= 400:
-        raise requests.exceptions.HTTPError(
-            f"Error: {response.status_code} {response.text}"
-        )
-    if (
-        "application/json" not in response.headers.get("Content-Type", "")
-        or not response.text
-    ):
-        raise requests.exceptions.HTTPError(
-            f"Error: {response.status_code} {response.text}"
-        )
+        raise requests.exceptions.HTTPError(f"Error: {response.status_code} {response.text}")
+    if "application/json" not in response.headers.get("Content-Type", "") or not response.text:
+        raise requests.exceptions.HTTPError(f"Error: {response.status_code} {response.text}")
     return response.json()

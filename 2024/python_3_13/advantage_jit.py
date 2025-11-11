@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 WIDTH, HEIGHT = 800, 600
 MAX_ITERATIONS = 256
 XMIN, XMAX = -2.0, 1.0

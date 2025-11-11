@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 # type: ignore
 # source: https://medium.com/@rodney_ragan/writing-a-spinner-a-spinning-progression-indicator-in-python-6f82e3a3bee
 import functools

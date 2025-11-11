@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 class DatabaseConnection:
     def __init__(self, host, username, password):
         self.host = host

@@ -1,3 +1,4 @@
+from __future__ import annotations
 from dataclasses import dataclass
 
 from rules import get_winner
@@ -16,9 +17,7 @@ class Game:
         player_entity = self.ui.pick_player_entity()
         cpu_entity = self.ui.pick_cpu_entity()
 
-        self.ui.display_current_round(
-            self.player_name, self.cpu_name, player_entity, cpu_entity
-        )
+        self.ui.display_current_round(self.player_name, self.cpu_name, player_entity, cpu_entity)
 
         # REVIEWERS: I feel like the code below can be rewritten to be shorter/clearer, but have not figured out the best way
         # to do it. The code for handling the player vs the cpu as the winner is almost the same. I'm open to suggestions.

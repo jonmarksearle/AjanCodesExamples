@@ -1,3 +1,4 @@
+from __future__ import annotations
 from loguru import logger
 import contextlib
 from sqlalchemy.ext.asyncio import (

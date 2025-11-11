@@ -1,3 +1,4 @@
+from __future__ import annotations
 import flask
 import functions_framework
 

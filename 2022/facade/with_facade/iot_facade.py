@@ -1,3 +1,4 @@
+from __future__ import annotations
 from iot.devices import SmartSpeakerDevice
 from iot.service import IOTService
 from message.helper import Message as Msg
@@ -14,9 +15,7 @@ class IOTFacade:
     def power_speaker(self, on: bool) -> None:
         msg = "switch_on" if on else "switch_off"
         # create a connection to the smart speaker
-        speaker_ip, speaker_port = self.service.get_device(
-            self.speaker_id
-        ).connection_info()
+        speaker_ip, speaker_port = self.service.get_device(self.speaker_id).connection_info()
         speaker_connection = Connection(speaker_ip, speaker_port)
 
         # construct a message

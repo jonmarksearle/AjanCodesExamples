@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 def main():
     # create a set of numbers
     my_set = {i * i for i in range(10)}

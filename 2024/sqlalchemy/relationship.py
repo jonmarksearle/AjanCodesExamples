@@ -27,9 +27,7 @@ class User(Base):
     auth: Mapped["UserAuth"] = relationship(
         "UserAuth", uselist=False, back_populates="user"
     )
-    posts: Mapped[List["UserPost"]] = relationship(
-        "UserPost", back_populates="user"
-    )
+    posts: Mapped[List["UserPost"]] = relationship("UserPost", back_populates="user")
 
     def __init__(self, username: str, email: str, password: str):
         super().__init__()
@@ -97,9 +95,11 @@ def main() -> None:
         print(f"Password check: {user.auth.check_password('password')}")
         print(f"Password check: {user.auth.check_password('wrongpassword')}")
 
-        posts = session.execute(
-            select(UserPost).where(UserPost.user_id == user.id)
-        ).scalars().all()
+        posts = (
+            session.execute(select(UserPost).where(UserPost.user_id == user.id))
+            .scalars()
+            .all()
+        )
         print(posts)
 
 

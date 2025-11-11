@@ -1,3 +1,4 @@
+from __future__ import annotations
 from banking.bank import Bank
 from banking.commands import Batch, Deposit, Transfer, Withdrawal
 from banking.controller import BankController

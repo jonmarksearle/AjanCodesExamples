@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 class Employee:
     def get_details(self) -> str:
         return "Employee"

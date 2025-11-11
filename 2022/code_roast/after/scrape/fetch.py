@@ -1,3 +1,4 @@
+from __future__ import annotations
 from fnmatch import fnmatch
 from os import listdir, path
 
@@ -14,17 +15,13 @@ def fetch_terms_from_doi(target: str, scraper: Scraper) -> pd.DataFrame:
     with open(target, newline="") as f:
         df = [doi for doi in pd.read_csv(f, usecols=["DOI"])["DOI"]]
         search_terms = [search_text for search_text in df if search_text is not None]
-        return pd.DataFrame(
-            [scraper.scrape(search_text) for search_text in tqdm(search_terms)]
-        )
+        return pd.DataFrame([scraper.scrape(search_text) for search_text in tqdm(search_terms)])
 
 
 def fetch_terms_from_pubid(target: pd.DataFrame, scraper: Scraper) -> pd.DataFrame:
     df = target.explode("cited_dimensions_ids", "title")
     search_terms = (
-        search_text
-        for search_text in df["cited_dimensions_ids"]
-        if search_text is not None
+        search_text for search_text in df["cited_dimensions_ids"] if search_text is not None
     )
     src_title = pd.Series(df["title"])
 
@@ -39,7 +36,5 @@ def fetch_terms_from_pdf_files(config: ScrapeConfig) -> pd.DataFrame:
         for file in listdir(config.paper_folder)
         if fnmatch(path.basename(file), "*.pdf")
     ]
-    scraper = PDFScraper(
-        config.research_words, config.bycatch_words, config.target_words
-    )
+    scraper = PDFScraper(config.research_words, config.bycatch_words, config.target_words)
     return pd.DataFrame([scraper.scrape(file) for file in tqdm(search_terms)])

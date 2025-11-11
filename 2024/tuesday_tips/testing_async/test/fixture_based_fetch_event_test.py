@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 # Create a fixture that returns an event loop.
 import asyncio
 from unittest.mock import patch

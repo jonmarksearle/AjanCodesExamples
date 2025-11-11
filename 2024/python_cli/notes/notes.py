@@ -1,3 +1,4 @@
+from __future__ import annotations
 from pathlib import Path
 import click
 from config import CONFIG_FILE, DEFAULT_NOTES_DIR, load_config, save_config

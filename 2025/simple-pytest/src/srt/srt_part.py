@@ -1,3 +1,4 @@
+from __future__ import annotations
 import re
 from dataclasses import dataclass
 
@@ -18,9 +19,7 @@ class SRTPart:
 
     @property
     def raw_srt_format(self) -> str:
-        return (
-            f"{self.index}\n{self.start_time} --> {self.end_time}\n{self.content}\n\n"
-        )
+        return f"{self.index}\n{self.start_time} --> {self.end_time}\n{self.content}\n\n"
 
     @property
     def translated_raw_srt_format(self) -> str:

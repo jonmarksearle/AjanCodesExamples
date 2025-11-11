@@ -1,3 +1,4 @@
+from __future__ import annotations
 from openai import OpenAI
 from client import SYSTEM_MESSAGE
 from tip_1.chunker import split_query_into_parts

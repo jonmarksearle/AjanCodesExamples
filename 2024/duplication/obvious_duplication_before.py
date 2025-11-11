@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 def main() -> None:
     tax_rate = 0.2
 

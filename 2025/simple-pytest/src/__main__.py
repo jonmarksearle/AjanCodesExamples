@@ -1,3 +1,4 @@
+from __future__ import annotations
 import click
 
 from src import commands
@@ -31,9 +32,7 @@ def cli(context: click.Context) -> None:
 
     if config is None:
         logger.error("Config file not found")
-        logger.info(
-            "Run the following command to create a new config file: `bragir config create`"
-        )
+        logger.info("Run the following command to create a new config file: `bragir config create`")
         exit(1)
 
     context.ensure_object(dict)

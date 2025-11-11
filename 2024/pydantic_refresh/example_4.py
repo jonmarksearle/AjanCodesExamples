@@ -1,3 +1,4 @@
+from __future__ import annotations
 from datetime import datetime
 from typing import Optional
 from uuid import uuid4
@@ -17,18 +18,14 @@ class User(BaseModel):
     __users__ = []
     name: str = Field(..., description="Name of the user")
     email: EmailStr = Field(..., description="Email address of the user")
-    friends: list[UUID4] = Field(
-        default_factory=list, max_items=500, description="List of friends"
-    )
+    friends: list[UUID4] = Field(default_factory=list, max_items=500, description="List of friends")
     blocked: list[UUID4] = Field(
         default_factory=list, max_items=500, description="List of blocked users"
     )
     signup_ts: Optional[datetime] = Field(
         default_factory=datetime.now, description="Signup timestamp", kw_only=True
     )
-    id: UUID4 = Field(
-        default_factory=uuid4, description="Unique identifier", kw_only=True
-    )
+    id: UUID4 = Field(default_factory=uuid4, description="Unique identifier", kw_only=True)
 
     @field_serializer("id", when_used="json")
     def serialize_id(self, id: UUID4) -> str:
@@ -62,9 +59,7 @@ def main() -> None:
                 json={"name": f"User {i}", "email": f"example{i}@arjancodes.com"},
             )
             assert response.status_code == 200
-            assert response.json()["name"] == f"User {i}", (
-                "The name of the user should be User {i}"
-            )
+            assert response.json()["name"] == f"User {i}", "The name of the user should be User {i}"
             assert response.json()["id"], "The user should have an id"
 
             user = User.model_validate(response.json())
@@ -81,9 +76,7 @@ def main() -> None:
             "/users", json={"name": "User 5", "email": "example5@arjancodes.com"}
         )
         assert response.status_code == 200
-        assert response.json()["name"] == "User 5", (
-            "The name of the user should be User 5"
-        )
+        assert response.json()["name"] == "User 5", "The name of the user should be User 5"
         assert response.json()["id"], "The user should have an id"
 
         user = User.model_validate(response.json())
@@ -94,9 +87,7 @@ def main() -> None:
 
         response = client.get(f"/users/{response.json()['id']}")
         assert response.status_code == 200
-        assert response.json()["name"] == "User 5", (
-            "This should be the newly created user"
-        )
+        assert response.json()["name"] == "User 5", "This should be the newly created user"
 
         response = client.get(f"/users/{uuid4()}")
         assert response.status_code == 404

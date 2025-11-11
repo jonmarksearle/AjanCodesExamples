@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 UI_FILE = "view.ui"
 
 from PyQt6 import QtGui, QtWidgets, uic
@@ -12,9 +14,7 @@ class TodoList(QtWidgets.QMainWindow):
         uic.loadUi(UI_FILE, self)
         self.task_list_model = create_model()
         self.task_list.setModel(self.task_list_model)
-        self.task_list.selectionModel().selectionChanged.connect(
-            self.on_change_selection
-        )
+        self.task_list.selectionModel().selectionChanged.connect(self.on_change_selection)
         self.todo_edit.returnPressed.connect(self.on_add_task)
         self.delete_button.pressed.connect(self.on_delete_task)
         # self.delete_button.setEnabled(False)

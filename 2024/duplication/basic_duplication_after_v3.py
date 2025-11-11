@@ -1,3 +1,4 @@
+from __future__ import annotations
 import math
 
 
@@ -7,9 +8,7 @@ def validate_dimensions(*dimensions: float) -> None:
             raise ValueError("Dimensions must be greater than 0.")
 
 
-def calculate_any_volume(
-    dimensions: list[float], square_first: bool, multiply: bool
-) -> float:
+def calculate_any_volume(dimensions: list[float], square_first: bool, multiply: bool) -> float:
     validate_dimensions(*dimensions)
     result = 1
     for i, dimension in enumerate(dimensions):
@@ -28,14 +27,10 @@ def main() -> None:
         print(f"Rectangle area: {calculate_any_volume([4, 5], False, False)}")  # 20
         print(f"Circle area: {calculate_any_volume([3], True, True)}")  # 28.27331
         print(f"Cuboid volume: {calculate_any_volume([3, 4, 5], False, False)}")  # 60
-        print(
-            f"Cylinder volume: {calculate_any_volume([3, 5], True, True)}"
-        )  # 141.37167
+        print(f"Cylinder volume: {calculate_any_volume([3, 5], True, True)}")  # 141.37167
 
         # This will raise an error
-        print(
-            f"Invalid cuboid volume: {calculate_any_volume([-3, 4, 5], False, False)}"
-        )
+        print(f"Invalid cuboid volume: {calculate_any_volume([-3, 4, 5], False, False)}")
 
     except ValueError as e:
         print(f"Error: {e}")

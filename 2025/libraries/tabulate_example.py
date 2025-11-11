@@ -1,3 +1,4 @@
+from __future__ import annotations
 from tabulate import tabulate
 
 table = [["Alice", 24], ["Bob", 19]]

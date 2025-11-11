@@ -1,3 +1,4 @@
+from __future__ import annotations
 import pytest
 from pay.order import LineItem, Order
 from pay.payment import pay_order

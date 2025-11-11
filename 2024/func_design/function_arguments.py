@@ -1,3 +1,4 @@
+from __future__ import annotations
 import time
 from datetime import datetime
 from typing import Any
@@ -28,9 +29,7 @@ def add_timestamp(
     return data
 
 
-def log_message(
-    message: str, timestamp: float | None = None, level: str = "INFO"
-) -> None:
+def log_message(message: str, timestamp: float | None = None, level: str = "INFO") -> None:
     # use current time if no timestamp is provided
     if timestamp is None:
         timestamp = time.time()

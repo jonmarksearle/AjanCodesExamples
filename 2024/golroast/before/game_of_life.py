@@ -1,3 +1,4 @@
+from __future__ import annotations
 import time
 
 
@@ -47,9 +48,7 @@ class Grid:
 
     def alive_neighbors(self, row, col):
         offsets = [(-1, -1), (-1, 0), (-1, 1), (0, -1), (0, 1), (1, -1), (1, 0), (1, 1)]
-        return sum(
-            [self.is_alive(row + off_y, col + off_x) for off_y, off_x in offsets]
-        )
+        return sum([self.is_alive(row + off_y, col + off_x) for off_y, off_x in offsets])
 
     def __str__(self):
         rows = ["  ".join(map(str, row)) for row in self.grid]

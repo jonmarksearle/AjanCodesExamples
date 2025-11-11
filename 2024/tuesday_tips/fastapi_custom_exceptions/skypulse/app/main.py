@@ -1,5 +1,5 @@
+from __future__ import annotations
 from contextlib import asynccontextmanager
-import os
 from sqlite3 import DataError, IntegrityError
 from typing import Callable
 from fastapi import FastAPI, Request, status
@@ -46,25 +46,19 @@ def create_exception_handler(
             detail["message"] = f"{detail['message']} [{exc.name}]"
 
         logger.error(exc)
-        return JSONResponse(
-            status_code=status_code, content={"detail": detail["message"]}
-        )
+        return JSONResponse(status_code=status_code, content={"detail": detail["message"]})
 
     return exception_handler
 
 
 app.add_exception_handler(
     exc_class_or_status_code=EntityDoesNotExistError,
-    handler=create_exception_handler(
-        status.HTTP_404_NOT_FOUND, "Entity does not exist."
-    ),
+    handler=create_exception_handler(status.HTTP_404_NOT_FOUND, "Entity does not exist."),
 )
 
 app.add_exception_handler(
     exc_class_or_status_code=InvalidOperationError,
-    handler=create_exception_handler(
-        status.HTTP_400_BAD_REQUEST, "Can't perform the operation."
-    ),
+    handler=create_exception_handler(status.HTTP_400_BAD_REQUEST, "Can't perform the operation."),
 )
 
 app.add_exception_handler(

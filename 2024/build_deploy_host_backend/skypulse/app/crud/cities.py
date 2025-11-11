@@ -1,3 +1,4 @@
+from __future__ import annotations
 from typing import Sequence
 
 from sqlalchemy import select
@@ -9,9 +10,7 @@ from app.schemas.city import CityCreate, CityUpdate
 
 
 async def get_city(db_session: AsyncSession, city_id: int) -> models.City:
-    city = (
-        await db_session.scalars(select(models.City).where(models.City.id == city_id))
-    ).first()
+    city = (await db_session.scalars(select(models.City).where(models.City.id == city_id))).first()
     if not city:
         raise EntityDoesNotExistError(message="City not found")
     return city
@@ -23,9 +22,7 @@ async def get_cities(db_session: AsyncSession) -> Sequence[models.City]:
     return cities
 
 
-async def create_city(
-    db_session: AsyncSession, params: CityCreate
-) -> models.City:
+async def create_city(db_session: AsyncSession, params: CityCreate) -> models.City:
     city = models.City(**params.model_dump())
     db_session.add(city)
     await db_session.commit()
@@ -33,9 +30,7 @@ async def create_city(
     return city
 
 
-async def update_city(
-    db_session: AsyncSession, city_id: int, params: CityUpdate
-) -> models.City:
+async def update_city(db_session: AsyncSession, city_id: int, params: CityUpdate) -> models.City:
     city = await get_city(db_session, city_id)
 
     for attr, value in params.model_dump(exclude_unset=True).items():

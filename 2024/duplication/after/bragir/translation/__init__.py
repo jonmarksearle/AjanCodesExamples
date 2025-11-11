@@ -1,3 +1,4 @@
+from __future__ import annotations
 from typing import Any
 from openai import OpenAI
 
@@ -6,9 +7,7 @@ from bragir.tracing.logger import logger
 from bragir.timer import timing_decorator
 
 
-def split_by_breakpoints(
-    collection: list[Any], breakpoints: list[int]
-) -> list[list[Any]]:
+def split_by_breakpoints(collection: list[Any], breakpoints: list[int]) -> list[list[Any]]:
     if len(collection) == 0 or len(collection) == 1:
         return collection
 

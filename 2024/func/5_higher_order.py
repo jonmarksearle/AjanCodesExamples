@@ -1,3 +1,4 @@
+from __future__ import annotations
 from functools import partial
 from typing import Callable
 
@@ -39,9 +40,7 @@ def add_x(data: list[int], x: int) -> list[int]:
     return [item + x for item in data]
 
 
-def do_operations(
-    data: list[int], sort_fn: Callable[[list[int]], list[int]]
-) -> list[int]:
+def do_operations(data: list[int], sort_fn: Callable[[list[int]], list[int]]) -> list[int]:
     multiply_by_2 = partial(multiply_by_x, x=2)
     add_10 = partial(add_x, x=10)
 

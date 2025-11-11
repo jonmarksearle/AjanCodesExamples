@@ -1,5 +1,5 @@
 from __future__ import annotations
-from typing import Any, Generic, Optional, TypeVar, Callable
+from typing import Generic, Optional, TypeVar, Callable
 
 T = TypeVar("T")
 U = TypeVar("U")
@@ -35,12 +35,7 @@ def double(value: int) -> int:
 
 # Validate and process user input
 def validate_and_process(input_str: str) -> Maybe[str] | Maybe[int]:
-    return (
-        Maybe(input_str)
-        .bind(parse_int)
-        .bind(is_positive)
-        .bind(lambda n: Maybe(double(n)))
-    )
+    return Maybe(input_str).bind(parse_int).bind(is_positive).bind(lambda n: Maybe(double(n)))
 
 
 def main() -> None:

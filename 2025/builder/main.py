@@ -1,3 +1,4 @@
+from __future__ import annotations
 from htmlbuilder import HTMLBuilder
 from viewer import HTMLViewer
 

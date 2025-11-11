@@ -1,9 +1,11 @@
+from __future__ import annotations
 import logging
 from db import db_session, init_db, Article, Session
 
 # -----------------------------------
 # Application Logic
 # -----------------------------------
+
 
 def render_article(article_id: int, db: Session, logger: logging.Logger, api_key: str) -> str:
     article = db.query(Article).filter(Article.id == article_id).first()
@@ -15,6 +17,7 @@ def render_article(article_id: int, db: Session, logger: logging.Logger, api_key
     html = f"<h1>{article.title}</h1><p>{article.body}</p>"
     return html
 
+
 def main() -> None:
     logging.basicConfig(level=logging.INFO)
     logger = logging.getLogger("app")
@@ -22,7 +25,6 @@ def main() -> None:
     init_db()
 
     with db_session() as session:
-
         api_key = "abcdef123456"
 
         html = render_article(1, session, logger, api_key)
@@ -34,5 +36,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-
-    

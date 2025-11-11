@@ -1,3 +1,4 @@
+from __future__ import annotations
 from ariadne import make_executable_schema
 from graphql.type.schema import GraphQLSchema
 

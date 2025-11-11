@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 def Hasher(HashingFunc: callable, s: str | bytes) -> str:
     assert isinstance(s, str) or isinstance(s, bytes), (
         "This function can not hash a %s object" % str(type(s))

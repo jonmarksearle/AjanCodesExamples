@@ -1,3 +1,4 @@
+from __future__ import annotations
 from pipe import select, where
 
 

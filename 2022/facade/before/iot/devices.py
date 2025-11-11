@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 class HueLightDevice:
     def connect(self) -> None:
         print("Connecting Hue light.")

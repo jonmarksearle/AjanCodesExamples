@@ -1,3 +1,4 @@
+from __future__ import annotations
 from file_handler import read_file
 from client import initialize_openai_client
 from models import OpenAIModels

@@ -1,3 +1,4 @@
+from __future__ import annotations
 from src.model.model import Model
 
 from abc import ABC, abstractmethod

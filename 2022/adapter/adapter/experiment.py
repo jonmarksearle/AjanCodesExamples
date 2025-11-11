@@ -1,3 +1,4 @@
+from __future__ import annotations
 from config_protocol import Config
 
 

@@ -1,3 +1,4 @@
+from __future__ import annotations
 from collections.abc import Generator
 from typing import Optional
 from sqlalchemy import create_engine, ForeignKey

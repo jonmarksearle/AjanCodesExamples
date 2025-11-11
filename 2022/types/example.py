@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 def luhn_checksum_with_doc(number):
     """
     Check that the provided number passes the Luhn checksum algorithm.

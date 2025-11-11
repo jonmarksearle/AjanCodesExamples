@@ -1,3 +1,4 @@
+from __future__ import annotations
 import uvicorn
 from fastapi import FastAPI
 from fastapi_pagination import Page, add_pagination, paginate
@@ -13,9 +14,7 @@ class Item(BaseModel):
 
 
 # --- Fake database ---
-items_db: list[Item] = [
-    Item(id=i, name=f"Item {i}") for i in range(1, 101)
-]  # 100 items
+items_db: list[Item] = [Item(id=i, name=f"Item {i}") for i in range(1, 101)]  # 100 items
 
 
 # --- Paginated endpoint ---

@@ -1,3 +1,4 @@
+from __future__ import annotations
 from dataclasses import dataclass, field
 from enum import Enum
 
@@ -38,9 +39,7 @@ class Order:
         # here, using a (getter +) setter is okay, because we're doing something
         # more than just setting the value
         if self._payment_status == PaymentStatus.PAID:
-            raise PaymentStatusError(
-                "You can't change the status of an already paid order."
-            )
+            raise PaymentStatusError("You can't change the status of an already paid order.")
         self._payment_status = status
 
     @property

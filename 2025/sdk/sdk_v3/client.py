@@ -1,3 +1,4 @@
+from __future__ import annotations
 import httpx
 
 _client = None
@@ -8,9 +9,7 @@ _base_url = "http://localhost:8000"
 def set_credentials(token: str):
     global _client, _token, _base_url
     _token = token
-    _client = httpx.Client(
-        base_url=_base_url, headers={"Authorization": f"Bearer {_token}"}
-    )
+    _client = httpx.Client(base_url=_base_url, headers={"Authorization": f"Bearer {_token}"})
 
 
 def request(method: str, endpoint: str, **kwargs) -> httpx.Response:

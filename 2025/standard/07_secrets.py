@@ -1,4 +1,6 @@
+from __future__ import annotations
 import secrets
+
 
 def main() -> None:
     # Generate a secure hexadecimal token
@@ -17,6 +19,7 @@ def main() -> None:
     choices = ["apple", "banana", "cherry"]
     selected: str = secrets.choice(choices)
     print("Random choice:", selected)
+
 
 if __name__ == "__main__":
     main()

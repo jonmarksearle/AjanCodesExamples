@@ -1,3 +1,4 @@
+from __future__ import annotations
 import functools
 import logging
 from math import sqrt
@@ -7,9 +8,7 @@ from typing import Any, Callable
 logger = logging.getLogger("my_app")
 
 
-def with_logging(
-    func: Callable[..., Any], logger: logging.Logger
-) -> Callable[..., Any]:
+def with_logging(func: Callable[..., Any], logger: logging.Logger) -> Callable[..., Any]:
     @functools.wraps(func)
     def wrapper(*args: Any, **kwargs: Any) -> Any:
         logger.info(f"Calling {func.__name__}")

@@ -1,3 +1,4 @@
+from __future__ import annotations
 from abc import ABC, abstractmethod
 from dataclasses import dataclass
 
@@ -24,9 +25,7 @@ class Employee:
         else:
             # check whether self.vacation_days is less than 1
             if self.vacation_days < 1:
-                raise ValueError(
-                    "You don't have any holidays left. Now back to work, you!"
-                )
+                raise ValueError("You don't have any holidays left. Now back to work, you!")
             self.vacation_days -= 1
             print("Have fun on your holiday. Don't forget to check your emails!")
 
@@ -88,9 +87,7 @@ class Company:
                 ${employee.hourly_rate} for {employee.amount} hours."
             )
         elif isinstance(employee, Intern):
-            print(
-                f"Paying intern {employee.name} a monthly salary of ${employee.monthly_salary}."
-            )
+            print(f"Paying intern {employee.name} a monthly salary of ${employee.monthly_salary}.")
 
 
 class Notification(ABC):

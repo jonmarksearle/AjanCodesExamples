@@ -1,3 +1,4 @@
+from __future__ import annotations
 from ops.company.company import Company
 from ops.employees.types.hourly import HourlyEmployee
 from ops.employees.types.salaried import SalariedEmployee

@@ -1,3 +1,4 @@
+from __future__ import annotations
 import contextlib
 import sqlite3
 from dataclasses import dataclass
@@ -36,10 +37,7 @@ class Post:
     def get_all_posts(cls, db_path: str) -> list["Post"]:
         with connect(db_path) as cursor:
             cursor.execute("SELECT * FROM posts")
-            return [
-                Post(title=row[1], content=row[2], id=row[0])
-                for row in cursor.fetchall()
-            ]
+            return [Post(title=row[1], content=row[2], id=row[0]) for row in cursor.fetchall()]
 
     @classmethod
     def add_post(cls, title, content, db_path: str) -> None:

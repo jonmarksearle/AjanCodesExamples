@@ -1,3 +1,4 @@
+from __future__ import annotations
 import re
 from os import path
 from typing import Any
@@ -26,7 +27,7 @@ def compute_filtered_tokens(text: list[str]) -> set[str]:
     version of the text, with stopwords and names removed.
     """
     word_tokens = word_tokenize("\n".join(text))
-    return set([w for w in word_tokens if not w in STOP_WORDS and NAME_WORDS])
+    return set([w for w in word_tokens if w not in STOP_WORDS and NAME_WORDS])
 
 
 def most_common_words(word_set: set[str], n: int) -> list[tuple[str, int]]:
@@ -49,16 +50,12 @@ class PDFScraper(Scraper):
             n = len(pages)
             pages_to_check: list[Any] = [page for page in pages][:n]
             for page_number, page in enumerate(pages_to_check):
-                page: str = pages[page_number].extract_text(
-                    x_tolerance=3, y_tolerance=3
-                )
+                page: str = pages[page_number].extract_text(x_tolerance=3, y_tolerance=3)
                 print(
                     f"[sciscraper]: Processing Page {page_number} of {n - 1} | {search_text}...",
                     end="\r",
                 )
-                preprints.append(
-                    page
-                )  # Each page's string gets appended to preprint []
+                preprints.append(page)  # Each page's string gets appended to preprint []
 
             manuscripts = [str(preprint).strip().lower() for preprint in preprints]
             # The preprints are stripped of extraneous characters and all made lower case.

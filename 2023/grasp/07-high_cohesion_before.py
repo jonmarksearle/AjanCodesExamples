@@ -1,3 +1,4 @@
+from __future__ import annotations
 import random
 import string
 from enum import StrEnum, auto

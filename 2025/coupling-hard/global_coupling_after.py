@@ -1,3 +1,4 @@
+from __future__ import annotations
 from dataclasses import dataclass
 
 type JSONDict = dict[str, str | int | float | bool | None]
@@ -10,9 +11,7 @@ class APIClient:
     account_id: int
     token: str
 
-    def _make_request(
-        self, path: str, data: JSONDict | None = None, method: str = "post"
-    ) -> None:
+    def _make_request(self, path: str, data: JSONDict | None = None, method: str = "post") -> None:
         headers = {
             "Authorization": f"Bearer {self.token}",
             "Content-Type": "application/json",

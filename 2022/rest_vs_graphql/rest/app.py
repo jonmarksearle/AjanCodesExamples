@@ -1,3 +1,4 @@
+from __future__ import annotations
 from flask import Flask, jsonify, request
 
 from data import all_authors, all_blogs, get_author, get_blog, update_blog

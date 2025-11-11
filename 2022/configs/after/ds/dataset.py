@@ -1,3 +1,4 @@
+from __future__ import annotations
 from pathlib import Path
 from typing import Any
 
@@ -20,8 +21,7 @@ class MNIST(Dataset[Any]):
     def __init__(self, data: np.ndarray, targets: np.ndarray):
         if len(data) != len(targets):
             raise ValueError(
-                "data and targets must be the same length. "
-                f"{len(data)} != {len(targets)}"
+                f"data and targets must be the same length. {len(data)} != {len(targets)}"
             )
 
         self.data = data

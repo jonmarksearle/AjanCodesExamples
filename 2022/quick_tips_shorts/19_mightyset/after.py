@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 POSITIVE_WORDS = {
     "awesome",
     "great",

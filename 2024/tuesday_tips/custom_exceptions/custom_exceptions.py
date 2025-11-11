@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 class WeightLimitExceededError(Exception):
     """Raised when the weight limit of a container is exceeded."""
 

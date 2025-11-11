@@ -1,3 +1,4 @@
+from __future__ import annotations
 from sdk_v3.client import set_credentials
 from sdk_v3.user import User
 

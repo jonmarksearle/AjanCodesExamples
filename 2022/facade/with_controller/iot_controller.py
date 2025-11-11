@@ -1,3 +1,4 @@
+from __future__ import annotations
 import logging
 
 from iot.service import IOTService
@@ -6,7 +7,7 @@ from network.connection import Connection
 
 
 def get_status(service: IOTService) -> str:
-    logging.info(f"Display status for IOT devices.")
+    logging.info("Display status for IOT devices.")
     status = ""
     for device_id, device in service.devices().items():
         status += f"{device_id}: {device.status_update()}"

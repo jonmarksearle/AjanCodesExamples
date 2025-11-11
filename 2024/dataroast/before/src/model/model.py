@@ -1,3 +1,4 @@
+from __future__ import annotations
 from sys import maxsize
 from pandas import DataFrame
 from pydantic.dataclasses import dataclass

@@ -1,3 +1,4 @@
+from __future__ import annotations
 from dataclasses import dataclass
 from repository import Repository
 
@@ -38,14 +39,10 @@ class PostRepository(Repository[Post]):
                 )
         elif "content" in kwargs:
             with self.connect() as cursor:
-                cursor.execute(
-                    "INSERT INTO posts (content) VALUES (?)", (kwargs["content"],)
-                )
+                cursor.execute("INSERT INTO posts (content) VALUES (?)", (kwargs["content"],))
         elif "title" in kwargs:
             with self.connect() as cursor:
-                cursor.execute(
-                    "INSERT INTO posts (title) VALUES (?)", (kwargs["title"],)
-                )
+                cursor.execute("INSERT INTO posts (title) VALUES (?)", (kwargs["title"],))
         else:
             raise ValueError("Must provide either content or title")
 
@@ -58,14 +55,10 @@ class PostRepository(Repository[Post]):
                 )
         elif "content" in kwargs:
             with self.connect() as cursor:
-                cursor.execute(
-                    "UPDATE posts SET content=? WHERE id=?", (kwargs["content"], id)
-                )
+                cursor.execute("UPDATE posts SET content=? WHERE id=?", (kwargs["content"], id))
         elif "title" in kwargs:
             with self.connect() as cursor:
-                cursor.execute(
-                    "UPDATE posts SET title=? WHERE id=?", (kwargs["title"], id)
-                )
+                cursor.execute("UPDATE posts SET title=? WHERE id=?", (kwargs["title"], id))
         else:
             raise ValueError("Must provide either content or title")
 

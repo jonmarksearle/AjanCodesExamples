@@ -1,3 +1,4 @@
+from __future__ import annotations
 import openai
 from openai import AsyncOpenAI, AuthenticationError, OpenAI
 

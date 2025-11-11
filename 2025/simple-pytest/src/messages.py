@@ -1,3 +1,4 @@
+from __future__ import annotations
 from src.languages import Languages, to_output
 
 PROMPT_HELP = {

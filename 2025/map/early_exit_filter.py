@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 def scan_for_suspicious(events: list[dict[str, str]]) -> None:
     event = next(filter(is_suspicious, events), None)
     if event:
@@ -6,8 +9,7 @@ def scan_for_suspicious(events: list[dict[str, str]]) -> None:
 
 def is_suspicious(event: dict[str, str]) -> bool:
     return (
-        "login" in event.get("type", "").lower()
-        and "unusual" in event.get("details", "").lower()
+        "login" in event.get("type", "").lower() and "unusual" in event.get("details", "").lower()
     )
 
 

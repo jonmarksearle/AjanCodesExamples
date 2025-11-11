@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 def compute_total_price(unit_price: int, quantity: int = 1, discount_perc: float = 0):
     total = unit_price * quantity
     return int((1 - discount_perc) * total)

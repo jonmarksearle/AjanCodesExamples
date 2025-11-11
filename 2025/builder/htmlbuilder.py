@@ -1,3 +1,4 @@
+from __future__ import annotations
 from dataclasses import dataclass
 from typing import Self
 
@@ -11,8 +12,7 @@ class HTMLPage:
     def render(self) -> str:
         body = "\n".join(self.body_elements)
         meta_tags = "\n".join(
-            f'<meta name="{name}" content="{value}">'
-            for name, value in self.metadata.items()
+            f'<meta name="{name}" content="{value}">' for name, value in self.metadata.items()
         )
         return f"""<!DOCTYPE html>
                     <html>
@@ -45,9 +45,7 @@ class HTMLBuilder:
         return self
 
     def add_button(self, label: str, onclick: str = "#") -> Self:
-        self._body.append(
-            f"<button onclick=\"location.href='{onclick}'\">{label}</button>"
-        )
+        self._body.append(f"<button onclick=\"location.href='{onclick}'\">{label}</button>")
         return self
 
     def add_metadata(self, name: str, content: str) -> Self:

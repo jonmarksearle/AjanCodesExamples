@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 """Add city and weather tables
 
 Revision ID: 1d6ef8d6c1cf

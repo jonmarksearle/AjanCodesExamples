@@ -1,3 +1,4 @@
+from __future__ import annotations
 from rules import lonely_death_rule
 
 

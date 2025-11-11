@@ -1,3 +1,4 @@
+from __future__ import annotations
 from dataclasses import dataclass, field
 from operator import itemgetter
 from typing import TypedDict

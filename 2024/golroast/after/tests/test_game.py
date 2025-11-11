@@ -1,3 +1,4 @@
+from __future__ import annotations
 from game import Game
 from grid import Grid
 from rules import birth_rule, lonely_death_rule, stay_alive_rule, over_populate_rule

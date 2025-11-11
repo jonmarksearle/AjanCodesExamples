@@ -1,3 +1,4 @@
+from __future__ import annotations
 from datetime import datetime
 import json
 from pathlib import Path
@@ -15,9 +16,7 @@ from file import create_files
 @click.option("--content", help="Content of the notes", default="")
 @click.option("--tags", help="Comma-separated list of tags", default="")
 @click.pass_context
-def create(
-    ctx: click.Context, pattern: str, start: int, end: int, content: str, tags: str
-):
+def create(ctx: click.Context, pattern: str, start: int, end: int, content: str, tags: str):
     """Create multiple notes with a pattern."""
     notes_directory = ctx.obj["notes_directory"]
 

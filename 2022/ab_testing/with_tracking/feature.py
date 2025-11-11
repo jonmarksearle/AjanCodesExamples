@@ -1,3 +1,4 @@
+from __future__ import annotations
 import os
 from dataclasses import dataclass
 
@@ -12,9 +13,7 @@ class Config:
 
 def read_config() -> Config:
     api_key = os.getenv("GROWTHBOOK_KEY") or ""
-    response = requests.get(
-        f"https://cdn.growthbook.io/api/features/{api_key}", timeout=5
-    )
+    response = requests.get(f"https://cdn.growthbook.io/api/features/{api_key}", timeout=5)
     features = response.json()["features"]
     growth_book = GrowthBook(
         features=features,

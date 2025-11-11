@@ -1,3 +1,4 @@
+from __future__ import annotations
 from datetime import datetime
 from typing import Any, cast
 
@@ -42,9 +43,7 @@ tables = query_api.query(flux_query)
 
 for table in tables:
     for record in table.records:
-        print(
-            f"Time: {record.get_time()}, 5-Minute Moving Average: {record.get_value()}"
-        )
+        print(f"Time: {record.get_time()}, 5-Minute Moving Average: {record.get_value()}")
 
 # Example 3: Task Automation - Continuous Data Processing
 # Create a task that automatically calculates and stores a rolling average every minute

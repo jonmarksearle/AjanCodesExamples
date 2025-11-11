@@ -1,3 +1,4 @@
+from __future__ import annotations
 from fastapi import APIRouter
 from fastapi.responses import JSONResponse
 from fastapi.exceptions import HTTPException
@@ -11,9 +12,7 @@ payments_route = APIRouter(prefix="/api")
 async def make_payment(params: Payment) -> JSONResponse:
     print(params)
     if params.customer_id is None:
-        return HTTPException(
-            status_code=400, content={"message": "Customer ID is required"}
-        )
+        return HTTPException(status_code=400, content={"message": "Customer ID is required"})
 
     payment_amount = process_payment(amount=params.amount, discount_percent=15)
 

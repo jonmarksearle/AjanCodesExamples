@@ -1,3 +1,4 @@
+from __future__ import annotations
 import asyncio
 from pathlib import Path
 
@@ -58,15 +59,12 @@ def transcribe(context: click.Context, path: str, output: str) -> None:
     file_paths = get_files(path)
 
     for file_path in file_paths:
-        transcripts = asyncio.run(
-            async_transcribe_file(transcriber=transcriber, path=file_path)
-        )
+        transcripts = asyncio.run(async_transcribe_file(transcriber=transcriber, path=file_path))
 
         print(transcripts)
 
         videos_srts: list[tuple[int, list[SRTPart]]] = [
-            (order, get_srt_parts(transcript))
-            for order, transcript in enumerate(transcripts)
+            (order, get_srt_parts(transcript)) for order, transcript in enumerate(transcripts)
         ]
 
         sorted_videos = sorted(videos_srts)
@@ -139,9 +137,7 @@ def translate(context: click.Context, path: str, language: str) -> None:
         srt_parts: list[SRTPart] = get_srt_parts(file_content)
 
         translated_parts = asyncio.run(
-            async_translate_srt_parts(
-                translator=translator, srt_parts=srt_parts, language=language
-            )
+            async_translate_srt_parts(translator=translator, srt_parts=srt_parts, language=language)
         )
 
         for translated_part in translated_parts:

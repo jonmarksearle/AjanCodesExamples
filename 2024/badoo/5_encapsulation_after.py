@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 class BankAccount:
     def __init__(self, balance: int) -> None:
         self._balance = balance

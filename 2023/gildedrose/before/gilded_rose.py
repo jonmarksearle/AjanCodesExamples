@@ -1,13 +1,11 @@
+from __future__ import annotations
 from typing import Iterable
 from item import Item
 
 
 def update_quality(items: Iterable[Item]):
     for item in items:
-        if (
-            item.name != "Aged Brie"
-            and item.name != "Backstage passes to a TAFKAL80ETC concert"
-        ):
+        if item.name != "Aged Brie" and item.name != "Backstage passes to a TAFKAL80ETC concert":
             if item.quality > 0:
                 if item.name != "Sulfuras, Hand of Ragnaros":
                     item.quality = item.quality - 1

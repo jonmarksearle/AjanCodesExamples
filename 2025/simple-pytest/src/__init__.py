@@ -1,3 +1,4 @@
+from __future__ import annotations
 from .transcription import (
     transcribe_audio as transcribe_audio,
     transcribe_file as transcribe_file,

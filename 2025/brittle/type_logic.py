@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 OFFENSIVE_WORDS = [
     "badword1",
     "badword2",

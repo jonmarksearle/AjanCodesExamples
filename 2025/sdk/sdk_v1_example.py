@@ -1,3 +1,4 @@
+from __future__ import annotations
 from sdk_v1.client import APIHttpClient
 from sdk_v1.user import User
 

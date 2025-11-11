@@ -1,11 +1,10 @@
+from __future__ import annotations
 import httpx
 
 
 class APIHttpClient:
     def __init__(self, token: str, base_url: str = "http://localhost:8000"):
-        self.client = httpx.Client(
-            base_url=base_url, headers={"Authorization": f"Bearer {token}"}
-        )
+        self.client = httpx.Client(base_url=base_url, headers={"Authorization": f"Bearer {token}"})
 
     def request(self, method: str, endpoint: str, **kwargs) -> httpx.Response:
         response = self.client.request(method, endpoint, **kwargs)

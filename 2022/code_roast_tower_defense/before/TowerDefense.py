@@ -1,8 +1,8 @@
+from __future__ import annotations
 # IMPORTANT INFORMATION: the use of 'self' ALWAYS refers to the class that it is in. EVERY FUNCTION INSIDE OF A CLASS MUST DECLARE SELF! ex: 'def exampleFunction(self, input1, input2):
 
 from tkinter import *
 from PIL import Image
-from PIL import ImageDraw
 from PIL import ImageTk
 import random
 import math
@@ -130,12 +130,8 @@ class Game:  # the main class that we call "Game"
         global monstersByDistanceReversed
         global monstersListList
         monstersByHealth = sorted(monsters, key=lambda x: x.health, reverse=True)
-        monstersByDistance = sorted(
-            monsters, key=lambda x: x.distanceTravelled, reverse=True
-        )
-        monstersByHealthReversed = sorted(
-            monsters, key=lambda x: x.health, reverse=False
-        )
+        monstersByDistance = sorted(monsters, key=lambda x: x.distanceTravelled, reverse=True)
+        monstersByHealthReversed = sorted(monsters, key=lambda x: x.health, reverse=False)
         monstersByDistanceReversed = sorted(
             monsters, key=lambda x: x.distanceTravelled, reverse=False
         )
@@ -313,9 +309,7 @@ class Wavegenerator:
         pathList.append(5)
 
     def spawnMonster(self):
-        self.monsterType = globals()[
-            monsterDictionary[self.currentWave[self.currentMonster]]
-        ]
+        self.monsterType = globals()[monsterDictionary[self.currentWave[self.currentMonster]]]
         monsters.append(self.monsterType(0))
         self.currentMonster = self.currentMonster + 1
 
@@ -372,9 +366,7 @@ class MyButton(object):
         pass
 
     def paint(self, canvas):
-        canvas.create_rectangle(
-            self.x, self.y, self.xTwo, self.yTwo, fill="red", outline="black"
-        )
+        canvas.create_rectangle(self.x, self.y, self.xTwo, self.yTwo, fill="red", outline="black")
 
 
 class TargetButton(MyButton):
@@ -507,9 +499,7 @@ class Infoboard:
         else:
             self.text = selectedTower + " cost: " + str(towerCost[selectedTower])
             self.towerImage = ImageTk.PhotoImage(
-                Image.open(
-                    "images/towerImages/" + towerDictionary[selectedTower] + "/1.png"
-                )
+                Image.open("images/towerImages/" + towerDictionary[selectedTower] + "/1.png")
             )
         self.canvas.delete(ALL)  # clear the screen
         self.canvas.create_image(0, 0, image=self.image, anchor=NW)
@@ -724,17 +714,12 @@ class TrackingBullet(Projectile):
         self.image = ImageTk.PhotoImage(self.image)
 
     def move(self):
-        self.length = (
-            (self.x - (self.target.x)) ** 2 + (self.y - (self.target.y)) ** 2
-        ) ** 0.5
+        self.length = ((self.x - (self.target.x)) ** 2 + (self.y - (self.target.y)) ** 2) ** 0.5
         self.x += self.speed * ((self.target.x) - self.x) / self.length
         self.y += self.speed * ((self.target.y) - self.y) / self.length
 
     def checkHit(self):
-        if (
-            self.speed**2
-            > (self.x - (self.target.x)) ** 2 + (self.y - (self.target.y)) ** 2
-        ):
+        if self.speed**2 > (self.x - (self.target.x)) ** 2 + (self.y - (self.target.y)) ** 2:
             self.hit = True
 
 
@@ -766,9 +751,7 @@ class AngledProjectile(Projectile):
 
     def checkHit(self):
         for i in range(len(monsters)):
-            if (monsters[i].x - self.x) ** 2 + (monsters[i].y - self.y) ** 2 <= (
-                blockSize
-            ) ** 2:
+            if (monsters[i].x - self.x) ** 2 + (monsters[i].y - self.y) ** 2 <= (blockSize) ** 2:
                 self.hit = True
                 self.target = monsters[i]
                 return
@@ -797,9 +780,7 @@ class Tower(object):
         self.y = y
         self.gridx = gridx
         self.gridy = gridy
-        self.image = Image.open(
-            "images/towerImages/" + self.__class__.__name__ + "/1.png"
-        )
+        self.image = Image.open("images/towerImages/" + self.__class__.__name__ + "/1.png")
         self.image = ImageTk.PhotoImage(self.image)
 
     def update(self):
@@ -808,11 +789,7 @@ class Tower(object):
     def upgrade(self):
         self.level = self.level + 1
         self.image = Image.open(
-            "images/towerImages/"
-            + self.__class__.__name__
-            + "/"
-            + str(self.level)
-            + ".png"
+            "images/towerImages/" + self.__class__.__name__ + "/" + str(self.level) + ".png"
         )
         self.image = ImageTk.PhotoImage(self.image)
         self.nextLevel()
@@ -859,16 +836,15 @@ class TargetingTower(ShootingTower):
             self.ticks += 1
         if self.stickyTarget == False:
             for i in range(len(self.checkList)):
-                if (self.range + blockSize / 2) ** 2 >= (
-                    self.x - self.checkList[i].x
-                ) ** 2 + (self.y - self.checkList[i].y) ** 2:
+                if (self.range + blockSize / 2) ** 2 >= (self.x - self.checkList[i].x) ** 2 + (
+                    self.y - self.checkList[i].y
+                ) ** 2:
                     self.target = self.checkList[i]
         if self.target:
             if (
                 self.target.alive
                 and (self.range + blockSize / 2)
-                >= ((self.x - self.target.x) ** 2 + (self.y - self.target.y) ** 2)
-                ** 0.5
+                >= ((self.x - self.target.x) ** 2 + (self.y - self.target.y) ** 2) ** 0.5
             ):
                 if self.ticks >= 20 / self.bulletsPerSecond:
                     self.shoot()
@@ -877,9 +853,9 @@ class TargetingTower(ShootingTower):
                 self.target = None
         elif self.stickyTarget == True:
             for i in range(len(self.checkList)):
-                if (self.range + blockSize / 2) ** 2 >= (
-                    self.x - self.checkList[i].x
-                ) ** 2 + (self.y - self.checkList[i].y) ** 2:
+                if (self.range + blockSize / 2) ** 2 >= (self.x - self.checkList[i].x) ** 2 + (
+                    self.y - self.checkList[i].y
+                ) ** 2:
                     self.target = self.checkList[i]
 
 
@@ -928,9 +904,7 @@ class BulletShooterTower(TargetingTower):
         self.speed = blockSize / 2
 
     def shoot(self):
-        projectiles.append(
-            TrackingBullet(self.x, self.y, self.damage, self.speed, self.target)
-        )
+        projectiles.append(TrackingBullet(self.x, self.y, self.damage, self.speed, self.target))
 
 
 class PowerTower(TargetingTower):
@@ -964,9 +938,7 @@ class TackTower(TargetingTower):
         for i in range(8):
             self.angle = math.radians(i * 45)
             projectiles.append(
-                AngledProjectile(
-                    self.x, self.y, self.damage, self.speed, self.angle, self.range
-                )
+                AngledProjectile(self.x, self.y, self.damage, self.speed, self.angle, self.range)
             )
 
 
@@ -987,9 +959,7 @@ class Monster(object):
         self.armor = 0
         self.magicresist = 0
         self.value = 0
-        self.image = Image.open(
-            "images/monsterImages/" + self.__class__.__name__ + ".png"
-        )
+        self.image = Image.open("images/monsterImages/" + self.__class__.__name__ + ".png")
         self.image = ImageTk.PhotoImage(self.image)
 
     def update(self):
@@ -1092,9 +1062,7 @@ class Monster2(Monster):
     def killed(self):
         global money
         money += self.value
-        monsters.append(
-            Monster1(self.distanceTravelled + blockSize * (0.5 - random.random()))
-        )
+        monsters.append(Monster1(self.distanceTravelled + blockSize * (0.5 - random.random())))
         self.die()
 
 
@@ -1112,9 +1080,7 @@ class AlexMonster(Monster):
         global money
         money += self.value
         for i in range(5):
-            monsters.append(
-                Monster2(self.distanceTravelled + blockSize * (0.5 - random.random()))
-            )
+            monsters.append(Monster2(self.distanceTravelled + blockSize * (0.5 - random.random())))
         self.die()
 
 
@@ -1198,9 +1164,7 @@ class Block(object):
         pass
 
     def paint(self, draw):
-        self.image = Image.open(
-            "images/blockImages/" + self.__class__.__name__ + ".png"
-        )
+        self.image = Image.open("images/blockImages/" + self.__class__.__name__ + ".png")
         self.offset = (int(self.x - self.axis), int(self.y - self.axis))
         draw.paste(self.image, self.offset)
         self.image = None

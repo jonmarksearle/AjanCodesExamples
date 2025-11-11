@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 """
 Basic example of a Vehicle registration system.
 """
@@ -86,9 +88,7 @@ class VehicleRegistry:
         year: int,
     ) -> None:
         """Helper method for adding a VehicleModelInfo object to a list."""
-        self.vehicle_models.append(
-            VehicleModelInfo(brand, model, catalogue_price, fuel_type, year)
-        )
+        self.vehicle_models.append(VehicleModelInfo(brand, model, catalogue_price, fuel_type, year))
 
     def generate_vehicle_id(self, length: int) -> str:
         """Helper method for generating a random vehicle id."""

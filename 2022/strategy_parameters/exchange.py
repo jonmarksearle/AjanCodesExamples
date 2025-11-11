@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 """
 Simple module that simulates an exchange.
 """

@@ -18,9 +18,7 @@ def safe_divide(x: float, y: float) -> Maybe[float]:
 
 
 def main() -> None:
-    result = (
-        Maybe(10).bind(lambda x: safe_divide(x, 0)).bind(lambda x: safe_divide(x, 2))
-    )
+    result = Maybe(10).bind(lambda x: safe_divide(x, 0)).bind(lambda x: safe_divide(x, 2))
     print(result.value)
 
 

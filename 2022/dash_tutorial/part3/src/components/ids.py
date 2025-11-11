@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 BAR_CHART = "bar-chart"
 PIE_CHART = "pie-chart"
 

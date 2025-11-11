@@ -1,3 +1,4 @@
+from __future__ import annotations
 import numpy as np
 import torch
 from torch.utils.data import Dataset, DataLoader
@@ -22,8 +23,7 @@ class MNIST(Dataset):
     def __init__(self, data: np.ndarray, targets: np.ndarray):
         if len(data) != len(targets):
             raise ValueError(
-                "data and targets must be the same length. "
-                f"{len(data)} != {len(targets)}"
+                f"data and targets must be the same length. {len(data)} != {len(targets)}"
             )
 
         self.data = data

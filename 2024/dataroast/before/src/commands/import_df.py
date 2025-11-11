@@ -1,3 +1,4 @@
+from __future__ import annotations
 from src.commands.command_base import CommandArgs, Command
 from src.commands.validations import path_exists
 from src.controller.events import raise_event

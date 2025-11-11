@@ -26,16 +26,12 @@ class BankAccount:
 
     def deposit(self, amount) -> None:
         self._balance += amount
-        self._transaction_history.append(
-            (TransactionType.DEPOSIT, datetime.now(), amount)
-        )
+        self._transaction_history.append((TransactionType.DEPOSIT, datetime.now(), amount))
 
     def withdraw(self, amount) -> None:
         if self._sufficient_balance(amount):
             self._balance -= amount
-            self._transaction_history.append(
-                (TransactionType.WITHDRAWAL, datetime.now(), amount)
-            )
+            self._transaction_history.append((TransactionType.WITHDRAWAL, datetime.now(), amount))
         else:
             raise InsufficientBalanceError
 
@@ -45,9 +41,7 @@ class BankAccount:
             self._balance -= amount
             other._balance += amount
             # ! Can't append operation at other instance class
-            self._transaction_history.append(
-                (TransactionType.TRANSFER, timestamp, amount)
-            )
+            self._transaction_history.append((TransactionType.TRANSFER, timestamp, amount))
         else:
             raise InsufficientBalanceError
 

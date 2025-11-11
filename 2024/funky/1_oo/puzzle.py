@@ -1,3 +1,4 @@
+from __future__ import annotations
 from chat import ChatFn
 from json_helper import parse_json
 from prompts import (
@@ -34,9 +35,7 @@ class PuzzleGame(BaseModel):
         return chat(SOLUTION_PROMPT.substitute(topic=self.topic))
 
     def _generate_words(self, chat: ChatFn) -> list[str]:
-        response = chat(
-            WORDS_PROMPT.substitute(solution=self.solution, topic=self.topic)
-        )
+        response = chat(WORDS_PROMPT.substitute(solution=self.solution, topic=self.topic))
         return parse_json(response)
 
     def _filter_words(self, all_words: list[str]) -> list[str]:
@@ -65,8 +64,7 @@ class PuzzleGame(BaseModel):
 
         # compute the maximum index (needed to align the words)
         indices = [
-            word.lower().index(char.lower())
-            for char, word in zip(self.solution, self.words)
+            word.lower().index(char.lower()) for char, word in zip(self.solution, self.words)
         ]
         max_index = max(indices)
 
@@ -74,9 +72,7 @@ class PuzzleGame(BaseModel):
         # so that the solution forms a column. Each solution character should be printed as 'X' and the rest as '_'
         # align them so that solution forms a vertical column
         for i, word in enumerate(self.words):
-            mystery_word = "".join(
-                "X " if j == indices[i] else "_ " for j, _ in enumerate(word)
-            )
+            mystery_word = "".join("X " if j == indices[i] else "_ " for j, _ in enumerate(word))
 
             index_diff = max_index - indices[i]
             blanks = "  " * index_diff

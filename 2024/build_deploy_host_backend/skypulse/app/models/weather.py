@@ -19,9 +19,5 @@ class Weather(Base):
     humidity: Mapped[int] = mapped_column(index=True)
     description: Mapped[str] = mapped_column(index=True)
 
-    city_id: Mapped[int] = mapped_column(
-        ForeignKey("cities.id"), index=True, nullable=False
-    )
-    city: Mapped["City"] = relationship(
-        "City", back_populates="weather_records", lazy="joined"
-    )
+    city_id: Mapped[int] = mapped_column(ForeignKey("cities.id"), index=True, nullable=False)
+    city: Mapped["City"] = relationship("City", back_populates="weather_records", lazy="joined")

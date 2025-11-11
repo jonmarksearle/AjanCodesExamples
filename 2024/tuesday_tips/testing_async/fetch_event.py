@@ -1,3 +1,4 @@
+from __future__ import annotations
 import json
 import random
 import asyncio
@@ -14,9 +15,7 @@ async def read_data(
     return data
 
 
-async def fetch_event(
-    event_id: str, session: ClientSession | None = None
-) -> dict[str, str]:
+async def fetch_event(event_id: str, session: ClientSession | None = None) -> dict[str, str]:
     json_data = await read_data()
 
     try:

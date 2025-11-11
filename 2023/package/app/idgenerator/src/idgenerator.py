@@ -1,3 +1,4 @@
+from __future__ import annotations
 import random
 import string
 import secrets  # To generate cryptographic safe passwords
@@ -17,9 +18,7 @@ def generate_password(length: int = 6) -> str:
         pwd = ""
         for i in range(length):
             pwd += "".join(
-                secrets.choice(
-                    string.ascii_letters + string.digits + string.punctuation
-                )
+                secrets.choice(string.ascii_letters + string.digits + string.punctuation)
             )
         if (
             (any(char.isupper() for char in pwd))

@@ -1,3 +1,4 @@
+from __future__ import annotations
 from flask import Flask
 from flask.wrappers import Response
 from operations import get_channel

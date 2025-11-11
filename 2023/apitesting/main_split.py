@@ -1,3 +1,4 @@
+from __future__ import annotations
 from fastapi import Depends, FastAPI, HTTPException
 from operations import (
     Base,

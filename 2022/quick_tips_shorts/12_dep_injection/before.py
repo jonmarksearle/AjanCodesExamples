@@ -1,3 +1,6 @@
+from __future__ import annotations
+
+
 class StripePaymentHandler:
     def handle_payment(self, amount: int) -> None:
         print(f"Charging ${amount / 100:.2f} using Stripe")

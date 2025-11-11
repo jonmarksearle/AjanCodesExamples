@@ -1,3 +1,4 @@
+from __future__ import annotations
 from commands.show_files import show_files
 from dictionary import DataDictionary
 from events import clear_event_listeners, register_event

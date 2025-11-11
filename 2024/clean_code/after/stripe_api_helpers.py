@@ -1,3 +1,4 @@
+from __future__ import annotations
 import os
 from datetime import datetime, timedelta
 
@@ -32,9 +33,7 @@ def get_application_fee(payment_intent: stripe.PaymentIntent) -> int:
     if not charge:
         raise ValueError(f"Charge with id {charge_id} not found.")
 
-    balance_transaction = stripe.BalanceTransaction.retrieve(
-        charge["balance_transaction"]
-    )
+    balance_transaction = stripe.BalanceTransaction.retrieve(charge["balance_transaction"])
     if not balance_transaction:
         raise ValueError("Balance transaction not found.")
 

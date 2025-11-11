@@ -1,3 +1,4 @@
+from __future__ import annotations
 from events import clear_event_listeners, events, register_event
 
 

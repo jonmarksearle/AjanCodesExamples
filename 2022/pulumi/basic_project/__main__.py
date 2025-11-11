@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 """A Google Cloud Python Pulumi program"""
 
 import pulumi
@@ -34,9 +36,7 @@ def main() -> None:
 
     pulumi.export(
         "bucket_endpoint",
-        pulumi.Output.concat(
-            "http://storage.googleapis.com/", bucket.id, "/", bucketObject.name
-        ),
+        pulumi.Output.concat("http://storage.googleapis.com/", bucket.id, "/", bucketObject.name),
     )
 
 

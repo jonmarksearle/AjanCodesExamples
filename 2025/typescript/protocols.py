@@ -1,3 +1,4 @@
+from __future__ import annotations
 from typing import Protocol
 
 
@@ -21,6 +22,4 @@ def start_trip(vehicle: Vehicle):
 
 
 my_car = Car(120)
-start_trip(
-    my_car
-)  # ✅ Works fine, even though Car didn't explicitly declare it implements Vehicle
+start_trip(my_car)  # ✅ Works fine, even though Car didn't explicitly declare it implements Vehicle

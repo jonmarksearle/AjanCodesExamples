@@ -1,3 +1,4 @@
+from __future__ import annotations
 from src.controller.controller import Controller
 from src.controller.events import register_event
 from src.view.view import View

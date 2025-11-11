@@ -1,3 +1,4 @@
+from __future__ import annotations
 import os
 
 from bragir.constants import BLACKLISTED_FILES

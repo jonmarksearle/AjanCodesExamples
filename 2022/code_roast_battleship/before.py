@@ -1,3 +1,4 @@
+from __future__ import annotations
 # Battleship Attempt 2
 
 # Imports
@@ -119,10 +120,7 @@ class Game(object):
         self.player_guesses()
 
         # I first did -1 here and spread out in the code. Very bad and confusing.
-        if (
-            self.board[self.guess_row][self.guess_col]
-            == self.board[self.ship_row][self.ship_col]
-        ):
+        if self.board[self.guess_row][self.guess_col] == self.board[self.ship_row][self.ship_col]:
             # if self.guess_row == self.ship_row and self.guess_col == self.ship_col:
             return True
         else:
@@ -154,9 +152,7 @@ class Game(object):
         if self.game_logic() == True:
             self.board[self.ship_row][self.ship_col] = "S"
             self.print_board(self.board)
-            print(
-                "Congratulations! Player {} sank the ship!".format(self.current_player)
-            )
+            print("Congratulations! Player {} sank the ship!".format(self.current_player))
         else:
             print("Game over! Player {} has lost!".format(self.current_player))
             self.print_board(self.board)

@@ -1,3 +1,4 @@
+from __future__ import annotations
 import pandas as pd
 from dictionary import DataDictionary
 from events import register_event

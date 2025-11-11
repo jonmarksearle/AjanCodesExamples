@@ -1,3 +1,4 @@
+from __future__ import annotations
 import asyncio
 import math
 from openai import AsyncOpenAI
@@ -10,9 +11,7 @@ from tip_3.timer import timer
 
 
 @rate_limit(max_calls=10, period=10)
-async def send_request_async(
-    query: str, model: OpenAIModels, client: AsyncOpenAI
-) -> str | None:
+async def send_request_async(query: str, model: OpenAIModels, client: AsyncOpenAI) -> str | None:
     response = await client.chat.completions.create(
         model=model.value,
         messages=[

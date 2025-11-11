@@ -1,3 +1,4 @@
+from __future__ import annotations
 from pymilvus import Collection, CollectionSchema, DataType, FieldSchema, connections
 
 

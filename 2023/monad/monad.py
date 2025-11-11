@@ -39,12 +39,8 @@ def main() -> None:
     # Associativity
     # m.bind(f).bind(g) == m.bind(lambda x: f(x).bind(g))
     assert (
-        monad.bind(lambda x: Monad(add_one(x)))
-        .bind(lambda x: Monad(multiply_by_two(x)))
-        .value
-        == monad.bind(
-            lambda x: Monad(add_one(x)).bind(lambda x: Monad(multiply_by_two(x)))
-        ).value
+        monad.bind(lambda x: Monad(add_one(x))).bind(lambda x: Monad(multiply_by_two(x))).value
+        == monad.bind(lambda x: Monad(add_one(x)).bind(lambda x: Monad(multiply_by_two(x)))).value
     )
 
 

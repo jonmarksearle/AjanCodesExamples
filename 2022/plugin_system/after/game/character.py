@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 """Represents a basic game character."""
 
 from typing import Protocol

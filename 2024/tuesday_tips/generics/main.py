@@ -1,3 +1,4 @@
+from __future__ import annotations
 from stack import Stack
 from numeric_stack import NumericStack
 

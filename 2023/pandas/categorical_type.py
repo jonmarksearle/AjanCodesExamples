@@ -1,3 +1,4 @@
+from __future__ import annotations
 from pathlib import Path
 
 import pandas as pd
@@ -20,9 +21,7 @@ def calculate_memory_usage(df_input: pd.DataFrame) -> pd.Series:
     return memory_usage
 
 
-def convert_to_categorical(
-    df_to_convert: pd.DataFrame, columns: list[str]
-) -> pd.DataFrame:
+def convert_to_categorical(df_to_convert: pd.DataFrame, columns: list[str]) -> pd.DataFrame:
     """Converts all the specified columns of a dataframe to categorical types."""
 
     df_out = df_to_convert.copy()

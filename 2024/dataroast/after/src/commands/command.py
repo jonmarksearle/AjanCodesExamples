@@ -1,3 +1,4 @@
+from __future__ import annotations
 from dataclasses import dataclass
 
 from commands.factory import cmd_exists, execute_cmd

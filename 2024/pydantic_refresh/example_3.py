@@ -58,8 +58,9 @@ class User(BaseModel):
         try:
             return op[type(v)](v)
         except (KeyError, ValueError):
+            allowed: list[str] = [x.name for x in Role]
             raise ValueError(
-                f"Role is invalid, please use one of the following: {', '.join([x.name for x in Role])}"
+                f"Role is invalid, please use one of the following: {', '.join(allowed)}"
             )
 
     @model_validator(mode="before")

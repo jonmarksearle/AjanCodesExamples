@@ -15,7 +15,7 @@ class User(BaseModel):
     model_config = {
         "extra": "forbid",
     }
-    __users__ = []
+    __users__: list["User"] = []
     name: str = Field(..., description="Name of the user")
     email: EmailStr = Field(..., description="Email address of the user")
     friends: list[UUID4] = Field(default_factory=list, max_items=500, description="List of friends")

@@ -27,3 +27,7 @@ name = "ArjanCodes"
 
 [dependency-groups]
 dev = ["deptry >=0.14.2, <0.15.0", "mypy >=1.6.1, <2.0.0", "pytest >=8.0.0, <9.0", "ruff >=0.1.3, <0.2.0"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+pythonpath = ["."]

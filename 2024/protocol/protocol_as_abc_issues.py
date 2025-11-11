@@ -1,5 +1,5 @@
 from __future__ import annotations
-from typing import Protocol
+from typing import Protocol, runtime_checkable
 from abc import ABC, abstractmethod
 from pickle import dumps as pickle_dumps, loads as pickle_loads
 from json import dumps as json_dumps, loads as json_loads
@@ -42,11 +42,13 @@ class JSONHandler(SerializedFileHandler):
         return json_loads(data.decode())
 
 
+@runtime_checkable
 class Writable(Protocol):
     def write(self, data: dict) -> None:
         """This method should write dictionary data."""
 
 
+@runtime_checkable
 class Readable(Protocol):
     def read(self) -> dict:
         """This method should return a dictionary."""

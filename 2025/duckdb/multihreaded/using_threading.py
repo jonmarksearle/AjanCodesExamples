@@ -7,7 +7,7 @@ def load_data(db_path: str, csv_path: str) -> None:
     """Load data from a CSV file into a DuckDB table."""
     with duckdb.connect(database=db_path, read_only=False) as conn:
         # Read data from CSV into a relation
-        relation = conn.read_csv(csv_path)
+        conn.read_csv(csv_path)
 
         # Create a table from the relation if it doesn't exist
         conn.execute("CREATE TABLE IF NOT EXISTS employees AS SELECT * FROM relation")

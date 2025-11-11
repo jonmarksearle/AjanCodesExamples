@@ -14,7 +14,7 @@ def main() -> None:
     """
 
     with duckdb.connect() as conn:
-        employees = conn.read_csv("data/employees.csv")
+        conn.read_csv("data/employees.csv")
         result_df = conn.execute(query).fetchdf()
 
     print("3 records with a high salary per year:")

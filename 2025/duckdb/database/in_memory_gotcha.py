@@ -14,7 +14,7 @@ DATA: dict[str, list[int | str]] = {
 
 def main() -> None:
     # Create a sample DataFrame
-    df = pd.DataFrame(DATA)
+    pd.DataFrame(DATA)
 
     with duckdb.connect() as conn:
         conn.sql("CREATE TABLE my_table AS SELECT * FROM df")

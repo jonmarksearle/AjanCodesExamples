@@ -8,7 +8,7 @@ def main() -> None:
 
     with duckdb.connect(database=db_path, read_only=False) as conn:
         # Read data from CSV file into a relation
-        employees = conn.read_csv("data/employees.csv")
+        conn.read_csv("data/employees.csv")
 
         # # Insert a new record into the employees table
         # conn.execute("INSERT INTO employees VALUES ('Alice', 'Manager', 5000)")

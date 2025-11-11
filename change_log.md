@@ -804,3 +804,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:38:06+11:00
 Action: Gates and fixes for ./2023/apitesting/.venv/lib/python3.11/site-packages/_pytest/config
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:38:07+11:00
+Action: Gates and fixes for ./2023/apitesting/.venv/lib/python3.11/site-packages/_pytest/mark
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

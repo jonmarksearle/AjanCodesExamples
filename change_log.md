@@ -1452,3 +1452,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:40:53+11:00
 Action: Gates and fixes for ./2024/debug_fastapi/src
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:40:53+11:00
+Action: Gates and fixes for ./2024/debug_fastapi/src/routers
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

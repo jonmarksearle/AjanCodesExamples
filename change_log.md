@@ -480,3 +480,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:35:22+11:00
 Action: Gates and fixes for ./2022/pulumi/cloud_run
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:35:23+11:00
+Action: Gates and fixes for ./2022/pulumi/cloud_run/app
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

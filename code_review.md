@@ -1,3 +1,11 @@
+# Violation summary
+Top 5 counts:
+- 754 Missing one-line docstring for 'main'
+- 462 Function 'main' too long
+- 248 Missing type hints on return type in 'main'
+- 206 Missing type hints on return type in '__init__'
+- 188 Missing one-line docstring for '__init__'
+
 # Code Review Report (standards violations only)
 
 Standards source: /home/jon/Work/CODE_STANDARDS.md

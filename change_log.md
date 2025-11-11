@@ -324,3 +324,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:34:52+11:00
 Action: Gates and fixes for ./2022/facade/with_controller
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:34:52+11:00
+Action: Gates and fixes for ./2022/facade/with_controller/iot
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

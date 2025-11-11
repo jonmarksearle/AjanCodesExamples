@@ -272,3 +272,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:34:44+11:00
 Action: Gates and fixes for ./2022/datascience_tips/before
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:34:45+11:00
+Action: Gates and fixes for ./2022/datascience_tips/before/src
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

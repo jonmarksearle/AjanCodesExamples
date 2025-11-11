@@ -9532,3 +9532,109 @@ Standards consulted: /home/jon/Work/CODE_STANDARDS.md
   - Minimal fix: Move imports to the top of the file (after docstring).
 - Ruff F841: Local variable `rest` is assigned to but never used (line 68)
   - Minimal fix: Remove unused variable or replace with underscore (_).
+
+## Project: 2023 (tool findings)
+
+Standards consulted: /home/jon/Work/CODE_STANDARDS.md
+
+## Tool Findings: Ruff
+
+### /home/jon/Work/AjanCodesExamples/2023/dunder/p4_context_manager.py
+- Ruff F821: Undefined name `connect` (line 12)
+  - Minimal fix: Apply Ruff recommendation to resolve this issue.
+
+### /home/jon/Work/AjanCodesExamples/2023/gildedrose/after/texttest_fixture.py
+- Ruff F403: `from gilded_rose import *` used; unable to detect undefined names (line 5)
+  - Minimal fix: Apply Ruff recommendation to resolve this issue.
+- Ruff F405: `Item` may be undefined, or defined from star imports (line 10)
+  - Minimal fix: Apply Ruff recommendation to resolve this issue.
+- Ruff F405: `Item` may be undefined, or defined from star imports (line 11)
+  - Minimal fix: Apply Ruff recommendation to resolve this issue.
+- Ruff F405: `Item` may be undefined, or defined from star imports (line 12)
+  - Minimal fix: Apply Ruff recommendation to resolve this issue.
+- Ruff F405: `Item` may be undefined, or defined from star imports (line 13)
+  - Minimal fix: Apply Ruff recommendation to resolve this issue.
+- Ruff F405: `Item` may be undefined, or defined from star imports (line 14)
+  - Minimal fix: Apply Ruff recommendation to resolve this issue.
+- Ruff F405: `Item` may be undefined, or defined from star imports (line 15)
+  - Minimal fix: Apply Ruff recommendation to resolve this issue.
+- Ruff F405: `Item` may be undefined, or defined from star imports (line 16)
+  - Minimal fix: Apply Ruff recommendation to resolve this issue.
+- Ruff F405: `Item` may be undefined, or defined from star imports (line 17)
+  - Minimal fix: Apply Ruff recommendation to resolve this issue.
+- Ruff F405: `Item` may be undefined, or defined from star imports (line 18)
+  - Minimal fix: Apply Ruff recommendation to resolve this issue.
+- Ruff F405: `GildedRose` may be undefined, or defined from star imports (line 32)
+  - Minimal fix: Apply Ruff recommendation to resolve this issue.
+
+### /home/jon/Work/AjanCodesExamples/2023/gildedrose/before/texttest_fixture.py
+- Ruff F403: `from gilded_rose import *` used; unable to detect undefined names (line 5)
+  - Minimal fix: Apply Ruff recommendation to resolve this issue.
+- Ruff F405: `Item` may be undefined, or defined from star imports (line 10)
+  - Minimal fix: Apply Ruff recommendation to resolve this issue.
+- Ruff F405: `Item` may be undefined, or defined from star imports (line 11)
+  - Minimal fix: Apply Ruff recommendation to resolve this issue.
+- Ruff F405: `Item` may be undefined, or defined from star imports (line 12)
+  - Minimal fix: Apply Ruff recommendation to resolve this issue.
+- Ruff F405: `Item` may be undefined, or defined from star imports (line 13)
+  - Minimal fix: Apply Ruff recommendation to resolve this issue.
+- Ruff F405: `Item` may be undefined, or defined from star imports (line 14)
+  - Minimal fix: Apply Ruff recommendation to resolve this issue.
+- Ruff F405: `Item` may be undefined, or defined from star imports (line 15)
+  - Minimal fix: Apply Ruff recommendation to resolve this issue.
+- Ruff F405: `Item` may be undefined, or defined from star imports (line 16)
+  - Minimal fix: Apply Ruff recommendation to resolve this issue.
+- Ruff F405: `Item` may be undefined, or defined from star imports (line 17)
+  - Minimal fix: Apply Ruff recommendation to resolve this issue.
+- Ruff F405: `Item` may be undefined, or defined from star imports (line 18)
+  - Minimal fix: Apply Ruff recommendation to resolve this issue.
+- Ruff F405: `GildedRose` may be undefined, or defined from star imports (line 32)
+  - Minimal fix: Apply Ruff recommendation to resolve this issue.
+
+### /home/jon/Work/AjanCodesExamples/2023/jupyter/nb0_getting_started_with_notebooks.ipynb
+- Ruff F821: Undefined name `Out` (line 1)
+  - Minimal fix: Apply Ruff recommendation to resolve this issue.
+
+### /home/jon/Work/AjanCodesExamples/2023/package/app/idgenerator/__init__.py
+- Ruff F401: `.src.idgenerator.generate_password` imported but unused; consider removing, adding to `__all__`, or using a redundant alias (line 3)
+  - Minimal fix: Remove unused import or use it; prefer explicit imports.
+- Ruff F401: `.src.idgenerator.generate_guid` imported but unused; consider removing, adding to `__all__`, or using a redundant alias (line 4)
+  - Minimal fix: Remove unused import or use it; prefer explicit imports.
+- Ruff F401: `.src.idgenerator.generate_object_id` imported but unused; consider removing, adding to `__all__`, or using a redundant alias (line 5)
+  - Minimal fix: Remove unused import or use it; prefer explicit imports.
+- Ruff F401: `.src.idgenerator.generate_pin_number` imported but unused; consider removing, adding to `__all__`, or using a redundant alias (line 6)
+  - Minimal fix: Remove unused import or use it; prefer explicit imports.
+- Ruff F401: `.src.idgenerator.generate_credit_card_number` imported but unused; consider removing, adding to `__all__`, or using a redundant alias (line 7)
+  - Minimal fix: Remove unused import or use it; prefer explicit imports.
+
+### /home/jon/Work/AjanCodesExamples/2023/shellroast/after/src/main.py
+- Ruff E402: Module level import not at top of file (line 10)
+  - Minimal fix: Move imports to the top of the file (after docstring).
+- Ruff E402: Module level import not at top of file (line 12)
+  - Minimal fix: Move imports to the top of the file (after docstring).
+- Ruff E402: Module level import not at top of file (line 13)
+  - Minimal fix: Move imports to the top of the file (after docstring).
+- Ruff E402: Module level import not at top of file (line 24)
+  - Minimal fix: Move imports to the top of the file (after docstring).
+
+### /home/jon/Work/AjanCodesExamples/2023/shellroast/before/src/UtilPackage/__init__.py
+- Ruff F401: `.Shell.Command` imported but unused; consider removing, adding to `__all__`, or using a redundant alias (line 2)
+  - Minimal fix: Remove unused import or use it; prefer explicit imports.
+- Ruff F401: `.Shell.Shell` imported but unused; consider removing, adding to `__all__`, or using a redundant alias (line 2)
+  - Minimal fix: Remove unused import or use it; prefer explicit imports.
+- Ruff F401: `.UtilFuncs.LoadConfig` imported but unused; consider removing, adding to `__all__`, or using a redundant alias (line 3)
+  - Minimal fix: Remove unused import or use it; prefer explicit imports.
+- Ruff F403: `from .Algorithms import *` used; unable to detect undefined names (line 4)
+  - Minimal fix: Apply Ruff recommendation to resolve this issue.
+
+### /home/jon/Work/AjanCodesExamples/2023/shellroast/before/src/main.py
+- Ruff E402: Module level import not at top of file (line 12)
+  - Minimal fix: Move imports to the top of the file (after docstring).
+- Ruff E402: Module level import not at top of file (line 13)
+  - Minimal fix: Move imports to the top of the file (after docstring).
+- Ruff E402: Module level import not at top of file (line 14)
+  - Minimal fix: Move imports to the top of the file (after docstring).
+- Ruff F821: Undefined name `DecoderName` (line 111)
+  - Minimal fix: Apply Ruff recommendation to resolve this issue.
+- Ruff F821: Undefined name `CONFIG` (line 121)
+  - Minimal fix: Apply Ruff recommendation to resolve this issue.

@@ -812,3 +812,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:38:07+11:00
 Action: Gates and fixes for ./2023/apitesting/.venv/lib/python3.11/site-packages/annotated_types
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:38:08+11:00
+Action: Gates and fixes for ./2023/apitesting/.venv/lib/python3.11/site-packages/anyio
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

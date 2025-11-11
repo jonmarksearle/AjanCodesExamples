@@ -2052,3 +2052,7 @@ Commands: ruff format/check, mypy, pytest
 Time: 2025-11-12T02:03:10+11:00
 Action: Gates and fixes for ./2024/tuesday_tips/fastapi_custom_exceptions/skypulse/app/core
 Commands: ruff format/check, mypy, pytest
+---
+Time: 2025-11-12T02:03:11+11:00
+Action: Gates and fixes for ./2024/tuesday_tips/fastapi_custom_exceptions/skypulse/app/crud
+Commands: ruff format/check, mypy, pytest

@@ -1000,3 +1000,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:38:44+11:00
 Action: Gates and fixes for ./2023/apitesting/.venv/lib/python3.11/site-packages/pluggy
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:38:44+11:00
+Action: Gates and fixes for ./2023/apitesting/.venv/lib/python3.11/site-packages/pydantic
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

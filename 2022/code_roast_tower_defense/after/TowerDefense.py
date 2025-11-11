@@ -370,7 +370,7 @@ class StickyButton(MyButton):
 
     def pressed(self):
         global displayTower
-        if displayTower.stickyTarget == False:
+        if not displayTower.stickyTarget:
             displayTower.stickyTarget = True
         else:
             displayTower.stickyTarget = False
@@ -419,7 +419,7 @@ class Infoboard:
         self.canvas.delete(ALL)  # clear the screen
         self.canvas.create_image(0, 0, image=self.image, anchor=NW)
         self.currentButtons = []
-        if displayTower == None:
+        if displayTower is None:
             return
 
         self.towerImage = ImageTk.PhotoImage(
@@ -473,7 +473,7 @@ class Infoboard:
             )
 
             self.currentButtons[displayTower.targetList].paint(self.canvas)
-            if displayTower.stickyTarget == True:
+            if displayTower.stickyTarget:
                 self.currentButtons[4].paint(self.canvas)
 
     def displayGeneric(self):
@@ -822,7 +822,7 @@ class TargetingTower(ShootingTower):
         self.checkList = monstersListList[self.targetList]
         if self.ticks != 20 / self.bulletsPerSecond:
             self.ticks += 1
-        if self.stickyTarget == False:
+        if not self.stickyTarget:
             for i in range(len(self.checkList)):
                 if (self.range + blockSize / 2) ** 2 >= (self.x - self.checkList[i].x) ** 2 + (
                     self.y - self.checkList[i].y
@@ -839,7 +839,7 @@ class TargetingTower(ShootingTower):
                     self.ticks = 0
             else:
                 self.target = None
-        elif self.stickyTarget == True:
+        elif self.stickyTarget:
             for i in range(len(self.checkList)):
                 if (self.range + blockSize / 2) ** 2 >= (self.x - self.checkList[i].x) ** 2 + (
                     self.y - self.checkList[i].y
@@ -1128,7 +1128,7 @@ class Block(object):
         self.axis = blockSize / 2
 
     def hoveredOver(self, click, game):
-        if click == True:
+        if click:
             global towerGrid
             global money
             if towerGrid[self.gridx][self.gridy]:
@@ -1139,7 +1139,7 @@ class Block(object):
                     game.infoboard.displaySpecific()
             elif (
                 selectedTower != "<None>"
-                and self.canPlace == True
+                and self.canPlace
                 and money >= towerCost[selectedTower]
             ):
                 self.towerType = globals()[towerDictionary[selectedTower]]

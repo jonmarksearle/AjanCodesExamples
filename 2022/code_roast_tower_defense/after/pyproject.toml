@@ -1,0 +1,12 @@
+[tool.ruff]
+fix = true
+line-length = 100
+
+[tool.mypy]
+ignore_missing_imports = true
+pretty = true
+show_error_codes = true
+python_version = "3.13"
+
+[tool.pytest.ini_options]
+addopts = "-q"

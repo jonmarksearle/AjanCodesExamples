@@ -236,3 +236,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:34:40+11:00
 Action: Gates and fixes for ./2022/dash_tutorial/part2/src/data
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:34:41+11:00
+Action: Gates and fixes for ./2022/dash_tutorial/part3
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

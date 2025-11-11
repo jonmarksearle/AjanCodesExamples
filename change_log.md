@@ -920,3 +920,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:38:31+11:00
 Action: Gates and fixes for ./2023/apitesting/.venv/lib/python3.11/site-packages/greenlet/tests
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:38:32+11:00
+Action: Gates and fixes for ./2023/apitesting/.venv/lib/python3.11/site-packages/h11
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

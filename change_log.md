@@ -520,3 +520,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:35:33+11:00
 Action: Gates and fixes for ./2022/quick_tips_shorts/04_keyword_args
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:35:34+11:00
+Action: Gates and fixes for ./2022/quick_tips_shorts/05_type_alias
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

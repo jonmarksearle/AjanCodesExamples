@@ -2164,3 +2164,17 @@ Commands: ruff format/check, mypy, pytest
 Time: 2025-11-12T02:03:29+11:00
 Action: Gates and fixes for ./2024/weird_things
 Commands: ruff format/check, mypy, pytest
+---
+Time: $(date -Iseconds)
+Action: Regenerate code_review.md with violations only
+Commands:
+- Create fresh code_review.md header
+- Iterate project folders; append only violating files
+- Commit after each project
+---
+Time: 2025-11-12T02:16:14+11:00
+Action: Append code review for project 2022
+Commands:
+- cat << 'EOF' >> code_review.md (project block)
+- git add code_review.md change_log.md
+- git commit -m "docs(review): add violations for 2022"

@@ -984,3 +984,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:38:41+11:00
 Action: Gates and fixes for ./2023/apitesting/.venv/lib/python3.11/site-packages/packaging/licenses
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:38:42+11:00
+Action: Gates and fixes for ./2023/apitesting/.venv/lib/python3.11/site-packages/pathspec
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

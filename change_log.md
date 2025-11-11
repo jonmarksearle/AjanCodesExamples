@@ -296,3 +296,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:34:48+11:00
 Action: Gates and fixes for ./2022/even_more_code_smells/before
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:34:48+11:00
+Action: Gates and fixes for ./2022/even_more_code_smells/before/pos
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

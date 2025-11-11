@@ -492,3 +492,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:35:24+11:00
 Action: Gates and fixes for ./2022/pulumi/cloud_run_v2/app
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:35:26+11:00
+Action: Gates and fixes for ./2022/pydantic_example
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

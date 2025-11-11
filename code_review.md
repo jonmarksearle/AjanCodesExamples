@@ -1,12 +1,30 @@
 # Violation summary
-Top 5 counts:
+Top 25 counts:
 - 754 Missing one-line docstring for 'main'
 - 462 Function 'main' too long
 - 248 Missing type hints on return type in 'main'
 - 206 Missing type hints on return type in '__init__'
 - 188 Missing one-line docstring for '__init__'
-
-# Code Review Report (standards violations only)
+- 126 Missing 'from __future__ import annotations' at module top
+- 74 Missing type hints on return type in 'update'
+- 68 Missing type hints on return type in 'do_export'
+- 56 Import not at top of file
+- 54 Function '__init__' too long
+- 42 Nested function 'wrapper' detected
+- 40 Missing type hints on return type in 'prepare_export'
+- 36 Missing one-line docstring for 'update'
+- 36 Missing type hints on params: canvas, return type in 'paint'
+- 32 Function 'update' too long
+- 28 Missing type hints on return type in 'generate_id'
+- 28 Missing type hints on params: x, y, gridx, gridy, return type in '__init__'
+- 28 Missing type hints on params: distance, return type in '__init__'
+- 28 Missing one-line docstring for 'render'
+- 26 Missing one-line docstring for 'run'
+- 26 Function 'render' too long
+- 24 Missing one-line docstring for 'create_ui'
+- 24 Missing type hints on return type in 'setup_logging'
+- 24 Missing one-line docstring for 'wrapper'
+- 22 Missing type hints on return type in 'run'
 
 Standards source: /home/jon/Work/CODE_STANDARDS.md
 Generated: 2025-11-12T02:17:44+11:00

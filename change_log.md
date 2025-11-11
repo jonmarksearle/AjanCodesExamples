@@ -572,3 +572,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:35:48+11:00
 Action: Gates and fixes for ./2022/quick_tips_shorts/17_money
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:35:49+11:00
+Action: Gates and fixes for ./2022/quick_tips_shorts/18_localvar
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

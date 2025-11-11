@@ -32,3 +32,7 @@ Action: Fix future-import pass and rerun ruff/mypy/pytest with unsafe fixes
 Time: 2025-11-12T01:34:10+11:00
 Action: Gates and fixes for ./2022/ab_testing
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:34:12+11:00
+Action: Gates and fixes for ./2022/ab_testing/from_config
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

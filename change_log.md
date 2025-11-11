@@ -508,3 +508,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:35:30+11:00
 Action: Gates and fixes for ./2022/quick_tips_shorts/01_catch_all_exceptions
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:35:31+11:00
+Action: Gates and fixes for ./2022/quick_tips_shorts/02_property
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

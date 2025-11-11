@@ -1656,3 +1656,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:41:57+11:00
 Action: Gates and fixes for ./2025/coupling-hard
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:41:58+11:00
+Action: Gates and fixes for ./2025/dataclasses
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

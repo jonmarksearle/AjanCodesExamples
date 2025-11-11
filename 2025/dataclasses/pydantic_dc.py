@@ -28,13 +28,13 @@ class Author(BaseModel):
 
 def main() -> None:
     # Valid input
-    book = Book(title="1984", pages=328)  # pages will be converted to int
+    Book(title="1984", pages=328)  # pages will be converted to int
 
     # print(book.model_dump())  # {'title': '1984', 'pages': 328}
 
     # Invalid input – will raise a ValidationError
     try:
-        bad_book = Book(title="The Hobbit", pages="three hundred")
+        Book(title="The Hobbit", pages="three hundred")
     except ValidationError as e:
         print(e)
 

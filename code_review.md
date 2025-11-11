@@ -16606,3 +16606,1426 @@ Standards consulted: /home/jon/Work/CODE_STANDARDS.md
 ### 2024/weird_things/8_for_else_clause.py
 - Violation: Missing one-line docstring for 'check_element_existence' (line 4)
   - Minimal fix: Add a concise one-line docstring describing behaviour.
+
+## Project: 2025
+
+Standards consulted: /home/jon/Work/CODE_STANDARDS.md
+
+### 2025/abstraction/abstraction_abc/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/abstraction/abstraction_abc/filters/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/abstraction/abstraction_abc/filters/grayscale.py
+- Violation: Missing one-line docstring for 'apply' (line 17)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/abstraction/abstraction_abc/filters/invert.py
+- Violation: Missing one-line docstring for 'apply' (line 15)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/abstraction/abstraction_abc/main.py
+- Violation: Missing one-line docstring for 'main' (line 7)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/abstraction/abstraction_abc/process_img.py
+- Violation: Missing one-line docstring for 'process_img' (line 6)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/abstraction/abstraction_callable/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/abstraction/abstraction_callable/filters/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/abstraction/abstraction_callable/filters/grayscale.py
+- Violation: Missing one-line docstring for 'apply_grayscale' (line 5)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/abstraction/abstraction_callable/filters/sepia.py
+- Violation: Function 'apply_sepia' too long (15 > 10) (lines 5-19)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'apply_sepia' (line 5)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/abstraction/abstraction_callable/main.py
+- Violation: Missing one-line docstring for 'make_grayscale_filter' (line 10)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'filter_func' detected (line 11)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Missing one-line docstring for 'make_invert_filter' (line 19)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'filter_func' detected (line 20)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Missing one-line docstring for 'filter_func' (line 20)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'main' (line 31)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/abstraction/abstraction_none/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/abstraction/abstraction_none/filters/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/abstraction/abstraction_none/filters/grayscale.py
+- Violation: Missing one-line docstring for 'apply' (line 15)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/abstraction/abstraction_none/main.py
+- Violation: Missing one-line docstring for 'main' (line 7)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/abstraction/abstraction_none/process_img.py
+- Violation: Function 'process_img' too long (13 > 10) (lines 9-21)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'process_img' (line 9)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/abstraction/abstraction_protocol/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/abstraction/abstraction_protocol/filters/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/abstraction/abstraction_protocol/filters/grayscale.py
+- Violation: Missing one-line docstring for 'apply' (line 15)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/abstraction/abstraction_protocol/filters/invert.py
+- Violation: Missing one-line docstring for 'apply' (line 15)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/abstraction/abstraction_protocol/main.py
+- Violation: Missing one-line docstring for 'main' (line 7)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/abstraction/abstraction_protocol/process_img.py
+- Violation: Missing one-line docstring for 'process_img' (line 16)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/aidesign/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/aidesign/chain_of_responsibility.py
+- Violation: Missing one-line docstring for 'handle_flight' (line 122)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'handle_hotel' too long (11 > 10) (lines 130-140)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'handle_hotel' (line 130)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'handle_activities' (line 143)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'plan_trip' too long (13 > 10) (lines 154-166)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'plan_trip' (line 154)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'plan_trip' (line 154)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'main' (line 174)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/aidesign/observer.py
+- Violation: Missing one-line docstring for 'notify' (line 36)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'notify' too long (14 > 10) (lines 47-60)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'notify' (line 47)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'run_with_observers' too long (22 > 10) (lines 68-89)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'run_with_observers' (line 68)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'main' too long (13 > 10) (lines 110-122)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'main' (line 110)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'main' (line 110)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/aidesign/strategy.py
+- Violation: Missing one-line docstring for 'professional_agent' (line 39)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'fun_agent' (line 51)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'budget_agent' (line 63)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'run_travel_strategy' too long (13 > 10) (lines 80-92)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'run_travel_strategy' (line 80)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'run_travel_strategy' (line 80)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'main' too long (11 > 10) (lines 100-110)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'main' (line 100)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'main' (line 100)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/anti/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/anti/abstraction.py
+- Violation: Missing one-line docstring for 'to_json' (line 15)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'to_json' (line 33)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'main' too long (16 > 10) (lines 80-95)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 80)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/anti/data_processing.py
+- Violation: Function 'normalize_columns' too long (11 > 10) (lines 10-20)
+  - Minimal fix: Split into focused helpers; use early returns.
+### 2025/anti/decorator_inject_before.py
+- Violation: Missing one-line docstring for 'inject_config' (line 13)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'decorator' detected (line 14)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Missing one-line docstring for 'decorator' (line 14)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'wrapper' detected (line 16)
+  - Minimal fix: Lift helper to module level; keep functions small.
+### 2025/anti/exception_control_flow_after.py
+- Violation: Missing one-line docstring for 'get_weather_forecast' (line 25)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'main' (line 34)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/anti/exception_control_flow_before.py
+- Violation: Missing one-line docstring for 'get_weather_forecast' (line 25)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'main' (line 35)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/anti/hardcoded_after.py
+- Violation: Function 'get_translations' too long (15 > 10) (lines 27-41)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'get_translations' (line 27)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on params: nrows, return type in 'load_data' (line 56)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/anti/inappropriate_intimacy.py
+- Violation: Missing one-line docstring for 'to_json' (line 15)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'main' (line 56)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/anti/overengineering_after.py
+- Violation: Missing one-line docstring for 'export_to_csv' (line 16)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'export_to_json' (line 24)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'main' (line 49)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/anti/overengineering_before.py
+- Violation: Missing one-line docstring for 'export' (line 24)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'export' (line 35)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'get_exporter' (line 50)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'main' (line 59)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/anti/overriding_new_after.py
+- Violation: Missing one-line docstring for 'get_payment_method' (line 22)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'main' (line 37)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'main' (line 37)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/anti/overriding_new_before.py
+- Violation: Missing type hints on params: cls, return type in '__new__' (line 5)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for '__new__' (line 5)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/anti/static_methods_after.py
+- Violation: Function 'main' too long (14 > 10) (lines 7-20)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 7)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/anti/static_methods_before.py
+- Violation: Function 'normalize_columns' too long (11 > 10) (lines 13-23)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Function 'main' too long (14 > 10) (lines 31-44)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 31)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/brittle/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/brittle/contradicting.py
+- Violation: Function 'main' too long (12 > 10) (lines 30-41)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 30)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/brittle/returning_none.py
+- Violation: Function 'get_users' too long (21 > 10) (lines 37-57)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'get_users' (line 37)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'main' too long (23 > 10) (lines 68-90)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 68)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/brittle/type_logic.py
+- Violation: Function 'process_content' too long (29 > 10) (lines 10-38)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on params: content, return type in 'process_content' (line 10)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'process_content' (line 10)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'main' too long (28 > 10) (lines 41-68)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 41)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/builder/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/builder/htmlbuilder.py
+- Violation: Function 'render' too long (15 > 10) (lines 12-26)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'render' (line 12)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/builder/main.py
+- Violation: Function 'main' too long (21 > 10) (lines 6-26)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 6)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/builder/viewer.py
+- Violation: Function '_serve' too long (12 > 10) (lines 18-29)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for '_serve' (line 18)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/context/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/context/before.py
+- Violation: Missing one-line docstring for 'render_article' (line 10)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'main' too long (14 > 10) (lines 21-34)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 21)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/context/context_v1.py
+- Violation: Missing one-line docstring for 'render_article' (line 25)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'main' too long (19 > 10) (lines 41-59)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 41)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/context/context_v2.py
+- Violation: Missing one-line docstring for 'render_article' (line 39)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'publish_article' (line 54)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'main' too long (17 > 10) (lines 68-84)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 68)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/context/db.py
+- Violation: Missing one-line docstring for 'init_db' (line 23)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'db_session' (line 36)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/coupling-hard/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/coupling-hard/content_coupling_after.py
+- Violation: Missing one-line docstring for 'withdraw' (line 17)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'main' (line 51)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/coupling-hard/content_coupling_before.py
+- Violation: Missing one-line docstring for 'withdraw' (line 17)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'main' (line 48)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/coupling-hard/global_coupling_after.py
+- Violation: Missing one-line docstring for '_make_request' (line 14)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'main' (line 44)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/coupling-hard/global_coupling_before.py
+- Violation: Missing one-line docstring for 'make_request' (line 11)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/coupling-hard/global_coupling_data_coupling.py
+- Violation: Function 'make_request' too long (18 > 10) (lines 11-28)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'make_request' (line 11)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/coupling-hard/global_coupling_problem.py
+- Violation: Missing one-line docstring for '_make_request' (line 14)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'send_invoice' (line 51)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'main' (line 63)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/coupling-hard/stamp_coupling_after.py
+- Violation: Function 'main' too long (11 > 10) (lines 42-52)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 42)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/coupling-hard/stamp_coupling_before.py
+- Violation: Function 'main' too long (11 > 10) (lines 35-45)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 35)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/dataclasses/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/dataclasses/fastapi_example.py
+- Violation: Missing type hints on return type in 'create_book' (line 26)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'get_book' (line 33)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'list_books' (line 40)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/dataclasses/fastapi_model_example.py
+- Violation: Missing type hints on return type in 'create_book' (line 51)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'get_book' (line 58)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'list_books' (line 66)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/dataclasses/fastapi_model_example_v2.py
+- Violation: Missing type hints on return type in 'create_book' (line 55)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'get_book' (line 62)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'list_books' (line 70)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/dataclasses/fastapi_sqlalchemy.py
+- Violation: Missing type hints on return type in 'get_db' (line 63)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'get_db' (line 63)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'create_book' (line 82)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'create_book' (line 82)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'get_book' (line 91)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'list_books' (line 99)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/dataclasses/pydantic_dc.py
+- Violation: Missing type hints on params: cls, return type in 'pages_must_be_positive' (line 12)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on params: cls, return type in 'age_must_be_positive' (line 23)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Function 'main' too long (14 > 10) (lines 29-42)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 29)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/decorators/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/decorators/dec_order.py
+- Violation: Missing one-line docstring for 'authenticate' (line 7)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'wrapper' detected (line 9)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Missing one-line docstring for 'main' (line 23)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/decorators/rate_limit.py
+- Violation: Missing one-line docstring for 'main' (line 19)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/duckdb/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/duckdb/convex_data/pymetric/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/duckdb/data/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/duckdb/data/generate_data.py
+- Violation: Function 'generate_employee_csv' too long (35 > 10) (lines 9-43)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'generate_employee_csv' (line 9)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/duckdb/database/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/duckdb/database/in_memory.py
+- Violation: Missing one-line docstring for 'main' (line 5)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/duckdb/database/in_memory_gotcha.py
+- Violation: Function 'main' too long (12 > 10) (lines 15-26)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 15)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/duckdb/database/persistent.py
+- Violation: Function 'main' too long (15 > 10) (lines 5-19)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 5)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/duckdb/handle_csv/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/duckdb/handle_csv/with_duckdb.py
+- Violation: Function 'main' too long (29 > 10) (lines 6-34)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 6)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/duckdb/handle_csv/with_pandas.py
+- Violation: Missing one-line docstring for 'main' (line 6)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/duckdb/multihreaded/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/duckdb/multihreaded/using_multiprocessing.py
+- Violation: Function 'load_data' too long (13 > 10) (lines 6-18)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Function 'main' too long (26 > 10) (lines 33-58)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 33)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/duckdb/multihreaded/using_threading.py
+- Violation: Function 'load_data' too long (13 > 10) (lines 6-18)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Function 'main' too long (24 > 10) (lines 33-56)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 33)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/duckdb/querying/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/duckdb/querying/automatic_registration.py
+- Violation: Function 'main' too long (17 > 10) (lines 5-21)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 5)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/duckdb/querying/manual_registration.py
+- Violation: Function 'main' too long (19 > 10) (lines 5-23)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 5)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/duckdb/sql_extensions.py
+- Violation: Function 'main' too long (23 > 10) (lines 5-27)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 5)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/efficient-python-dockerfile/src/main.py
+- Violation: Missing type hints on return type in 'hello' (line 8)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/functions/1_lambda.py
+- Violation: Nested function 'greet' detected (line 5)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Missing type hints on params: name, return type in 'greet' (line 5)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/functions/3_decorator.py
+- Violation: Function 'print_result' too long (13 > 10) (lines 6-18)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'print_result' (line 6)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'decorator' detected (line 9)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Missing one-line docstring for 'decorator' (line 9)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'wrapper' detected (line 11)
+  - Minimal fix: Lift helper to module level; keep functions small.
+### 2025/functions/5_exec.py
+- Violation: Missing one-line docstring for 'main' (line 5)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/functions/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/gitbranch/src/main.py
+- Violation: Missing type hints on return type in 'hello_formal' (line 13)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'hello' (line 21)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'goodbye' (line 28)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/gitbranch/tests/test_main.py
+- Violation: Missing type hints on return type in 'test_hello' (line 9)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'test_hello_name' (line 16)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'test_goodbye' (line 23)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'test_goodbye_name' (line 30)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'test_hello_formal' (line 37)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/go/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/go/api/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/go/api/python_api.py
+- Violation: Function 'do_GET' too long (24 > 10) (lines 9-32)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'do_GET' (line 9)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/go/api/python_fastapi.py
+- Violation: Missing type hints on return type in 'hello' (line 14)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/go/benchmark1/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/go/benchmark1/performance.py
+- Violation: Missing type hints on params: n, return type in 'is_prime' (line 5)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'is_prime' (line 5)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on params: limit, return type in 'count_primes' (line 14)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'main' (line 18)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/go/benchmark2/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/go/error_handling.py
+- Violation: Function 'read_and_sum_integers' too long (15 > 10) (lines 4-18)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on params: file_path, return type in 'read_and_sum_integers' (line 4)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'read_and_sum_integers' (line 4)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'main' too long (12 > 10) (lines 21-32)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'main' (line 21)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'main' (line 21)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/libraries/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/libraries/fastapi_page_example.py
+- Violation: Missing type hints on return type in 'get_items' (line 22)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/libraries/flet_example.py
+- Violation: Missing type hints on return type in 'main' (line 5)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/libraries/textual_example.py
+- Violation: Missing type hints on return type in 'compose' (line 7)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/map/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/map/basic_example.py
+- Violation: Function 'main' too long (14 > 10) (lines 10-23)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 10)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/map/basic_example_comp.py
+- Violation: Function 'main' too long (12 > 10) (lines 10-21)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 10)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/map/basic_example_map.py
+- Violation: Function 'main' too long (11 > 10) (lines 10-20)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 10)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/map/benchmark.py
+- Violation: Function 'main' too long (27 > 10) (lines 12-38)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 12)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/map/complex_logic.py
+- Violation: Function 'transform' too long (12 > 10) (lines 5-16)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'transform' (line 5)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'main' (line 19)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/map/complex_logic_comp.py
+- Violation: Missing one-line docstring for 'main' (line 9)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/map/complex_logic_map.py
+- Violation: Missing one-line docstring for 'transform' (line 5)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'main' (line 14)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/map/early_exit.py
+- Violation: Missing one-line docstring for 'main' (line 17)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/map/early_exit_filter.py
+- Violation: Missing one-line docstring for 'main' (line 16)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/map/exception_handling.py
+- Violation: Missing one-line docstring for 'parse_numbers' (line 4)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/map/exception_handling_map.py
+- Violation: Missing one-line docstring for 'parse_numbers' (line 4)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'safe_convert' detected (line 5)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Missing one-line docstring for 'safe_convert' (line 5)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/map/side_effects.py
+- Violation: Missing one-line docstring for 'write_warnings' (line 4)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'main' (line 13)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/map/side_effects_map.py
+- Violation: Missing one-line docstring for 'write_warnings' (line 4)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'process' detected (line 5)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Missing one-line docstring for 'process' (line 5)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'main' (line 15)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/mcp-server/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/mcp-server/mcp_videos.py
+- Violation: Function 'format_video' too long (11 > 10) (lines 11-21)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Function 'get_videos' too long (13 > 10) (lines 25-37)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Multi-line docstring in 'get_videos' (line 25)
+  - Minimal fix: Condense to a one-liner unless complex public API.
+### 2025/mcp-server/mcp_videos_api.py
+- Violation: Function 'format_video' too long (11 > 10) (lines 13-23)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Function 'get_videos' too long (22 > 10) (lines 27-48)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Multi-line docstring in 'get_videos' (line 27)
+  - Minimal fix: Condense to a one-liner unless complex public API.
+### 2025/mcp-server/video_api.py
+- Violation: Function 'get_videos' too long (21 > 10) (lines 23-43)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'get_videos' (line 23)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'main' (line 46)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/project/app/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/project/app/api/v1/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/project/app/api/v1/user.py
+- Violation: Missing type hints on return type in 'get_users' (line 16)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'create_user' (line 21)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'get_user' (line 26)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'update_user' (line 34)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'delete_user' (line 42)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/project/app/core/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/project/app/core/config.py
+- Violation: Missing type hints on return type in 'db_url' (line 16)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/project/app/core/logging.py
+- Violation: Missing type hints on return type in 'setup_logging' (line 5)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/project/app/db/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/project/app/models/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/project/app/services/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/project/app/services/user_service.py
+- Violation: Missing type hints on return type in '__init__' (line 8)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'create_user' (line 17)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'update_user' (line 24)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'delete_user' (line 33)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/project/tests/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/project/tests/api/v1/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/project/tests/api/v1/test_user.py
+- Violation: Missing type hints on return type in 'override_get_user_service' (line 14)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Function 'test_create_and_get_user' too long (14 > 10) (lines 22-35)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'test_create_and_get_user' (line 22)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'test_create_and_get_user' (line 22)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/pydanticai/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/pydanticai/main.py
+- Violation: Function 'main' too long (26 > 10) (lines 74-99)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 74)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/python314/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/python314/annot.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+- Violation: Missing type hints on return type in '__init__' (line 6)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/python314/compress.py
+- Violation: Function 'benchmark_compression' too long (21 > 10) (lines 12-32)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Function 'main' too long (25 > 10) (lines 35-59)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 35)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/python314/exception_parenthesis.py
+- Violation: Parse error
+  - Minimal fix: Fix syntax so file parses: multiple exception types must be parenthesized (<unknown>, line 16)
+### 2025/python314/template_strings.py
+- Violation: Parse error
+  - Minimal fix: Fix syntax so file parses: invalid syntax (<unknown>, line 41)
+### 2025/registry/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/registry/basic_example.py
+- Violation: Missing type hints on return type in 'register_exporter' (line 12)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'register_exporter' (line 12)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'decorator' detected (line 13)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Missing type hints on return type in 'decorator' (line 13)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'decorator' (line 13)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'wrapper' detected (line 15)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Missing one-line docstring for 'main' (line 49)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/registry/main.py
+- Violation: Missing one-line docstring for 'register_with_typer' (line 25)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/registry/registry.py
+- Violation: Missing type hints on return type in 'register_command' (line 8)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'register_command' (line 8)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'decorator' detected (line 9)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Missing type hints on return type in 'decorator' (line 9)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/sdk/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/sdk/sdk_v0_example.py
+- Violation: Missing one-line docstring for 'main' (line 5)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/sdk/sdk_v1/client.py
+- Violation: Missing type hints on return type in '__init__' (line 6)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/sdk/sdk_v1/user.py
+- Violation: Missing type hints on params: cls in 'find' (line 13)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/sdk/sdk_v1_example.py
+- Violation: Missing type hints on return type in 'main' (line 6)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'main' (line 6)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/sdk/sdk_v2/client.py
+- Violation: Missing type hints on return type in 'set_credentials' (line 9)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'request' (line 15)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/sdk/sdk_v2/user.py
+- Violation: Missing type hints on params: cls in 'find' (line 13)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/sdk/sdk_v2_example.py
+- Violation: Missing type hints on return type in 'main' (line 6)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'main' (line 6)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/sdk/sdk_v3/base.py
+- Violation: Missing one-line docstring for 'save' (line 13)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'load' (line 29)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/sdk/sdk_v3/client.py
+- Violation: Missing type hints on return type in 'set_credentials' (line 9)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'request' (line 15)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/sdk/sdk_v3_example.py
+- Violation: Function 'main' too long (15 > 10) (lines 6-20)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'main' (line 6)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'main' (line 6)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/sdk/test_api.py
+- Violation: Function 'get_api_key' too long (12 > 10) (lines 18-29)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'get_api_key' (line 18)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'get_api_key' (line 18)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'create_user' (line 44)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'get_users' (line 52)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'get_user' (line 57)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'update_user' (line 65)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'update_user' (line 65)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'delete_user' (line 74)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'main' (line 81)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/serverless/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/serverless/function/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/serverless/function/main.py
+- Violation: Missing type hints on return type in 'name' (line 22)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Function 'channels_handler' too long (11 > 10) (lines 29-39)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'channels_handler' (line 29)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/simple-pytest/src/__main__.py
+- Violation: Function 'cli' too long (33 > 10) (lines 16-48)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Multi-line docstring in 'cli' (line 16)
+  - Minimal fix: Condense to a one-liner unless complex public API.
+### 2025/simple-pytest/src/audio/chunking.py
+- Violation: Function 'chunk_audio' too long (36 > 10) (lines 11-46)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'chunk_audio' (line 11)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/simple-pytest/src/audio/grouping.py
+- Violation: Function 'combine' too long (16 > 10) (lines 7-22)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'combine' (line 7)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'group_audio_segments' too long (42 > 10) (lines 25-66)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'group_audio_segments' (line 25)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/simple-pytest/src/client.py
+- Violation: Function 'initiate_client' too long (11 > 10) (lines 8-18)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'initiate_client' (line 8)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'initate_async_client' too long (11 > 10) (lines 21-31)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'initate_async_client' (line 21)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'check_validity' (line 34)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/simple-pytest/src/commands.py
+- Violation: Function 'transcribe' too long (31 > 10) (lines 50-80)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Multi-line docstring in 'transcribe' (line 50)
+  - Minimal fix: Condense to a one-liner unless complex public API.
+- Violation: Function 'translate' too long (56 > 10) (lines 99-154)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Function 'create' too long (12 > 10) (lines 170-181)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Function 'update' too long (23 > 10) (lines 260-282)
+  - Minimal fix: Split into focused helpers; use early returns.
+### 2025/simple-pytest/src/config.py
+- Violation: Function 'create_config_file' too long (11 > 10) (lines 65-75)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'create_config_file' (line 65)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'find_section' too long (11 > 10) (lines 84-94)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'find_section' (line 84)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'reset_config_file' (line 97)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'set_config' too long (13 > 10) (lines 107-119)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'set_config' (line 107)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'set_config_value' too long (12 > 10) (lines 122-133)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'set_config_value' (line 122)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'get_config' (line 136)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'read_config' too long (23 > 10) (lines 147-169)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'read_config' (line 147)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'read_config' (line 147)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'update_dict' (line 172)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/simple-pytest/src/file.py
+- Violation: Missing type hints on return type in 'read_file' (line 25)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'create_file' (line 31)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Function 'get_srt_parts' too long (24 > 10) (lines 43-66)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'get_srt_parts' (line 43)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'group_parts' too long (35 > 10) (lines 69-103)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'group_parts' (line 69)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'group_values' too long (33 > 10) (lines 106-138)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'group_values' (line 106)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'process_file' too long (15 > 10) (lines 141-155)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'process_file' (line 141)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'remove_files' too long (14 > 10) (lines 158-171)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'remove_files' (line 158)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'remove_files' (line 158)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/simple-pytest/src/files/operations.py
+- Violation: Missing type hints on return type in 'read_file' (line 4)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'create_file' (line 10)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/simple-pytest/src/languages.py
+- Violation: Function 'get_bcp47_tag' too long (14 > 10) (lines 35-48)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'get_bcp47_tag' (line 35)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Multi-line docstring in 'get_bcp47_tag' (line 35)
+  - Minimal fix: Condense to a one-liner unless complex public API.
+- Violation: Missing type hints on return type in 'parse_languages' (line 56)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'parse_languages' (line 56)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/simple-pytest/src/path.py
+- Violation: Missing one-line docstring for 'get_target_path' (line 7)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'get_files' too long (12 > 10) (lines 19-30)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'get_files' (line 19)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/simple-pytest/src/post_processing.py
+- Violation: Function 'remove_quoutes' too long (11 > 10) (lines 18-28)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'remove_quoutes' (line 18)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'remove_newline_in_the_middle' too long (12 > 10) (lines 48-59)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'remove_newline_in_the_middle' (line 48)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'process_text' too long (11 > 10) (lines 62-72)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'process_text' (line 62)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/simple-pytest/src/spinner/spinner.py
+- Violation: Missing type hints on params: frames, return type in 'spin' (line 15)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'spin' (line 15)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'spinner' too long (49 > 10) (lines 24-72)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'spinner' (line 24)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'spinner' (line 24)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'decorator' detected (line 25)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Function 'decorator' too long (46 > 10) (lines 25-70)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on params: func, return type in 'decorator' (line 25)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'decorator' (line 25)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'wrapper_decrorator' detected (line 27)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Function 'wrapper_decrorator' too long (42 > 10) (lines 27-68)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'wrapper_decrorator' (line 27)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'wrapper_decrorator' (line 27)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/simple-pytest/src/timer.py
+- Violation: Missing one-line docstring for 'timing_decorator' (line 8)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'wrapper' detected (line 9)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Missing one-line docstring for 'wrapper' (line 9)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/simple-pytest/src/timestamp_utils.py
+- Violation: Function 'to_timestamp' too long (13 > 10) (lines 10-22)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'to_timestamp' (line 10)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'to_timedelta' (line 25)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'update_timestamps' too long (16 > 10) (lines 35-50)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'update_timestamps' (line 35)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/simple-pytest/src/tracing/stratergies.py
+- Violation: Missing type hints on return type in 'setup_logging' (line 10)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'setup_logging' (line 15)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'setup_logging' (line 22)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/simple-pytest/src/transcription/transcription.py
+- Violation: Missing one-line docstring for 'async_transcribe_audio' (line 12)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'transcribe_audio' (line 20)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'async_transcribe_file' too long (15 > 10) (lines 40-54)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'async_transcribe_file' (line 40)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'transcribe_file' too long (15 > 10) (lines 57-71)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'transcribe_file' (line 57)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/simple-pytest/src/translation/translation.py
+- Violation: Function 'split_by_breakpoints' too long (19 > 10) (lines 14-32)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'split_by_breakpoints' (line 14)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'translate' too long (20 > 10) (lines 35-54)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'translate' (line 35)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'async_translate' too long (34 > 10) (lines 57-90)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'async_translate' (line 57)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'translate_srt_part' too long (15 > 10) (lines 93-107)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'translate_srt_part' (line 93)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'translate_srt_parts' (line 111)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'async_translate_srt_parts' (line 119)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/simple-pytest/tests/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/simple-pytest/tests/test_timestamp_utils.py
+- Violation: Missing type hints on return type in 'test_always_returns_string' (line 7)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'test_negative_duration' (line 11)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'test_large_durations' (line 15)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'test_to_timestamp_one_hour_two_minutes_three_seconds' (line 19)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'test_to_timestamp_zero_time' (line 25)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'test_to_timestamp_one_millisecond' (line 29)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'test_to_timestamp_fifty_nine_seconds_nine_hundred_ninety_nine_milliseconds' (line 33)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'test_microsecond_rounding' (line 39)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/simple-pytest/tests/translation/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/simple-pytest/tests/translation/test_translation.py
+- Violation: Missing type hints on return type in 'test_empty_list_of_collection' (line 11)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'test_empty_list_of_breakpoints_with_one_element_collection' (line 15)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Function 'test_list_of_different_types' too long (15 > 10) (lines 19-33)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'test_list_of_different_types' (line 19)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'test_list_of_different_types' (line 19)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'test_breakpoint_out_of_bounds' (line 36)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'test_breakpoints_higher_than_length' (line 43)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'test_breakpoints_higher_than_length' (line 43)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'test_translate_with_mock_openai' too long (37 > 10) (lines 53-89)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'test_translate_with_mock_openai' (line 53)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'test_translate_with_mock_openai' (line 53)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/simple/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/simple/before.py
+- Violation: Function 'take_a_holiday' too long (17 > 10) (lines 14-30)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Function 'pay_employee' too long (17 > 10) (lines 74-90)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'pay_employee' (line 74)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'get_notification' (line 119)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'main' too long (18 > 10) (lines 128-145)
+  - Minimal fix: Split into focused helpers; use early returns.
+### 2025/simple/modular.py
+- Violation: Function 'main' too long (17 > 10) (lines 8-24)
+  - Minimal fix: Split into focused helpers; use early returns.
+### 2025/simple/notification_fn.py
+- Violation: Function 'take_a_holiday' too long (17 > 10) (lines 13-29)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Function 'pay_employee' too long (17 > 10) (lines 73-89)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'pay_employee' (line 73)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'main' too long (17 > 10) (lines 100-116)
+  - Minimal fix: Split into focused helpers; use early returns.
+### 2025/simple/ops/company/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/simple/ops/company/company.py
+- Violation: Missing one-line docstring for 'pay_employee' (line 25)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/simple/ops/employees/types/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/simple/tests/test_notification.py
+- Violation: Missing type hints on params: capsys, return type in 'test_send_email' (line 6)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'test_send_email' (line 6)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/singleton/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/singleton/basic_example.py
+- Violation: Missing type hints on return type in '__init__' (line 7)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on params: cls, return type in '__new__' (line 11)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'main' (line 18)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'main' (line 18)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/singleton/instance_control.py
+- Violation: Missing type hints on return type in '__init__' (line 6)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/singleton/metaclass.py
+- Violation: Missing type hints on return type in '__init__' (line 6)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'main' (line 14)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/singleton/singleton.py
+- Violation: Missing type hints on params: cls, return type in '__call__' (line 7)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/singleton/singleton_multi.py
+- Violation: Missing type hints on return type in '__init__' (line 6)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'main' (line 14)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/singleton/singleton_safe.py
+- Violation: Function '__call__' too long (17 > 10) (lines 13-29)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on params: cls, return type in '__call__' (line 13)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for '__call__' (line 13)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/singleton/singleton_threading.py
+- Violation: Missing type hints on return type in '__init__' (line 8)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/singleton/singleton_threading_safe.py
+- Violation: Missing type hints on return type in '__init__' (line 8)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/solid/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/solid/class_based_report.py
+- Violation: Missing one-line docstring for 'apply' (line 28)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in '__init__' (line 65)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Function 'generate' too long (13 > 10) (lines 70-82)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'generate' (line 70)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Function 'main' too long (22 > 10) (lines 91-112)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 91)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/solid/functional_report.py
+- Violation: Missing one-line docstring for 'filter_sales' (line 24)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'generate_report_data' (line 52)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'write_report' (line 61)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Function 'main' too long (17 > 10) (lines 66-82)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 66)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/solid/messy_report.py
+- Violation: Function 'generate' too long (31 > 10) (lines 9-39)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'generate' (line 9)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'main' (line 42)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/standard/02_pathlib.py
+- Violation: Function 'main' too long (11 > 10) (lines 5-15)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 5)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/standard/03_functools.py
+- Violation: Function 'main' too long (13 > 10) (lines 11-23)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 11)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/standard/04_tomllib.py
+- Violation: Missing one-line docstring for 'main' (line 5)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/standard/05_graphlib.py
+- Violation: Missing one-line docstring for 'main' (line 7)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/standard/06_heapq.py
+- Violation: Function 'main' too long (23 > 10) (lines 5-27)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 5)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/standard/07_secrets.py
+- Violation: Function 'main' too long (17 > 10) (lines 5-21)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 5)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/standard/08_shutil.py
+- Violation: Missing one-line docstring for 'main' (line 5)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/standard/09_textwrap.py
+- Violation: Function 'main' too long (17 > 10) (lines 5-21)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 5)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/standard/10_itertools.py
+- Violation: Function 'main' too long (26 > 10) (lines 5-30)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'main' (line 5)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/standard/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/testtips/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/testtips/tests/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/testtips/tests/test_tips.py
+- Violation: Function 'test_parametrized_temperatures' too long (16 > 10) (lines 18-33)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'test_parametrized_temperatures' (line 18)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'fake_get' detected (line 21)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Missing one-line docstring for 'fake_get' (line 21)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'raise_for_status' detected (line 23)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Nested function 'json' detected (line 26)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Function 'test_temperature_raises_error' too long (13 > 10) (lines 36-48)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'test_temperature_raises_error' (line 36)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'fake_get' detected (line 37)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Missing one-line docstring for 'fake_get' (line 37)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'raise_for_status' detected (line 39)
+  - Minimal fix: Lift helper to module level; keep functions small.
+### 2025/testtips/tests/test_weather_fixture.py
+- Violation: Missing one-line docstring for 'weather_service' (line 9)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'fake_get' detected (line 10)
+  - Minimal fix: Lift helper to module level; keep functions small.
+### 2025/testtips/tests/test_weather_mock.py
+- Violation: Function 'test_get_temperature_with_mocking_monkeypatch' too long (13 > 10) (lines 10-22)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'test_get_temperature_with_mocking_monkeypatch' (line 10)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'fake_get' detected (line 13)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Function 'test_get_temperature_with_mocking' too long (11 > 10) (lines 25-35)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'test_get_temperature_with_mocking' (line 25)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/testtips/tests/test_weather_patch.py
+- Violation: Function 'test_get_temperature_with_monkeypatch' too long (15 > 10) (lines 7-21)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'test_get_temperature_with_monkeypatch' (line 7)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'fake_get' detected (line 8)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Missing one-line docstring for 'fake_get' (line 8)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Nested function 'raise_for_status' detected (line 10)
+  - Minimal fix: Lift helper to module level; keep functions small.
+- Violation: Nested function 'json' detected (line 13)
+  - Minimal fix: Lift helper to module level; keep functions small.
+### 2025/testtips/tests/test_weather_refactor.py
+- Violation: Missing one-line docstring for 'weather_service' (line 10)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on return type in 'test_weather_service_with_mock_http_client' (line 21)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/testtips/weather.py
+- Violation: Missing one-line docstring for 'get_temperature' (line 14)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/testtips/weather_refactor.py
+- Violation: Missing one-line docstring for 'get_temperature' (line 15)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing one-line docstring for 'main' (line 25)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/typehints/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/typehints/generic_return.py
+- Violation: Missing one-line docstring for 'main' (line 9)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/typescript/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/typescript/intersection.py
+- Violation: Missing type hints on return type in '__init__' (line 24)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/typescript/lokalise/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/typescript/lokalise/app.py
+- Violation: Function 'get_translations' too long (15 > 10) (lines 27-41)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'get_translations' (line 27)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+- Violation: Missing type hints on params: nrows, return type in 'load_data' (line 56)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/typescript/protocols.py
+- Violation: Missing type hints on return type in '__init__' (line 12)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing type hints on return type in 'start_trip' (line 19)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/typescript/runtime_error.py
+- Violation: Missing type hints on params: data, return type in 'process_data' (line 4)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/workspaces/packages/api/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/workspaces/packages/api/main.py
+- Violation: Missing type hints on return type in 'get_headlines' (line 14)
+  - Minimal fix: Annotate parameters and return type precisely.
+### 2025/workspaces/packages/cli/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/workspaces/packages/cli/main.py
+- Violation: Function 'headlines' too long (11 > 10) (lines 18-28)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing type hints on return type in 'headlines' (line 18)
+  - Minimal fix: Annotate parameters and return type precisely.
+- Violation: Missing one-line docstring for 'headlines' (line 18)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/workspaces/packages/core/src/core/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/workspaces/packages/core/src/core/news.py
+- Violation: Missing one-line docstring for 'fetch_headlines' (line 8)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.
+### 2025/workspaces/packages/summarizer/src/summarizer/__init__.py
+- Violation: Missing 'from __future__ import annotations' at module top
+  - Minimal fix: Add as the first non-shebang/encoding line (after any module docstring).
+### 2025/workspaces/packages/summarizer/src/summarizer/summarize.py
+- Violation: Function 'summarize_text' too long (13 > 10) (lines 5-17)
+  - Minimal fix: Split into focused helpers; use early returns.
+- Violation: Missing one-line docstring for 'summarize_text' (line 5)
+  - Minimal fix: Add a concise one-line docstring describing behaviour.

@@ -560,3 +560,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:35:45+11:00
 Action: Gates and fixes for ./2022/quick_tips_shorts/14_dataclass
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:35:46+11:00
+Action: Gates and fixes for ./2022/quick_tips_shorts/15_enums
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

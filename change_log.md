@@ -1708,3 +1708,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:42:06+11:00
 Action: Gates and fixes for ./2025/go
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:42:07+11:00
+Action: Gates and fixes for ./2025/go/api
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

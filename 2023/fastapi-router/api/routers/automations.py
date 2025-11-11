@@ -30,9 +30,7 @@ def create_automation(
 
 
 @router.get("/{automation_id}")
-def read_automation(
-    automation_id: int, db: Annotated[Session, Depends(get_db)]
-) -> Automation:
+def read_automation(automation_id: int, db: Annotated[Session, Depends(get_db)]) -> Automation:
     try:
         db_automation = read_db_automation(automation_id, db)
     except NotFoundError as e:
@@ -54,9 +52,7 @@ def update_automation(
 
 
 @router.delete("/{automation_id}")
-def delete_item(
-    automation_id: int, db: Annotated[Session, Depends(get_db)]
-) -> Automation:
+def delete_item(automation_id: int, db: Annotated[Session, Depends(get_db)]) -> Automation:
     try:
         db_automation = delete_db_automation(automation_id, db)
     except NotFoundError as e:

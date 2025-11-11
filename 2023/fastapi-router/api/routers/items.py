@@ -35,9 +35,7 @@ def create_item(
 
 @router.get("/{item_id}")
 @limiter.limit("1/second")
-def read_item(
-    request: Request, item_id: int, db: Annotated[Session, Depends(get_db)]
-) -> Item:
+def read_item(request: Request, item_id: int, db: Annotated[Session, Depends(get_db)]) -> Item:
     try:
         db_item = read_db_item(item_id, db)
     except NotFoundError as e:
@@ -74,9 +72,7 @@ def update_item(
 
 @router.delete("/{item_id}")
 @limiter.limit("1/second")
-def delete_item(
-    request: Request, item_id: int, db: Annotated[Session, Depends(get_db)]
-) -> Item:
+def delete_item(request: Request, item_id: int, db: Annotated[Session, Depends(get_db)]) -> Item:
     try:
         db_item = delete_db_item(item_id, db)
     except NotFoundError as e:

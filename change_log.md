@@ -860,3 +860,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:38:16+11:00
 Action: Gates and fixes for ./2023/apitesting/.venv/lib/python3.11/site-packages/black
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:38:16+11:00
+Action: Gates and fixes for ./2023/apitesting/.venv/lib/python3.11/site-packages/blackd
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

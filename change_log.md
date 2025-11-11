@@ -1224,3 +1224,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:39:56+11:00
 Action: Gates and fixes for ./2023/mbtesting
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:39:57+11:00
+Action: Gates and fixes for ./2023/monad
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

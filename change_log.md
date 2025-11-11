@@ -2199,3 +2199,17 @@ Commands:
 - cat << 'EOF' >> code_review.md (project block)
 - git add code_review.md change_log.md
 - git commit -m "docs(review): add violations for 2025"
+---
+Time: $(date -Iseconds)
+Action: Rebuild code_review.md with repo-relative paths and env/cache exclusions
+Commands:
+- Use find -print paths (not %P) so checker opens real files
+- Exclude .venv, site-packages, caches; append only violating files
+- Commit after each project
+---
+Time: 2025-11-12T02:17:46+11:00
+Action: Append code review for project (root) (repo-relative paths)
+Commands:
+- cat << 'EOF' >> code_review.md (project block)
+- git add code_review.md change_log.md
+- git commit -m "docs(review): add violations for (root) (repo-relative paths)"

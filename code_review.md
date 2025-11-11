@@ -400917,3 +400917,8 @@ No Python files found.
 
 Standards consulted: /home/jon/Work/CODE_STANDARDS.md
 No Python files found.
+
+## Project: .vscode
+
+Standards consulted: /home/jon/Work/CODE_STANDARDS.md
+No Python files found.

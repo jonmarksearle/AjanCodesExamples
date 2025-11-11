@@ -2024,3 +2024,7 @@ Commands: ruff format/check, mypy, pytest
 Time: 2025-11-12T02:03:06+11:00
 Action: Gates and fixes for ./2024/tuesday_tips/fail_fast/tests
 Commands: ruff format/check, mypy, pytest
+---
+Time: 2025-11-12T02:03:06+11:00
+Action: Gates and fixes for ./2024/tuesday_tips/fastapi_custom_exceptions/skypulse/alembic
+Commands: ruff format/check, mypy, pytest

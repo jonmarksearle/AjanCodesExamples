@@ -1124,3 +1124,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:39:31+11:00
 Action: Gates and fixes for ./2023/classguide/email_tools
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:39:31+11:00
+Action: Gates and fixes for ./2023/decorator
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

@@ -588,3 +588,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:35:53+11:00
 Action: Gates and fixes for ./2022/quick_tips_shorts/21_f_strings
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:35:54+11:00
+Action: Gates and fixes for ./2022/quick_tips_shorts/22_custom_exception
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

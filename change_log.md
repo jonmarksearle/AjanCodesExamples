@@ -1808,3 +1808,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:42:23+11:00
 Action: Gates and fixes for ./2025/serverless
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:42:23+11:00
+Action: Gates and fixes for ./2025/serverless/function
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

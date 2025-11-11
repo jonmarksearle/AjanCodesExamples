@@ -1484,3 +1484,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:40:59+11:00
 Action: Gates and fixes for ./2024/duplication/after/bragir/logging_configs
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:41:00+11:00
+Action: Gates and fixes for ./2024/duplication/after/bragir/srt
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

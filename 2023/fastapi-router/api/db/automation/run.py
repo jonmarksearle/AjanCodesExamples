@@ -15,9 +15,7 @@ STACK_NAME = "dev_auto"
 
 def prepare_virtual_environment(work_dir: str) -> None:
     print("preparing virtual environment...")
-    subprocess.run(
-        ["python3", "-m", "venv", "venv"], check=True, cwd=work_dir, capture_output=True
-    )
+    subprocess.run(["python3", "-m", "venv", "venv"], check=True, cwd=work_dir, capture_output=True)
     subprocess.run(
         [
             os.path.join("venv", "bin", "python3"),
@@ -56,18 +54,14 @@ def run_automations(automations: Iterable[DBAutomation]) -> None:
 
         print("updating stack...")
         up_res = stack.up(on_output=print)
-        print(
-            f"update summary: \n{json.dumps(up_res.summary.resource_changes, indent=4)}"
-        )
+        print(f"update summary: \n{json.dumps(up_res.summary.resource_changes, indent=4)}")
         function_url = up_res.outputs["fxn_url"].value
 
         print(f"Function url: {up_res.outputs['fxn_url'].value}")
 
         # Invoke the function
         print("invoking function...")
-        response = requests.post(
-            function_url, json={"code": automation.code}, timeout=60
-        )
+        response = requests.post(function_url, json={"code": automation.code}, timeout=60)
         print(f"function response: {response.text}")
 
         # Destroy the stack, returning the final state of the stack.

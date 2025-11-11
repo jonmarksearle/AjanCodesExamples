@@ -22,17 +22,13 @@ class AutomationUpdate(BaseModel):
 
 
 def read_db_automation(automation_id: int, session: Session) -> DBAutomation:
-    db_automation = (
-        session.query(DBAutomation).filter(DBAutomation.id == automation_id).first()
-    )
+    db_automation = session.query(DBAutomation).filter(DBAutomation.id == automation_id).first()
     if db_automation is None:
         raise NotFoundError(f"Automation with id {automation_id} not found.")
     return db_automation
 
 
-def create_db_automation(
-    automation: AutomationCreate, session: Session
-) -> DBAutomation:
+def create_db_automation(automation: AutomationCreate, session: Session) -> DBAutomation:
     db_automation = DBAutomation(**automation.model_dump())
     session.add(db_automation)
     session.commit()

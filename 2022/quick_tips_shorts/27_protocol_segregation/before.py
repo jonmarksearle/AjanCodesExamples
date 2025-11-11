@@ -28,7 +28,7 @@ def main() -> None:
         "hue_light": HueLight(),
         "speaker": SmartSpeaker(),
     }
-    status_sources = devices | {
+    devices | {
         "battery": SmartBattery(),
     }
 

@@ -149,7 +149,7 @@ class Game(object):
         os.system("clear")
         self.print_board(self.board)
         self.board[self.ship_row][self.ship_col] = "S"
-        if self.game_logic() == True:
+        if self.game_logic():
             self.board[self.ship_row][self.ship_col] = "S"
             self.print_board(self.board)
             print("Congratulations! Player {} sank the ship!".format(self.current_player))

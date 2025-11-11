@@ -128,3 +128,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:34:26+11:00
 Action: Gates and fixes for ./2022/code_roast/before
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:34:26+11:00
+Action: Gates and fixes for ./2022/code_roast_battleship
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

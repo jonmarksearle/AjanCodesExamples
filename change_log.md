@@ -616,3 +616,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:36:01+11:00
 Action: Gates and fixes for ./2022/quick_tips_shorts/27_protocol_segregation/iot
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:36:02+11:00
+Action: Gates and fixes for ./2022/quick_tips_shorts/28_func_composition
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

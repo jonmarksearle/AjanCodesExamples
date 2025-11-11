@@ -1676,3 +1676,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:42:00+11:00
 Action: Gates and fixes for ./2025/duckdb/database
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:42:01+11:00
+Action: Gates and fixes for ./2025/duckdb/handle_csv
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

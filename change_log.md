@@ -1980,3 +1980,7 @@ Commands: ruff format/check, mypy, pytest
 Time: 2025-11-12T02:02:58+11:00
 Action: Gates and fixes for ./2024/rust_bindings
 Commands: ruff format/check, mypy, pytest
+---
+Time: 2025-11-12T02:02:58+11:00
+Action: Gates and fixes for ./2024/sqlalchemy
+Commands: ruff format/check, mypy, pytest

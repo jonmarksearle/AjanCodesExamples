@@ -604,3 +604,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:35:58+11:00
 Action: Gates and fixes for ./2022/quick_tips_shorts/25_dict_strategy
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:35:59+11:00
+Action: Gates and fixes for ./2022/quick_tips_shorts/26_dep_inversion
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

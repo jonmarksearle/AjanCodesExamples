@@ -544,3 +544,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:35:40+11:00
 Action: Gates and fixes for ./2022/quick_tips_shorts/10_main_function
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:35:41+11:00
+Action: Gates and fixes for ./2022/quick_tips_shorts/11_subclasses
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

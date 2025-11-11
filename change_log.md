@@ -1616,3 +1616,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:41:50+11:00
 Action: Gates and fixes for ./2025/abstraction/abstraction_callable/filters
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:41:51+11:00
+Action: Gates and fixes for ./2025/abstraction/abstraction_none
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

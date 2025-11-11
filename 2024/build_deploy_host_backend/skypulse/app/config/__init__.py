@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 from pydantic_settings import BaseSettings
 
 
@@ -7,4 +9,4 @@ class Settings(BaseSettings):
     project_name: str = "SkyPulse"
 
 
-settings = Settings()  # type: ignore
+settings = Settings()

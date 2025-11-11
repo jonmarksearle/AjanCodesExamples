@@ -1,25 +1,28 @@
+from __future__ import annotations
+
+from collections.abc import AsyncIterator, Awaitable, Callable
 from contextlib import asynccontextmanager
-import os
 from sqlite3 import DataError, IntegrityError
-from typing import Callable
+
 from fastapi import FastAPI, Request, status
-from fastapi.responses import JSONResponse
+from fastapi.responses import JSONResponse, Response
 from loguru import logger
+
 from app.api.routes.router import base_router as router
+from app.core.config import API_PREFIX, DEBUG, PROJECT_NAME, VERSION
+from app.database.session import sessionmanager
 from app.exceptions.exceptions import (
     AuthenticationFailed,
-    SkyPulseApiError,
     EntityDoesNotExistError,
     InvalidOperationError,
     InvalidTokenError,
     ServiceError,
+    SkyPulseApiError,
 )
-from core.config import API_PREFIX, DEBUG, PROJECT_NAME, VERSION
-from app.database.session import sessionmanager
 
 
 @asynccontextmanager
-async def lifespan(_app: FastAPI):
+async def lifespan(_app: FastAPI) -> AsyncIterator[None]:
     """
     Function that handles startup and shutdown events.
     To understand more, read https://fastapi.tiangolo.com/advanced/events/
@@ -32,23 +35,22 @@ async def lifespan(_app: FastAPI):
 app = FastAPI(title=PROJECT_NAME, debug=DEBUG, version=VERSION, lifespan=lifespan)
 app.include_router(router, prefix=API_PREFIX)
 
+ExceptionHandler = Callable[[Request, Exception], Awaitable[Response]]
+
 
 def create_exception_handler(
     status_code: int, initial_detail: str
-) -> Callable[[Request, SkyPulseApiError], JSONResponse]:
-    detail = {"message": initial_detail}  # Using a dictionary to hold the detail
+) -> ExceptionHandler:
+    async def exception_handler(_: Request, exc: Exception) -> JSONResponse:
+        detail_message = initial_detail
 
-    async def exception_handler(_: Request, exc: SkyPulseApiError) -> JSONResponse:
-        if exc.message:
-            detail["message"] = exc.message
-
-        if exc.name:
-            detail["message"] = f"{detail['message']} [{exc.name}]"
+        if isinstance(exc, SkyPulseApiError):
+            detail_message = exc.message or detail_message
+            if exc.name:
+                detail_message = f"{detail_message} [{exc.name}]"
 
         logger.error(exc)
-        return JSONResponse(
-            status_code=status_code, content={"detail": detail["message"]}
-        )
+        return JSONResponse(status_code=status_code, content={"detail": detail_message})
 
     return exception_handler
 

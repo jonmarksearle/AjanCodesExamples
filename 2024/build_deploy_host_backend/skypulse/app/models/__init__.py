@@ -1,8 +1,7 @@
-from sqlalchemy.ext.declarative import declarative_base
+from __future__ import annotations
 
+from .base import Base
+from .city import City
+from .weather import Weather
 
-Base = declarative_base()
-
-
-from .city import City  # type: ignore # noqa
-from .weather import Weather  # type: ignore # noqa
+__all__ = ["Base", "City", "Weather"]

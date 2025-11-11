@@ -1,32 +1,35 @@
-from loguru import logger
+from __future__ import annotations
+
 import contextlib
-from sqlalchemy.ext.asyncio import (
-    AsyncSession,
-    AsyncEngine,
-    create_async_engine,
-    async_sessionmaker,
-    AsyncConnection,
-)
 from typing import AsyncIterator
+
+from loguru import logger
+from sqlalchemy.exc import SQLAlchemyError
+from sqlalchemy.ext.asyncio import (
+    AsyncConnection,
+    AsyncEngine,
+    AsyncSession,
+    async_sessionmaker,
+    create_async_engine,
+)
 
 from app.config import settings
 from app.exceptions.exceptions import ServiceError
-from sqlalchemy.exc import SQLAlchemyError
 
 
 class DatabaseSessionManager:
-    def __init__(self, host: str):
+    def __init__(self, host: str) -> None:
         self.engine: AsyncEngine | None = create_async_engine(host)
-        self._sessionmaker: async_sessionmaker[AsyncSession] = async_sessionmaker(
+        self._sessionmaker: async_sessionmaker[AsyncSession] | None = async_sessionmaker(
             autocommit=False, bind=self.engine
         )
 
-    async def close(self):
+    async def close(self) -> None:
         if self.engine is None:
             raise ServiceError
         await self.engine.dispose()
         self.engine = None
-        self._sessionmaker = None  # type: ignore
+        self._sessionmaker = None
 
     @contextlib.asynccontextmanager
     async def connect(self) -> AsyncIterator[AsyncConnection]:
@@ -43,7 +46,7 @@ class DatabaseSessionManager:
 
     @contextlib.asynccontextmanager
     async def session(self) -> AsyncIterator[AsyncSession]:
-        if not self._sessionmaker:
+        if self._sessionmaker is None:
             logger.error("Sessionmaker is not available")
             raise ServiceError
 
@@ -58,9 +61,9 @@ class DatabaseSessionManager:
             await session.close()
 
 
-sessionmanager = DatabaseSessionManager(settings.database_url)
+sessionmanager: DatabaseSessionManager = DatabaseSessionManager(settings.database_url)
 
 
-async def get_db_session():
+async def get_db_session() -> AsyncIterator[AsyncSession]:
     async with sessionmanager.session() as session:
         yield session

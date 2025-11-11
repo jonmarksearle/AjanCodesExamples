@@ -36,3 +36,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:34:12+11:00
 Action: Gates and fixes for ./2022/ab_testing/from_config
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:34:13+11:00
+Action: Gates and fixes for ./2022/ab_testing/with_tracking
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

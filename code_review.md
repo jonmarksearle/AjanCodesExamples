@@ -9638,3 +9638,77 @@ Standards consulted: /home/jon/Work/CODE_STANDARDS.md
   - Minimal fix: Apply Ruff recommendation to resolve this issue.
 - Ruff F821: Undefined name `CONFIG` (line 121)
   - Minimal fix: Apply Ruff recommendation to resolve this issue.
+
+## Project: 2024 (tool findings)
+
+Standards consulted: /home/jon/Work/CODE_STANDARDS.md
+
+## Tool Findings: Ruff
+
+### /home/jon/Work/AjanCodesExamples/2024/badoo/7_mixins_after_2.py
+- Ruff invalid-syntax: Cannot use `type` alias statement on Python 3.11 (syntax was added in Python 3.12) (line 21)
+  - Minimal fix: Apply Ruff recommendation to resolve this issue.
+- Ruff invalid-syntax: Cannot use `type` alias statement on Python 3.11 (syntax was added in Python 3.12) (line 22)
+  - Minimal fix: Apply Ruff recommendation to resolve this issue.
+
+### /home/jon/Work/AjanCodesExamples/2024/build_deploy_host_backend/skypulse/alembic/versions/1d6ef8d6c1cf_add_city_and_weather_tables.py
+- Ruff E402: Module level import not at top of file (line 11)
+  - Minimal fix: Move imports to the top of the file (after docstring).
+- Ruff E402: Module level import not at top of file (line 13)
+  - Minimal fix: Move imports to the top of the file (after docstring).
+- Ruff E402: Module level import not at top of file (line 14)
+  - Minimal fix: Move imports to the top of the file (after docstring).
+
+### /home/jon/Work/AjanCodesExamples/2024/build_deploy_host_backend/skypulse/alembic/versions/57065631a799_initial_tables.py
+- Ruff E402: Module level import not at top of file (line 11)
+  - Minimal fix: Move imports to the top of the file (after docstring).
+
+### /home/jon/Work/AjanCodesExamples/2024/grpc_rest/grpc/analytics-service/analytics/analytics_pb2.py
+- Ruff E402: Module level import not at top of file (line 10)
+  - Minimal fix: Move imports to the top of the file (after docstring).
+- Ruff E402: Module level import not at top of file (line 11)
+  - Minimal fix: Move imports to the top of the file (after docstring).
+- Ruff E402: Module level import not at top of file (line 12)
+  - Minimal fix: Move imports to the top of the file (after docstring).
+- Ruff E402: Module level import not at top of file (line 13)
+  - Minimal fix: Move imports to the top of the file (after docstring).
+- Ruff E402: Module level import not at top of file (line 14)
+  - Minimal fix: Move imports to the top of the file (after docstring).
+
+### /home/jon/Work/AjanCodesExamples/2024/grpc_rest/grpc/analytics-service/analytics/analytics_pb2_grpc.py
+- Ruff E402: Module level import not at top of file (line 6)
+  - Minimal fix: Move imports to the top of the file (after docstring).
+- Ruff E402: Module level import not at top of file (line 8)
+  - Minimal fix: Move imports to the top of the file (after docstring).
+
+### /home/jon/Work/AjanCodesExamples/2024/returns/maybe_spr.py
+- Ruff F841: Local variable `Nothing` is assigned to but never used (line 25)
+  - Minimal fix: Remove unused variable or replace with underscore (_).
+
+### /home/jon/Work/AjanCodesExamples/2024/tuesday_tips/fastapi_custom_exceptions/skypulse/alembic/versions/1d6ef8d6c1cf_add_city_and_weather_tables.py
+- Ruff E402: Module level import not at top of file (line 11)
+  - Minimal fix: Move imports to the top of the file (after docstring).
+- Ruff E402: Module level import not at top of file (line 13)
+  - Minimal fix: Move imports to the top of the file (after docstring).
+- Ruff E402: Module level import not at top of file (line 14)
+  - Minimal fix: Move imports to the top of the file (after docstring).
+
+### /home/jon/Work/AjanCodesExamples/2024/tuesday_tips/fastapi_custom_exceptions/skypulse/alembic/versions/57065631a799_initial_tables.py
+- Ruff E402: Module level import not at top of file (line 11)
+  - Minimal fix: Move imports to the top of the file (after docstring).
+
+### /home/jon/Work/AjanCodesExamples/2024/weird_things/10_return_after.py
+- Ruff F821: Undefined name `console` (line 6)
+  - Minimal fix: Apply Ruff recommendation to resolve this issue.
+
+### /home/jon/Work/AjanCodesExamples/2024/weird_things/2_default_empty_list.py
+- Ruff invalid-syntax: Cannot use type parameter lists on Python 3.11 (syntax was added in Python 3.12) (line 4)
+  - Minimal fix: Apply Ruff recommendation to resolve this issue.
+
+### /home/jon/Work/AjanCodesExamples/2024/weird_things/7_variable_global_scope_b.py
+- Ruff F821: Undefined name `x` (line 6)
+  - Minimal fix: Apply Ruff recommendation to resolve this issue.
+
+### /home/jon/Work/AjanCodesExamples/2024/weird_things/8_for_else_clause.py
+- Ruff invalid-syntax: Cannot use type parameter lists on Python 3.11 (syntax was added in Python 3.12) (line 4)
+  - Minimal fix: Apply Ruff recommendation to resolve this issue.

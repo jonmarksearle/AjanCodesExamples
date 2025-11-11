@@ -1644,3 +1644,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:41:55+11:00
 Action: Gates and fixes for ./2025/brittle
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:41:56+11:00
+Action: Gates and fixes for ./2025/builder
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

@@ -152,3 +152,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:34:29+11:00
 Action: Gates and fixes for ./2022/code_smells
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:34:30+11:00
+Action: Gates and fixes for ./2022/command_transaction_vs_state/with_state
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

@@ -1728,3 +1728,7 @@ Commands: ruff format/check, mypy, pytest; inserted future imports where missing
 Time: 2025-11-12T01:42:09+11:00
 Action: Gates and fixes for ./2025/map
 Commands: ruff format/check, mypy, pytest; inserted future imports where missing
+---
+Time: 2025-11-12T01:42:10+11:00
+Action: Gates and fixes for ./2025/mcp-server
+Commands: ruff format/check, mypy, pytest; inserted future imports where missing

@@ -15,4 +15,15 @@ dependencies = [
 ]
 
 [tool.pytest.ini_options]
+addopts = "-q"
 pythonpath = "."
+[tool.ruff]
+fix = true
+line-length = 100
+[tool.mypy]
+ignore_missing_imports = true
+pretty = true
+show_error_codes = true
+python_version = "3.13"
+explicit_package_bases = true
+disable_error_code = ["import-untyped"]

@@ -1,4 +1,8 @@
 from __future__ import annotations
+
+from collections.abc import Mapping
+from typing import Any
+
 import httpx
 
 
@@ -11,13 +15,13 @@ class APIHttpClient:
         response.raise_for_status()
         return response
 
-    def get(self, endpoint: str, params: dict = None) -> httpx.Response:
+    def get(self, endpoint: str, params: Mapping[str, Any] | None = None) -> httpx.Response:
         return self.request("GET", endpoint, params=params)
 
-    def post(self, endpoint: str, json: dict = None) -> httpx.Response:
+    def post(self, endpoint: str, json: Mapping[str, Any] | None = None) -> httpx.Response:
         return self.request("POST", endpoint, json=json)
 
-    def put(self, endpoint: str, json: dict = None) -> httpx.Response:
+    def put(self, endpoint: str, json: Mapping[str, Any] | None = None) -> httpx.Response:
         return self.request("PUT", endpoint, json=json)
 
     def delete(self, endpoint: str) -> httpx.Response:

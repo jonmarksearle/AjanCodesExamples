@@ -1,0 +1,18 @@
+set shell := ["bash", "-eu", "-o", "pipefail", "-c"]
+
+default: lint
+
+format:
+	uv run --project . --directory . ruff format .
+
+lint:
+	uv run --project . --directory . ruff check .
+	uv run --project . --directory . mypy .
+
+test:
+	if ! uv run --project . --directory . pytest; then \
+	code=$?; \
+	if [ "$code" -ne 5 ]; then \
+	exit "$code"; \
+	fi; \
+	fi

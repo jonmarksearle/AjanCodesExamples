@@ -1,0 +1,43 @@
+set shell := ["bash", "-eu", "-o", "pipefail", "-c"]
+
+project_has_table := `python - <<'PY'
+from pathlib import Path
+pyproject = Path('pyproject.toml')
+if pyproject.exists() and '[project]' in pyproject.read_text():
+    print('yes')
+PY`
+
+default: lint
+
+format:
+	if [ -n "{{project_has_table}}" ]; then \
+		uv run --project . --directory . ruff format .; \
+	else \
+		uvx ruff format .; \
+	fi
+
+lint:
+	if [ -n "{{project_has_table}}" ]; then \
+		uv run --project . --directory . ruff check .; \
+		uv run --project . --directory . mypy .; \
+	else \
+		uvx ruff check .; \
+		uvx mypy .; \
+	fi
+
+test:
+	if [ -n "{{project_has_table}}" ]; then \
+		if ! uv run --project . --directory . pytest; then \
+			code=$?; \
+			if [ "$code" -ne 5 ]; then \
+				exit "$code"; \
+			fi; \
+		fi; \
+	else \
+		if ! uvx pytest; then \
+			code=$?; \
+			if [ "$code" -ne 5 ]; then \
+				exit "$code"; \
+			fi; \
+		fi; \
+	fi

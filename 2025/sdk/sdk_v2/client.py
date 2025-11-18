@@ -1,4 +1,8 @@
 from __future__ import annotations
+
+from collections.abc import Mapping
+from typing import Any
+
 import httpx
 
 _client = None
@@ -20,15 +24,15 @@ def request(method: str, endpoint: str, **kwargs) -> httpx.Response:
     return response
 
 
-def get(endpoint: str, params: dict = None) -> httpx.Response:
+def get(endpoint: str, params: Mapping[str, Any] | None = None) -> httpx.Response:
     return request("GET", endpoint, params=params)
 
 
-def post(endpoint: str, json: dict = None) -> httpx.Response:
+def post(endpoint: str, json: Mapping[str, Any] | None = None) -> httpx.Response:
     return request("POST", endpoint, json=json)
 
 
-def put(endpoint: str, json: dict = None) -> httpx.Response:
+def put(endpoint: str, json: Mapping[str, Any] | None = None) -> httpx.Response:
     return request("PUT", endpoint, json=json)
 
 

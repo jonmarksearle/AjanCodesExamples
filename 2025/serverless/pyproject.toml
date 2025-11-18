@@ -7,3 +7,15 @@ dependencies = [
     "pulumi>=3.170.0",
     "pulumi-gcp>=8.31.0",
 ]
+[tool.ruff]
+fix = true
+line-length = 100
+[tool.mypy]
+ignore_missing_imports = true
+pretty = true
+show_error_codes = true
+python_version = "3.13"
+explicit_package_bases = true
+disable_error_code = ["import-untyped"]
+[tool.pytest.ini_options]
+addopts = "-q"

@@ -1,5 +1,11 @@
 from __future__ import annotations
 
+from typing import TypeGuard
+
+
+def _is_int(value: int | None) -> TypeGuard[int]:
+    return value is not None
+
 
 def parse_numbers(user_inputs: list[str]) -> list[int]:
     def safe_convert(value: str) -> int | None:
@@ -9,7 +15,7 @@ def parse_numbers(user_inputs: list[str]) -> list[int]:
             print(f"Invalid input skipped: {value}")
             return None
 
-    return list(filter(lambda x: x is not None, map(safe_convert, user_inputs)))
+    return list(filter(_is_int, map(safe_convert, user_inputs)))
 
 
 def main() -> None:

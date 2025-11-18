@@ -22,6 +22,8 @@ def headlines(limit: int = 5):
         console.print(f"[green]{i}.[/green] {title}")
 
     api_key = os.environ.get("OPENAI_API_KEY")
+    if api_key is None:
+        raise RuntimeError("OPENAI_API_KEY must be set to summarize headlines")
 
     console.print("\n[bold blue]Summary:[/bold blue]")
     summary = summarize_text("\n".join(headlines), api_key)

@@ -1,8 +1,10 @@
 from datetime import datetime
 import os
 
+
 def today() -> str:
     return datetime.now().strftime("%Y-%m-%d")
+
 
 def log_food(item: str, calories: int, date: str | None = None) -> None:
     if date is None:
@@ -10,6 +12,7 @@ def log_food(item: str, calories: int, date: str | None = None) -> None:
     with open("food.csv", "a") as f:
         f.write(f"{date},{item},{calories}\n")
     print(f"Appended food: {item} ({calories} kcal) on {date}")
+
 
 def log_activity(item: str, calories: int, date: str | None = None) -> None:
     if date is None:
@@ -48,6 +51,7 @@ def run_day_summary(date: str) -> None:
     print(f"  🍎 Food:     {food_total} kcal")
     print(f"  🏃 Activity: {activity_total} kcal")
     print(f"  ⚖️  Net:       {net} kcal")
+
 
 log_food("Banana", 100)
 log_activity("Running", 300)

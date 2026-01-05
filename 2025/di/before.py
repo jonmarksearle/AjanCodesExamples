@@ -3,6 +3,7 @@ from typing import Any
 
 type Data = list[dict[str, Any]]
 
+
 class DataPipeline:
     def run(self) -> None:
         # Hardcoded loader

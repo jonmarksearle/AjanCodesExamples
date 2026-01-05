@@ -3,6 +3,7 @@ import json
 
 type Data = list[dict[str, Any]]
 
+
 # === Interfaces ===
 class DataLoader(Protocol):
     def load(self) -> Data: ...
@@ -86,11 +87,14 @@ def main() -> None:
     container.register("transformer", lambda: CleanMissingFields())
     container.register("exporter", lambda: JSONExporter("output.json"))
 
-    container.register("pipeline", lambda: DataPipeline(
-        loader=container.resolve("loader"),
-        transformer=container.resolve("transformer"),
-        exporter=container.resolve("exporter"),
-    ))
+    container.register(
+        "pipeline",
+        lambda: DataPipeline(
+            loader=container.resolve("loader"),
+            transformer=container.resolve("transformer"),
+            exporter=container.resolve("exporter"),
+        ),
+    )
 
     pipeline: DataPipeline = container.resolve("pipeline")
     pipeline.run()

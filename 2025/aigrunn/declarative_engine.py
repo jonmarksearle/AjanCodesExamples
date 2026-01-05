@@ -24,11 +24,7 @@ def ask_next_question(
         "Respond ONLY with the question."
     )
 
-    context = (
-        format_history(history)
-        + "\n\nCurrent field values:\n"
-        + json.dumps(accumulated)
-    )
+    context = format_history(history) + "\n\nCurrent field values:\n" + json.dumps(accumulated)
 
     return call_llm(
         instructions=instructions,

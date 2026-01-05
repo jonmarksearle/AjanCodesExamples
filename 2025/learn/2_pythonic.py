@@ -8,5 +8,6 @@ def main() -> None:
     for index, name in enumerate(names):
         print(index, name)
 
+
 if __name__ == "__main__":
     main()

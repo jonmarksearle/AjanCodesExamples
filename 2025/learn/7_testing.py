@@ -1,6 +1,7 @@
 import pytest
 import sys
 
+
 # Function we want to test
 def is_prime(n: int) -> bool:
     if n <= 1:
@@ -12,16 +13,19 @@ def is_prime(n: int) -> bool:
 
 
 # Parametrized test: tests multiple inputs in one go
-@pytest.mark.parametrize("n, expected", [
-    (2, True),
-    (3, True),
-    (4, False),
-    (17, True),
-    (18, False),
-    (1, False),
-    (0, False),
-    (-5, False),
-])
+@pytest.mark.parametrize(
+    "n, expected",
+    [
+        (2, True),
+        (3, True),
+        (4, False),
+        (17, True),
+        (18, False),
+        (1, False),
+        (0, False),
+        (-5, False),
+    ],
+)
 def test_is_prime(n: int, expected: bool) -> None:
     assert is_prime(n) == expected
 

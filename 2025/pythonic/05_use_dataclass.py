@@ -2,14 +2,17 @@ from dataclasses import dataclass
 from datetime import datetime
 from typing import Iterator
 
+
 @dataclass
 class Entry:
     date: str
     description: str
     calories: int
 
+
 def today() -> str:
     return datetime.now().strftime("%Y-%m-%d")
+
 
 def append_entry(filename: str, entry: Entry) -> None:
     with open(filename, "a") as f:
@@ -27,6 +30,7 @@ def read_entries(filename: str) -> Iterator[Entry]:
         print(f"File not found: {filename}")
         return iter([])
 
+
 def run_day_summary(date: str) -> None:
     food = list(read_entries("food.csv"))
     activity = list(read_entries("activities.csv"))
@@ -39,7 +43,6 @@ def run_day_summary(date: str) -> None:
     print(f"  🍎 Food:     {food_total} kcal")
     print(f"  🏃 Activity: {activity_total} kcal")
     print(f"  ⚖️  Net:       {net} kcal")
-
 
 
 append_entry("food.csv", Entry(today(), "Banana", 100))

@@ -19,11 +19,7 @@ class Inventory:
             elif event.type == EventType.ITEM_REMOVED:
                 counts[name] -= 1
 
-        return [
-            (name, count)
-            for name, count in counts.items()
-            if count > 0
-        ]
+        return [(name, count) for name, count in counts.items() if count > 0]
 
     def get_count(self, item_name: str) -> int:
         return dict(self.get_items()).get(item_name, 0)

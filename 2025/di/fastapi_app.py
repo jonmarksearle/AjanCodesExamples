@@ -24,12 +24,10 @@ def get_transformer() -> Transformer:
 
 # === Endpoint ===
 @app.post("/process/")
-def process_data(
-    data: Data,
-    transformer: Transformer = Depends(get_transformer)
-):
+def process_data(data: Data, transformer: Transformer = Depends(get_transformer)):
     cleaned = transformer.transform(data)
     return {"cleaned": cleaned}
+
 
 def main():
     uvicorn.run("fastapi_app:app", host="0.0.0.0", port=8000, reload=True)

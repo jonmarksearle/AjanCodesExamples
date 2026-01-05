@@ -1,5 +1,3 @@
-
-
 from event import Event
 
 

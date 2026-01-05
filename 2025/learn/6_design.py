@@ -1,13 +1,13 @@
 from typing import Protocol
 
+
 def notify_user_no_di(user_email: str, message: str):
     print(f"Sending email to {user_email}: {message}")
 
 
 # Define a Protocol (interface) for notification services
 class Notifier(Protocol):
-    def send(self, recipient: str, message: str) -> None:
-        ...
+    def send(self, recipient: str, message: str) -> None: ...
 
 
 # Concrete implementation: sends email

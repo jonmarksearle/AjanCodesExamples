@@ -1149,11 +1149,7 @@ class Block(object):
                     global displayTower
                     displayTower = towerGrid[self.gridx][self.gridy]
                     game.infoboard.displaySpecific()
-            elif (
-                selectedTower != "<None>"
-                and self.canPlace
-                and money >= towerCost[selectedTower]
-            ):
+            elif selectedTower != "<None>" and self.canPlace and money >= towerCost[selectedTower]:
                 self.towerType = globals()[towerDictionary[selectedTower]]
                 towerGrid[self.gridx][self.gridy] = self.towerType(
                     self.x, self.y, self.gridx, self.gridy

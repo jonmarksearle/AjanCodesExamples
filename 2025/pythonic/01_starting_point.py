@@ -1,5 +1,6 @@
 from datetime import datetime
-import os    
+import os
+
 
 class FitnessTracker:
     def __init__(self):
@@ -17,6 +18,7 @@ class FitnessTracker:
     def log_activity(self, activity, calories_burned, date=None):
         if date is None:
             from datetime import datetime
+
             date = datetime.now().strftime("%Y-%m-%d")
         f = open("activities.csv", "a")
         f.write(f"{date},{activity},{calories_burned}\n")
@@ -54,6 +56,7 @@ class FitnessTracker:
         print(f"  🍎 Food:     {food_total} kcal")
         print(f"  🏃 Activity: {activity_total} kcal")
         print(f"  ⚖️  Net:       {net} kcal")
+
 
 tracker = FitnessTracker()
 tracker.log_food("Banana", 100)

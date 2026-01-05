@@ -48,7 +48,7 @@ def main() -> None:
     print("\n=== Item Origins ===")
     origins = get_item_origins(events)
     for name, origin_set in origins.items():
-        origin_list = ', '.join(sorted(origin_set))
+        origin_list = ", ".join(sorted(origin_set))
         print(f"{name}: {origin_list}")
 
 

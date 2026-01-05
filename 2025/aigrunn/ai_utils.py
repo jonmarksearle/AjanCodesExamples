@@ -90,11 +90,7 @@ Rules:
 - Respond ONLY with valid JSON. No explanation or markdown.
 """
 
-    ctx = (
-        f"{context}\n\nUser answer: {user_answer}"
-        if context
-        else f"User answer: {user_answer}"
-    )
+    ctx = f"{context}\n\nUser answer: {user_answer}" if context else f"User answer: {user_answer}"
 
     raw = call_llm(
         instructions=instructions,

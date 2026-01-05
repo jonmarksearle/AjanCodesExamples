@@ -9,27 +9,33 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(me
 FOOD_CSV = Path("food.csv")
 ACTIVITY_CSV = Path("activities.csv")
 
+
 @dataclass
 class Entry:
     date: str
     description: str
     calories: int
 
+
 def today() -> str:
     return datetime.now().strftime("%Y-%m-%d")
+
 
 def append_entry(path: Path, entry: Entry) -> None:
     with path.open("a") as f:
         f.write(f"{entry.date},{entry.description},{entry.calories}\n")
     logging.info(f"Appended to {path}: {entry.description} ({entry.calories} kcal)")
 
+
 def log_food(description: str, calories: int, date: str | None = None):
     entry = Entry(date or today(), description, calories)
     append_entry(FOOD_CSV, entry)
 
+
 def log_activity(description: str, calories: int, date: str | None = None):
     entry = Entry(date or today(), description, calories)
     append_entry(ACTIVITY_CSV, entry)
+
 
 def read_entries(path: Path) -> Iterator[Entry]:
     try:
@@ -40,6 +46,7 @@ def read_entries(path: Path) -> Iterator[Entry]:
     except FileNotFoundError:
         logging.warning(f"File not found: {path}")
         return iter([])
+
 
 def run_day_summary(date: str) -> None:
     food = list(read_entries(FOOD_CSV))
@@ -55,6 +62,7 @@ def run_day_summary(date: str) -> None:
     print(f"  ⚖️  Net:       {net} kcal")
 
     logging.info(f"Daily summary: +{food_total} kcal intake, -{activity_total} burned, net = {net}")
+
 
 log_food("Banana", 100)
 log_activity("Running", 300)
